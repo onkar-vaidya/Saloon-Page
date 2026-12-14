@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADBMS Practical Exam Solutions (SQL &amp; PL/SQL)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 16px; background: #f8fafc; color: #0f172a; }
+    h1 { font-size: 1.5rem; margin-bottom: 4px; }
+    .sub { color: #475569; margin-bottom: 18px; font-size: 0.95rem; }
+    .layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }
+    .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 6px 8px; border-bottom: 1px solid #f1f5f9; font-size: 0.92rem; display: flex; justify-content: space-between; align-items: center; }
+    li:last-child { border-bottom: none; }
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .active-item { background: #eff6ff; border-radius: 4px; font-weight: 600; }
+    .viewer-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+    button { background: #1d4ed8; color: #fff; border: none; border-radius: 6px; padding: 7px 14px; cursor: pointer; font-size: 0.88rem; font-weight: 600; }
+    button:hover { background: #1e40af; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; margin: 0; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <h1>ADBMS Practical Exam Solutions (19 files)</h1>
+  <div class="sub">Click any file to view &amp; copy, or open <b>[Raw]</b> directly.</div>
+  <div class="layout">
+    <div class="card">
+      <ul id="fileList">
+        <li><a href="Account.txt" data-file="Account.txt">Account.txt</a> — <a href="Account.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Book.txt" data-file="Book.txt">Book.txt</a> — <a href="Book.txt" target="_blank">[Raw]</a></li>
+    <li><a href="College.txt" data-file="College.txt">College.txt</a> — <a href="College.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Customer.txt" data-file="Customer.txt">Customer.txt</a> — <a href="Customer.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Dept.txt" data-file="Dept.txt">Dept.txt</a> — <a href="Dept.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Doctor.txt" data-file="Doctor.txt">Doctor.txt</a> — <a href="Doctor.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Employee.txt" data-file="Employee.txt">Employee.txt</a> — <a href="Employee.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Flight.txt" data-file="Flight.txt">Flight.txt</a> — <a href="Flight.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Hotel.txt" data-file="Hotel.txt">Hotel.txt</a> — <a href="Hotel.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Library.txt" data-file="Library.txt">Library.txt</a> — <a href="Library.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Movie.txt" data-file="Movie.txt">Movie.txt</a> — <a href="Movie.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Order_master.txt" data-file="Order_master.txt">Order_master.txt</a> — <a href="Order_master.txt" target="_blank">[Raw]</a></li>
+    <li><a href="PL.txt" data-file="PL.txt">PL.txt</a> — <a href="PL.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Patient.txt" data-file="Patient.txt">Patient.txt</a> — <a href="Patient.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Product.txt" data-file="Product.txt">Product.txt</a> — <a href="Product.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Salesman.txt" data-file="Salesman.txt">Salesman.txt</a> — <a href="Salesman.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Student.txt" data-file="Student.txt">Student.txt</a> — <a href="Student.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Supplier.txt" data-file="Supplier.txt">Supplier.txt</a> — <a href="Supplier.txt" target="_blank">[Raw]</a></li>
+    <li><a href="Teacher.txt" data-file="Teacher.txt">Teacher.txt</a> — <a href="Teacher.txt" target="_blank">[Raw]</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="viewer-head">
+        <strong id="fileName">Select a file</strong>
+        <div>
+          <button id="copyBtn" type="button">Copy All</button>
+        </div>
+      </div>
+      <pre id="codeView">Loading...</pre>
+    </div>
+  </div>
+
+  <script>
+    const list = document.getElementById('fileList');
+    const fileNameEl = document.getElementById('fileName');
+    const codeView = document.getElementById('codeView');
+    const copyBtn = document.getElementById('copyBtn');
+
+    async function loadFile(fname) {
+      fileNameEl.textContent = fname;
+      codeView.textContent = 'Loading...';
+      document.querySelectorAll('#fileList li').forEach(li => {
+        const a = li.querySelector('a[data-file]');
+        li.classList.toggle('active-item', a && a.dataset.file === fname);
+      });
+      const res = await fetch(fname);
+      codeView.textContent = await res.text();
+    }
+
+    list.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-file]');
+      if (!a) return;
+      e.preventDefault();
+      loadFile(a.dataset.file);
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(codeView.textContent);
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => copyBtn.textContent = 'Copy All', 1500);
+    });
+
+    loadFile('Student.txt');
+  </script>
+</body>
+</html>
