@@ -1,0 +1,29 @@
+-- Questions & Answers:
+-- a) Display Prod_name, Price of product having highest price.
+SELECT Prod_name, Price FROM Product WHERE Price = (SELECT MAX(Price) FROM Product);
+
+-- b) Display category wise count of products.
+SELECT Category, COUNT(*) FROM Product GROUP BY Category;
+
+-- c) Display details of product whose qty is less than 10.
+SELECT * FROM Product WHERE Qty < 10;
+
+-- d) Display total stock value (Qty * Price) of all products.
+SELECT SUM(Qty * Price) AS Total_Stock_Value FROM Product;
+
+-- Database:
+-- 5. PRODUCT (Slips 51, 52)
+CREATE TABLE Product (
+    Prod_id NUMBER(5) PRIMARY KEY,
+    Prod_name VARCHAR2(30) NOT NULL,
+    Category VARCHAR2(20) NOT NULL,
+    Qty NUMBER(5) CHECK (Qty >= 0),
+    Price NUMBER(10,2) CHECK (Price > 0),
+    Mfg_date DATE NOT NULL
+);
+
+INSERT INTO Product VALUES (1, 'Laptop', 'Electronics', 15, 55000, '10-JAN-2025');
+INSERT INTO Product VALUES (2, 'Mouse', 'Electronics', 8, 500, '15-FEB-2025');
+INSERT INTO Product VALUES (3, 'Chair', 'Furniture', 20, 3500, '05-MAR-2025');
+INSERT INTO Product VALUES (4, 'Table', 'Furniture', 5, 8000, '12-APR-2025');
+INSERT INTO Product VALUES (5, 'Printer', 'Electronics', 12, 12000, '20-MAY-2025');

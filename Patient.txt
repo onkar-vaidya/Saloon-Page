@@ -1,0 +1,30 @@
+-- Questions & Answers:
+-- a) Display details of patient living in 'Pune' and suffering from 'Fever'.
+SELECT * FROM Patient WHERE City = 'Pune' AND Disease = 'Fever';
+
+-- b) Display maximum and minimum bill_amount.
+SELECT MAX(Bill_amount), MIN(Bill_amount) FROM Patient;
+
+-- c) Display details of patient whose age is greater than 30.
+SELECT * FROM Patient WHERE Age > 30;
+
+-- d) Display total bill_amount of all patients.
+SELECT SUM(Bill_amount) FROM Patient;
+
+-- Database:
+-- 7. PATIENT (Slip 54)
+CREATE TABLE Patient (
+    Pid NUMBER(5) PRIMARY KEY,
+    Pname VARCHAR2(30) NOT NULL,
+    City VARCHAR2(20) NOT NULL,
+    Age NUMBER(3) CHECK (Age > 0),
+    Disease VARCHAR2(30) NOT NULL,
+    Admit_date DATE NOT NULL,
+    Bill_amount NUMBER(10,2) CHECK (Bill_amount >= 0)
+);
+
+INSERT INTO Patient VALUES (1, 'Onkar', 'Pune', 34, 'Fever', '10-JAN-2025', 4500);
+INSERT INTO Patient VALUES (2, 'Sunil', 'Mumbai', 45, 'Diabetes', '12-FEB-2025', 12000);
+INSERT INTO Patient VALUES (3, 'Akash', 'Nashik', 22, 'Fever', '18-MAR-2025', 3000);
+INSERT INTO Patient VALUES (4, 'Akshay', 'Ahilyanagar', 50, 'Asthma', '20-APR-2025', 18000);
+INSERT INTO Patient VALUES (5, 'Amar', 'Pune', 29, 'Cold', '25-MAY-2025', 2000);

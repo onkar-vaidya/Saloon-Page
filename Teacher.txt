@@ -1,0 +1,30 @@
+-- Questions & Answers:
+-- a) Display Tname, Deptname of teacher whose qualification is 'PhD'.
+SELECT Tname, Deptname FROM Teacher WHERE Qualification = 'PhD';
+
+-- b) Display deptname wise average salary of teachers.
+SELECT Deptname, AVG(Salary) FROM Teacher GROUP BY Deptname;
+
+-- c) Display Tname, Salary of teacher getting highest salary.
+SELECT Tname, Salary FROM Teacher WHERE Salary = (SELECT MAX(Salary) FROM Teacher);
+
+-- d) Display details of teacher joined before year 2020.
+SELECT * FROM Teacher WHERE TO_CHAR(Join_date, 'YYYY') < '2020';
+
+-- Database:
+-- 11. TEACHER / FACULTY (Likely Exam Table)
+CREATE TABLE Teacher (
+    Tid NUMBER(5) PRIMARY KEY,
+    Tname VARCHAR2(30) NOT NULL,
+    Deptname VARCHAR2(20) NOT NULL,
+    Qualification VARCHAR2(20) NOT NULL,
+    City VARCHAR2(20) NOT NULL,
+    Join_date DATE NOT NULL,
+    Salary NUMBER(10,2) CHECK (Salary > 0)
+);
+
+INSERT INTO Teacher VALUES (1, 'Onkar', 'MCA', 'PhD', 'Pune', '10-JUL-2016', 72000);
+INSERT INTO Teacher VALUES (2, 'Sunil', 'BCA', 'M.Tech', 'Mumbai', '15-AUG-2019', 55000);
+INSERT INTO Teacher VALUES (3, 'Akash', 'MCA', 'M.Sc', 'Nashik', '01-JAN-2021', 48000);
+INSERT INTO Teacher VALUES (4, 'Akshay', 'MBA', 'PhD', 'Ahilyanagar', '12-JUN-2015', 80000);
+INSERT INTO Teacher VALUES (5, 'Amar', 'BCA', 'MCA', 'Pune', '20-NOV-2022', 42000);

@@ -1,0 +1,29 @@
+-- Questions & Answers:
+-- a) Display Hotel_name, City of hotel whose rent_per_day is between 3000 and 8000.
+SELECT Hotel_name, City FROM Hotel WHERE Rent_per_day BETWEEN 3000 AND 8000;
+
+-- b) Display Room_type wise average rent_per_day.
+SELECT Room_type, AVG(Rent_per_day) FROM Hotel GROUP BY Room_type;
+
+-- c) Display Hotel_name, Rating of hotel located in 'Pune'.
+SELECT Hotel_name, Rating FROM Hotel WHERE City = 'Pune';
+
+-- d) Display Hotel_name, Rating in descending order of rating.
+SELECT Hotel_name, Rating FROM Hotel ORDER BY Rating DESC;
+
+-- Database:
+-- 17. HOTEL (Likely Exam Table)
+CREATE TABLE Hotel (
+    Hotel_id NUMBER(5) PRIMARY KEY,
+    Hotel_name VARCHAR2(30) NOT NULL,
+    City VARCHAR2(20) NOT NULL,
+    Room_type VARCHAR2(15) NOT NULL,
+    Rent_per_day NUMBER(8,2) CHECK (Rent_per_day > 0),
+    Rating NUMBER(2,1) CHECK (Rating >= 1 AND Rating <= 5)
+);
+
+INSERT INTO Hotel VALUES (1, 'Taj Palace', 'Mumbai', 'Suite', 12000, 5.0);
+INSERT INTO Hotel VALUES (2, 'Conrad', 'Pune', 'Deluxe', 7500, 4.7);
+INSERT INTO Hotel VALUES (3, 'Express Inn', 'Nashik', 'Standard', 3500, 4.1);
+INSERT INTO Hotel VALUES (4, 'Iris Premiere', 'Ahilyanagar', 'Deluxe', 4200, 4.3);
+INSERT INTO Hotel VALUES (5, 'Marriott', 'Pune', 'Suite', 9500, 4.8);

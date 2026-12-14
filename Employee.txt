@@ -1,0 +1,33 @@
+-- Questions & Answers:
+-- a) Display details of employee getting commission.
+SELECT * FROM Employee WHERE Commission IS NOT NULL;
+
+-- b) Display Empid, Ename of employee whose name starts with 'A'.
+SELECT Empid, Ename FROM Employee WHERE Ename LIKE 'A%';
+
+-- c) Display Deptname wise average salary of employees.
+SELECT Deptname, AVG(Salary) FROM Employee GROUP BY Deptname;
+
+-- d) Display Job eliminating duplicate rows.
+SELECT DISTINCT Job FROM Employee;
+
+-- Database:
+-- 4. EMPLOYEE (Unified: covers both Employee and Emp slips — Slips 13, 14, 41-50)
+--    * For Employee slips (13, 41-47): remove City, Job
+--    * For Emp slips (14, 48-50): remove Deptname; rename Empid->Emp_id, Ename->Name, Joindate->Join_Date
+CREATE TABLE Employee (
+    Empid NUMBER(5) PRIMARY KEY,
+    Ename VARCHAR2(30) NOT NULL,
+    City VARCHAR2(20) NOT NULL,
+    Job VARCHAR2(20) NOT NULL,
+    Deptname VARCHAR2(20) NOT NULL,
+    Salary NUMBER(10,2) CHECK (Salary > 0),
+    Joindate DATE NOT NULL,
+    Commission NUMBER(8,2)
+);
+
+INSERT INTO Employee VALUES (1, 'Onkar', 'Pune', 'Clerk', 'IT', 22000, '15-MAR-2022', 2000);
+INSERT INTO Employee VALUES (2, 'Sunil', 'Mumbai', 'Manager', 'HR', 60000, '10-JAN-2019', NULL);
+INSERT INTO Employee VALUES (3, 'Akash', 'Nashik', 'Analyst', 'Sales', 35000, '20-MAY-2021', 1500);
+INSERT INTO Employee VALUES (4, 'Akshay', 'Ahilyanagar', 'Manager', 'Accounts', 48000, '05-JUL-2018', NULL);
+INSERT INTO Employee VALUES (5, 'Amar', 'Pune', 'Clerk', 'HR', 25000, '12-DEC-2022', 3000);

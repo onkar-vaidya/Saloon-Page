@@ -1,0 +1,29 @@
+-- Questions & Answers:
+-- a) Display Bookno, Bookname in descending order of price.
+SELECT Bookno, Bookname FROM Book ORDER BY Price DESC;
+
+-- b) Display total No_Of_Pages.
+SELECT SUM(No_Of_Pages) FROM Book;
+
+-- c) Display book name in ascending order.
+SELECT Bookname FROM Book ORDER BY Bookname ASC;
+
+-- d) Display Bookname, Author_name where second letter of author name is 'k'.
+SELECT Bookname, Author_name FROM Book WHERE Author_name LIKE '_k%';
+
+-- Database:
+-- 2. BOOK (Slips 4, 5, 28-33)
+--    * Slip 5: rename Author_name -> Authorname
+CREATE TABLE Book (
+    Bookno NUMBER(5) PRIMARY KEY,
+    Bookname VARCHAR2(30) NOT NULL,
+    Author_name VARCHAR2(30) NOT NULL,
+    No_Of_Pages NUMBER(5) CHECK (No_Of_Pages > 0),
+    Price NUMBER(7,2) CHECK (Price > 0)
+);
+
+INSERT INTO Book VALUES (1, 'DBMS', 'Onkar', 350, 450);
+INSERT INTO Book VALUES (2, 'C Programming', 'Sunil', 250, 300);
+INSERT INTO Book VALUES (3, 'Java', 'Akash', 500, 650);
+INSERT INTO Book VALUES (4, 'Data Science', 'Akshay', 180, 220);
+INSERT INTO Book VALUES (5, 'Networking', 'Amar', 420, 520);

@@ -1,0 +1,29 @@
+-- Questions & Answers:
+-- a) Display Order_id, Cust_name in descending order of amount.
+SELECT Order_id, Cust_name FROM Order_master ORDER BY Amount DESC;
+
+-- b) Display details of orders placed in the month of 'August'.
+SELECT * FROM Order_master WHERE TO_CHAR(Order_date, 'MON') = 'AUG';
+
+-- c) Display Cust_name, Product_name having highest amount.
+SELECT Cust_name, Product_name FROM Order_master WHERE Amount = (SELECT MAX(Amount) FROM Order_master);
+
+-- d) Display city wise total order amount.
+SELECT City, SUM(Amount) FROM Order_master GROUP BY City;
+
+-- Database:
+-- 8. ORDER_MASTER (Slip 55)
+CREATE TABLE Order_master (
+    Order_id NUMBER(5) PRIMARY KEY,
+    Cust_name VARCHAR2(30) NOT NULL,
+    City VARCHAR2(20) NOT NULL,
+    Order_date DATE NOT NULL,
+    Product_name VARCHAR2(30) NOT NULL,
+    Amount NUMBER(10,2) CHECK (Amount > 0)
+);
+
+INSERT INTO Order_master VALUES (101, 'Onkar', 'Pune', '10-AUG-2025', 'Mobile', 18000);
+INSERT INTO Order_master VALUES (102, 'Sunil', 'Mumbai', '15-JAN-2025', 'Watch', 4500);
+INSERT INTO Order_master VALUES (103, 'Akash', 'Nashik', '22-AUG-2025', 'Laptop', 55000);
+INSERT INTO Order_master VALUES (104, 'Akshay', 'Ahilyanagar', '05-MAR-2025', 'Shoes', 2500);
+INSERT INTO Order_master VALUES (105, 'Amar', 'Pune', '19-AUG-2025', 'Tablet', 22000);
