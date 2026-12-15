@@ -1,30 +1,26 @@
-================================================================================
-TOPIC: CSS Selectors, Box Model, Backgrounds, Borders, Fonts & Animations (19 Questions)
-================================================================================
-
 Table of Contents:
-   1. CSS_3_Types_Priority.txt — Create a webpage demonstrating Inline, Internal (Embedded), and External CSS on the same page to show style priority.
-   2. CSS_3_Types_External.txt — Write an HTML and CSS program to demonstrate all three ways of applying CSS: Inline, Internal, and External CSS.
-   3. CSS_Selectors_5_Types.txt — Write a program in HTML & CSS to show the use of different types of CSS selectors (Element, ID, Class, Group, and Universal).
-   4. CSS_Selectors_Demo.txt — Write a program in HTML and CSS to show the use of different types of selectors.
-   5. CSS_Combinators_Demo.txt — Create a webpage demonstrating CSS combinators: Descendant ( ), Child (>), Adjacent Sibling (+), and General Sibling (~).
-   6. CSS_Pseudo_Classes.txt — Create a webpage demonstrating CSS pseudo-classes (:hover, :active, :visited, :focus, :first-child) on links, buttons, and inputs.
-   7. CSS_Pseudo_Elements.txt — Create a webpage demonstrating CSS pseudo-elements (::first-letter, ::first-line, ::before, ::after) on paragraphs.
-   8. CSS_Box_Model_Divs.txt — Design a webpage demonstrating the CSS Box Model (content, padding, border, and margin) on styled <div> boxes.
-   9. CSS_Box_Model_2Divs.txt — Create a webpage demonstrating the CSS Box Model by applying margin, border, padding, and background-color to two <div> boxes.
-  10. Three_Divs_Padded.txt — Create a webpage containing three <div> sections with different background colors.
-  11. Three_Divs_Headings.txt — Create a webpage containing three div sections with different background colors.
-  12. CSS_Background_Props.txt — Create a webpage demonstrating CSS background properties (background-color, background-image, background-repeat, background-size, background-position).
-  13. CSS_Gradients_Demo.txt — Create a webpage demonstrating CSS linear-gradient and radial-gradient backgrounds.
-  14. CSS_Borders_Radius.txt — Create a webpage showing 5 different CSS border styles (solid, dashed, dotted, double, ridge) and rounded corners (border-radius).
-  15. CSS_Font_Text_Props.txt — Create a webpage demonstrating CSS font and text properties (font-family, font-size, font-weight, letter-spacing, line-height, text-decoration, text-transform).
-  16. CSS_Text_Font_Props.txt — Create a webpage demonstrating CSS text and font properties (font-family, font-size, font-weight, text-align, text-decoration, and letter-spacing).
-  17. CSS_Text_Box_Shadow.txt — Create a webpage applying text-shadow on headings and box-shadow on content cards.
-  18. CSS_Transition_Scale.txt — Create an interactive button and card using CSS transition and transform (scale, rotate) on hover.
-  19. CSS_Keyframes_Anim.txt — Create a CSS animation using @keyframes to slide a colored box across the screen or smoothly change its background color.
+   1. Create a webpage demonstrating Inline, Internal (Embedded), and External CSS on the same page to show style priority.
+   2. Write an HTML and CSS program to demonstrate all three ways of applying CSS: Inline, Internal, and External CSS.
+   3. Write a program in HTML & CSS to show the use of different types of CSS selectors (Element, ID, Class, Group, and Universal).
+   4. Write a program in HTML and CSS to show the use of different types of selectors.
+   5. Create a webpage demonstrating CSS combinators: Descendant ( ), Child (>), Adjacent Sibling (+), and General Sibling (~).
+   6. Create a webpage demonstrating CSS pseudo-classes (:hover, :active, :visited, :focus, :first-child) on links, buttons, and inputs.
+   7. Create a webpage demonstrating CSS pseudo-elements (::first-letter, ::first-line, ::before, ::after) on paragraphs.
+   8. Design a webpage demonstrating the CSS Box Model (content, padding, border, and margin) on styled <div> boxes.
+   9. Create a webpage demonstrating the CSS Box Model by applying margin, border, padding, and background-color to two <div> boxes.
+  10. Create a webpage containing three <div> sections with different background colors.
+  11. Create a webpage containing three div sections with different background colors.
+  12. Create a webpage demonstrating CSS background properties (background-color, background-image, background-repeat, background-size, background-position).
+  13. Create a webpage demonstrating CSS linear-gradient and radial-gradient backgrounds.
+  14. Create a webpage showing 5 different CSS border styles (solid, dashed, dotted, double, ridge) and rounded corners (border-radius).
+  15. Create a webpage demonstrating CSS font and text properties (font-family, font-size, font-weight, letter-spacing, line-height, text-decoration, text-transform).
+  16. Create a webpage demonstrating CSS text and font properties (font-family, font-size, font-weight, text-align, text-decoration, and letter-spacing).
+  17. Create a webpage applying text-shadow on headings and box-shadow on content cards.
+  18. Create an interactive button and card using CSS transition and transform (scale, rotate) on hover.
+  19. Create a CSS animation using @keyframes to slide a colored box across the screen or smoothly change its background color.
 
 ================================================================================
-[1/19] CSS_3_Types_Priority.txt
+[1/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q48)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -56,7 +52,7 @@ h1 { color: blue; }
 h2 { color: orange; }
 
 ================================================================================
-[2/19] CSS_3_Types_External.txt
+[2/19]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #16
 Category: CSS & Mini Webpages
@@ -92,7 +88,7 @@ p {
 }
 
 ================================================================================
-[3/19] CSS_Selectors_5_Types.txt
+[3/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q46)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -124,7 +120,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/19] CSS_Selectors_Demo.txt
+[4/19]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #13
 Section: Previous Paper Questions
@@ -165,7 +161,7 @@ h2, p {
 </html>
 
 ================================================================================
-[5/19] CSS_Combinators_Demo.txt
+[5/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q49)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -200,7 +196,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/19] CSS_Pseudo_Classes.txt
+[6/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q50)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -234,7 +230,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/19] CSS_Pseudo_Elements.txt
+[7/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q51)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -262,7 +258,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/19] CSS_Box_Model_Divs.txt
+[8/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q52)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -293,7 +289,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/19] CSS_Box_Model_2Divs.txt
+[9/19]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #17
 Category: CSS & Mini Webpages
@@ -329,7 +325,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/19] Three_Divs_Padded.txt
+[10/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q47)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -352,7 +348,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/19] Three_Divs_Headings.txt
+[11/19]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #14
 Section: Previous Paper Questions
@@ -384,7 +380,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/19] CSS_Background_Props.txt
+[12/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q53)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -414,7 +410,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/19] CSS_Gradients_Demo.txt
+[13/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q63)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -447,7 +443,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/19] CSS_Borders_Radius.txt
+[14/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q54)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -480,7 +476,7 @@ Answer:
 </html>
 
 ================================================================================
-[15/19] CSS_Font_Text_Props.txt
+[15/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q55)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -512,7 +508,7 @@ Answer:
 </html>
 
 ================================================================================
-[16/19] CSS_Text_Font_Props.txt
+[16/19]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #21
 Category: CSS & Mini Webpages
@@ -551,7 +547,7 @@ p {
 </html>
 
 ================================================================================
-[17/19] CSS_Text_Box_Shadow.txt
+[17/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q56)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -584,7 +580,7 @@ Answer:
 </html>
 
 ================================================================================
-[18/19] CSS_Transition_Scale.txt
+[18/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q64)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -627,7 +623,7 @@ Answer:
 </html>
 
 ================================================================================
-[19/19] CSS_Keyframes_Anim.txt
+[19/19]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q65)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)

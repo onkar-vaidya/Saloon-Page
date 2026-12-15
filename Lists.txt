@@ -1,22 +1,18 @@
-================================================================================
-TOPIC: HTML Ordered, Unordered, Nested & Definition Lists (11 Questions)
-================================================================================
-
 Table of Contents:
-   1. OL_5_Fruits_List.txt — Create a webpage containing an ordered list of 5 fruits.
-   2. OL_Ordered_Fruits.txt — Create a webpage containing an ordered list of 5 fruits.
-   3. OL_Roman_Start5.txt — Create an ordered list using uppercase Roman numerals (I, II, III) starting from 5 (start="5").
-   4. UL_Hobbies_Square.txt — Create a webpage containing an unordered list of 5 favorite hobbies using square bullets.
-   5. UL_Languages_Square.txt — Create a webpage containing an unordered list of 5 programming languages with square bullets and a light background color.
-   6. Lists_OL_UL_DL.txt — Create a webpage demonstrating all three HTML list types: ordered (<ol>), unordered (<ul>), and definition (<dl>) lists.
-   7. Nested_List_Frontend.txt — Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
-   8. Nested_List_Fruits.txt — Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
-   9. Nested_List_States.txt — Create a webpage displaying a multi-level nested list of 3 Indian states and 3 cities under each state.
-  10. DL_Web_Technologies.txt — Write HTML code to display a description list (<dl>, <dt>, <dd>) defining 4 web technologies (HTML, CSS, JavaScript, SQL).
-  11. Glossary_DL_5_Terms.txt — Create a glossary of 5 web development terms using a definition list (<dl>, <dt>, <dd>).
+   1. Create a webpage containing an ordered list of 5 fruits.
+   2. Create a webpage containing an ordered list of 5 fruits.
+   3. Create an ordered list using uppercase Roman numerals (I, II, III) starting from 5 (start="5").
+   4. Create a webpage containing an unordered list of 5 favorite hobbies using square bullets.
+   5. Create a webpage containing an unordered list of 5 programming languages with square bullets and a light background color.
+   6. Create a webpage demonstrating all three HTML list types: ordered (<ol>), unordered (<ul>), and definition (<dl>) lists.
+   7. Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
+   8. Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
+   9. Create a webpage displaying a multi-level nested list of 3 Indian states and 3 cities under each state.
+  10. Write HTML code to display a description list (<dl>, <dt>, <dd>) defining 4 web technologies (HTML, CSS, JavaScript, SQL).
+  11. Create a glossary of 5 web development terms using a definition list (<dl>, <dt>, <dd>).
 
 ================================================================================
-[1/11] OL_5_Fruits_List.txt
+[1/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q2)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -44,7 +40,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/11] OL_Ordered_Fruits.txt
+[2/11]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #1
 Section: Previous Paper Questions
@@ -72,7 +68,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/11] OL_Roman_Start5.txt
+[3/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q6)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -99,7 +95,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/11] UL_Hobbies_Square.txt
+[4/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q3)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -127,7 +123,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/11] UL_Languages_Square.txt
+[5/11]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #2
 Category: HTML Basics, Lists, Links & Media
@@ -155,7 +151,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/11] Lists_OL_UL_DL.txt
+[6/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q4)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -196,7 +192,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/11] Nested_List_Frontend.txt
+[7/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q5)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -231,7 +227,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/11] Nested_List_Fruits.txt
+[8/11]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #9
 Section: Previous Paper Questions
@@ -265,7 +261,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/11] Nested_List_States.txt
+[9/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q13)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -309,7 +305,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/11] DL_Web_Technologies.txt
+[10/11]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #3
 Category: HTML Basics, Lists, Links & Media
@@ -340,7 +336,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/11] Glossary_DL_5_Terms.txt
+[11/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q16)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)

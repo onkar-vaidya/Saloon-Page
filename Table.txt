@@ -1,20 +1,16 @@
-================================================================================
-TOPIC: HTML Tables, Timetables, Marksheets, Rowspan & Colspan (9 Questions)
-================================================================================
-
 Table of Contents:
-   1. Timetable_BCA_Navy.txt — Design a webpage showing a timetable using HTML tables with proper rows, columns, borders, background colors, and text colors.
-   2. Timetable_5Day_Yellow.txt — Design a webpage that shows a timetable using HTML tables with proper rows, columns, and borders. Apply background and text colors.
-   3. Marksheet_Thead_Tfoot.txt — Create a Student Marksheet table with columns for Roll No, Name, 3 Subjects, Total, and Grade using <thead>, <tbody>, and <tfoot>.
-   4. Marksheet_Table_Total.txt — Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.
-   5. Result_Rowspan_Colspan.txt — Create an HTML table demonstrating rowspan and colspan (e.g., merging semester headers and subject groups in a BCA result table).
-   6. Fee_Rowspan_Colspan.txt — Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).
-   7. Price_Table_Caption.txt — Create a Product Price List table using <caption>, cellpadding, cellspacing, and alternating row colors.
-   8. Price_List_Alt_Rows.txt — Design a Product Price List webpage using an HTML table with Product ID, Name, Category, and Price, applying cell padding and alternating row colors.
-   9. Nested_Table_Demo.txt — Create a nested HTML table by placing a secondary table inside a cell of an outer table.
+   1. Design a webpage showing a timetable using HTML tables with proper rows, columns, borders, background colors, and text colors.
+   2. Design a webpage that shows a timetable using HTML tables with proper rows, columns, and borders. Apply background and text colors.
+   3. Create a Student Marksheet table with columns for Roll No, Name, 3 Subjects, Total, and Grade using <thead>, <tbody>, and <tfoot>.
+   4. Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.
+   5. Create an HTML table demonstrating rowspan and colspan (e.g., merging semester headers and subject groups in a BCA result table).
+   6. Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).
+   7. Create a Product Price List table using <caption>, cellpadding, cellspacing, and alternating row colors.
+   8. Design a Product Price List webpage using an HTML table with Product ID, Name, Category, and Price, applying cell padding and alternating row colors.
+   9. Create a nested HTML table by placing a secondary table inside a cell of an outer table.
 
 ================================================================================
-[1/9] Timetable_BCA_Navy.txt
+[1/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q31)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -61,7 +57,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/9] Timetable_5Day_Yellow.txt
+[2/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #2
 Section: Previous Paper Questions
@@ -120,7 +116,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/9] Marksheet_Thead_Tfoot.txt
+[3/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q32)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -179,7 +175,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/9] Marksheet_Table_Total.txt
+[4/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #9
 Category: HTML Tables & Forms
@@ -234,7 +230,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/9] Result_Rowspan_Colspan.txt
+[5/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q33)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -276,7 +272,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/9] Fee_Rowspan_Colspan.txt
+[6/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #10
 Category: HTML Tables & Forms
@@ -316,7 +312,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/9] Price_Table_Caption.txt
+[7/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q34)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -359,7 +355,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/9] Price_List_Alt_Rows.txt
+[8/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #14
 Category: HTML Tables & Forms
@@ -412,7 +408,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/9] Nested_Table_Demo.txt
+[9/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q35)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)

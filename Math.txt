@@ -1,31 +1,27 @@
-================================================================================
-TOPIC: JavaScript Math, Calculations, Loops, Conditions & Number Arrays (20 Questions)
-================================================================================
-
 Table of Contents:
-   1. JS_Calculator_Add_Div.txt — Create a Simple Calculator webpage with two number inputs and buttons for Add, Subtract, Multiply, and Divide.
-   2. JS_Calculator_Symbols.txt — Write a JavaScript program to build a simple calculator that performs Addition, Subtraction, Multiplication, and Division of two numbers.
-   3. JS_Pos_Neg_Zero_Input.txt — Write a JavaScript program to check whether the entered number is Positive, Negative, or Zero.
-   4. JS_Pos_Neg_Zero_Prompt.txt — Write a JavaScript program to check whether an entered number is Positive, Negative, or Zero.
-   5. JS_Even_Odd_Input.txt — Write a JavaScript program to check whether an entered number is Even or Odd.
-   6. JS_Even_Odd_Prompt.txt — Write a JavaScript program to check whether an entered number is Even or Odd.
-   7. JS_Largest_Of_3_Input.txt — Write a JavaScript program to find the largest among three numbers entered by the user.
-   8. JS_Largest_Of_3_Prompt.txt — Write a JavaScript program to find the largest of three numbers entered via prompt().
-   9. JS_Weekday_Switch.txt — Write a JavaScript program using switch-case to display the day of the week based on a number (1 to 7).
-  10. JS_Voting_Age_Check.txt — Write a JavaScript program to check whether a person is eligible to vote (age 18 or above) using if-else.
-  11. JS_Mult_Table_Input.txt — Write a JavaScript program to print the multiplication table of a given number.
-  12. JS_Mult_Table_Loop.txt — Write a JavaScript program to print the multiplication table of a given number using a for loop.
-  13. JS_Prime_Check_Func.txt — Write a JavaScript function to check whether a given number is Prime or not.
-  14. JS_Factorial_Func.txt — Write a JavaScript function to calculate the Factorial of a given number.
-  15. JS_Factorial_Input.txt — Write a JavaScript program to find the factorial of a number entered by the user.
-  16. JS_Fibonacci_Series.txt — Write a JavaScript program to print the Fibonacci series up to n terms.
-  17. JS_Sum_Of_Digits.txt — Write a JavaScript function to calculate the sum of digits of a given number (e.g., 123 → 6).
-  18. JS_Shapes_Area_Funcs.txt — Write a JavaScript program using functions to calculate the Area of a Circle, Rectangle, and Triangle.
-  19. JS_Sort_Array_Asc_Desc.txt — Write a JavaScript program to sort an array of numbers in ascending and descending order.
-  20. JS_2D_Matrix_Array.txt — Write a JavaScript program to accept and display elements of a 2D array (matrix).
+   1. Create a Simple Calculator webpage with two number inputs and buttons for Add, Subtract, Multiply, and Divide.
+   2. Write a JavaScript program to build a simple calculator that performs Addition, Subtraction, Multiplication, and Division of two numbers.
+   3. Write a JavaScript program to check whether the entered number is Positive, Negative, or Zero.
+   4. Write a JavaScript program to check whether an entered number is Positive, Negative, or Zero.
+   5. Write a JavaScript program to check whether an entered number is Even or Odd.
+   6. Write a JavaScript program to check whether an entered number is Even or Odd.
+   7. Write a JavaScript program to find the largest among three numbers entered by the user.
+   8. Write a JavaScript program to find the largest of three numbers entered via prompt().
+   9. Write a JavaScript program using switch-case to display the day of the week based on a number (1 to 7).
+  10. Write a JavaScript program to check whether a person is eligible to vote (age 18 or above) using if-else.
+  11. Write a JavaScript program to print the multiplication table of a given number.
+  12. Write a JavaScript program to print the multiplication table of a given number using a for loop.
+  13. Write a JavaScript function to check whether a given number is Prime or not.
+  14. Write a JavaScript function to calculate the Factorial of a given number.
+  15. Write a JavaScript program to find the factorial of a number entered by the user.
+  16. Write a JavaScript program to print the Fibonacci series up to n terms.
+  17. Write a JavaScript function to calculate the sum of digits of a given number (e.g., 123 → 6).
+  18. Write a JavaScript program using functions to calculate the Area of a Circle, Rectangle, and Triangle.
+  19. Write a JavaScript program to sort an array of numbers in ascending and descending order.
+  20. Write a JavaScript program to accept and display elements of a 2D array (matrix).
 
 ================================================================================
-[1/20] JS_Calculator_Add_Div.txt
+[1/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q96)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -65,7 +61,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/20] JS_Calculator_Symbols.txt
+[2/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #25
 Category: Basic JavaScript
@@ -105,7 +101,7 @@ function calc(op) {
 </html>
 
 ================================================================================
-[3/20] JS_Pos_Neg_Zero_Input.txt
+[3/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #5
 Section: Previous Paper Questions
@@ -141,7 +137,7 @@ function checkNumber() {
 </html>
 
 ================================================================================
-[4/20] JS_Pos_Neg_Zero_Prompt.txt
+[4/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q79)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -171,7 +167,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/20] JS_Even_Odd_Input.txt
+[5/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #23
 Category: Basic JavaScript
@@ -205,7 +201,7 @@ function checkEvenOdd() {
 </html>
 
 ================================================================================
-[6/20] JS_Even_Odd_Prompt.txt
+[6/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q80)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -233,7 +229,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/20] JS_Largest_Of_3_Input.txt
+[7/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #24
 Category: Basic JavaScript
@@ -270,7 +266,7 @@ function findLargest() {
 </html>
 
 ================================================================================
-[8/20] JS_Largest_Of_3_Prompt.txt
+[8/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q81)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -297,7 +293,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/20] JS_Weekday_Switch.txt
+[9/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q82)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -330,7 +326,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/20] JS_Voting_Age_Check.txt
+[10/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #27
 Category: Basic JavaScript
@@ -364,7 +360,7 @@ function checkAge() {
 </html>
 
 ================================================================================
-[11/20] JS_Mult_Table_Input.txt
+[11/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #26
 Category: Basic JavaScript
@@ -398,7 +394,7 @@ function printTable() {
 </html>
 
 ================================================================================
-[12/20] JS_Mult_Table_Loop.txt
+[12/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q83)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -424,7 +420,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/20] JS_Prime_Check_Func.txt
+[13/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q84)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -456,7 +452,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/20] JS_Factorial_Func.txt
+[14/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q85)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -488,7 +484,7 @@ Answer:
 </html>
 
 ================================================================================
-[15/20] JS_Factorial_Input.txt
+[15/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #28
 Category: Basic JavaScript
@@ -522,7 +518,7 @@ function findFactorial() {
 </html>
 
 ================================================================================
-[16/20] JS_Fibonacci_Series.txt
+[16/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q86)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -552,7 +548,7 @@ Answer:
 </html>
 
 ================================================================================
-[17/20] JS_Sum_Of_Digits.txt
+[17/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q87)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -585,7 +581,7 @@ Answer:
 </html>
 
 ================================================================================
-[18/20] JS_Shapes_Area_Funcs.txt
+[18/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q89)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -614,7 +610,7 @@ Answer:
 </html>
 
 ================================================================================
-[19/20] JS_Sort_Array_Asc_Desc.txt
+[19/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q90)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -641,7 +637,7 @@ Answer:
 </html>
 
 ================================================================================
-[20/20] JS_2D_Matrix_Array.txt
+[20/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q91)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)

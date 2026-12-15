@@ -1,20 +1,16 @@
-================================================================================
-TOPIC: JavaScript DOM Manipulation, Events, Popups, Clock & Strings (9 Questions)
-================================================================================
-
 Table of Contents:
-   1. JS_Alert_Confirm_Prompt.txt — Write a JavaScript program demonstrating popup boxes (alert(), confirm(), and prompt()) and printing the user's input on the webpage.
-   2. JS_Dialog_Boxes_Btns.txt — Write a JavaScript program to demonstrate alert(), confirm(), and prompt() dialog boxes using buttons.
-   3. JS_DOM_Text_Color.txt — Create a webpage with a button that changes a paragraph's text and font color using document.getElementById().
-   4. JS_BgColor_Buttons.txt — Create a webpage with Red, Green, and Blue buttons that dynamically change the page's background color on click (onclick).
-   5. JS_Mouse_Key_Events.txt — Create a webpage demonstrating JavaScript events: onclick, ondblclick, onmouseover, onmouseout, and onkeyup.
-   6. JS_Digital_Clock.txt — Create a Live Digital Clock webpage displaying current time and date using JavaScript's Date() object and setInterval().
-   7. JS_Bulb_Image_Toggle.txt — Create an interactive Image Toggle (e.g., Light Bulb ON / OFF) that swaps the <img> source when a button is clicked.
-   8. JS_Reverse_Palindrome.txt — Write a JavaScript program to reverse a string or number and check if it is a Palindrome.
-   9. JS_Vowels_Case_String.txt — Write a JavaScript program to count the number of vowels in an input string and display its length, uppercase, and lowercase versions.
+   1. Write a JavaScript program demonstrating popup boxes (alert(), confirm(), and prompt()) and printing the user's input on the webpage.
+   2. Write a JavaScript program to demonstrate alert(), confirm(), and prompt() dialog boxes using buttons.
+   3. Create a webpage with a button that changes a paragraph's text and font color using document.getElementById().
+   4. Create a webpage with Red, Green, and Blue buttons that dynamically change the page's background color on click (onclick).
+   5. Create a webpage demonstrating JavaScript events: onclick, ondblclick, onmouseover, onmouseout, and onkeyup.
+   6. Create a Live Digital Clock webpage displaying current time and date using JavaScript's Date() object and setInterval().
+   7. Create an interactive Image Toggle (e.g., Light Bulb ON / OFF) that swaps the <img> source when a button is clicked.
+   8. Write a JavaScript program to reverse a string or number and check if it is a Palindrome.
+   9. Write a JavaScript program to count the number of vowels in an input string and display its length, uppercase, and lowercase versions.
 
 ================================================================================
-[1/9] JS_Alert_Confirm_Prompt.txt
+[1/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q93)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -44,7 +40,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/9] JS_Dialog_Boxes_Btns.txt
+[2/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #29
 Category: Basic JavaScript
@@ -82,7 +78,7 @@ function showPrompt() {
 </html>
 
 ================================================================================
-[3/9] JS_DOM_Text_Color.txt
+[3/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q94)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -112,7 +108,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/9] JS_BgColor_Buttons.txt
+[4/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q95)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -136,7 +132,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/9] JS_Mouse_Key_Events.txt
+[5/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q98)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -166,7 +162,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/9] JS_Digital_Clock.txt
+[6/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q99)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -196,7 +192,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/9] JS_Bulb_Image_Toggle.txt
+[7/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q100)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -219,7 +215,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/9] JS_Reverse_Palindrome.txt
+[8/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q88)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -249,7 +245,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/9] JS_Vowels_Case_String.txt
+[9/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q92)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)

@@ -1,24 +1,20 @@
-================================================================================
-TOPIC: Complete HTML & CSS Mini-Webpages, Cards, Menus, Resumes & Posters (13 Questions)
-================================================================================
-
 Table of Contents:
-   1. Birthday_Card_Pink.txt — Write HTML and CSS code to create an attractive birthday party invitation card with venue, date, time, and decorative styling.
-   2. Birthday_Card_Orange.txt — Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.
-   3. Portfolio_Card_Box.txt — Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
-   4. Portfolio_Rahul_Sections.txt — Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
-   5. Resume_CV_Page_CSS.txt — Create a structured Resume / CV webpage with Education, Skills, Projects, and Contact sections styled with CSS.
-   6. Resume_BioData_CSS.txt — Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.
-   7. Restaurant_Menu_Georgia.txt — Create a Restaurant Menu Card webpage with starters, main course, desserts, prices, and CSS styling.
-   8. Restaurant_Spice_Garden.txt — Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.
-   9. Product_Card_Hover.txt — Create an E-Commerce Product Card displaying a product photo, title, price, short description, and a hover-styled "Buy Now" button.
-  10. Tourism_Pune_Header.txt — Create a Travel Destination webpage (e.g., Pune Tourism) with a banner header, photo, description, and bullet list of attractions.
-  11. Header_Dept_Homepage.txt — Create a College Department Homepage with a header, navigation menu, main content area, notice sidebar, and footer.
-  12. College_Event_Poster.txt — Design a College Event Notice or Poster webpage using HTML and CSS with a bordered box, colored background, event title, date/venue details, and a styled Register button.
-  13. Blog_Article_Quote.txt — Create a Blog Article webpage featuring a title, author/date metadata, formatted paragraphs, a styled blockquote, and category tags.
+   1. Write HTML and CSS code to create an attractive birthday party invitation card with venue, date, time, and decorative styling.
+   2. Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.
+   3. Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
+   4. Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
+   5. Create a structured Resume / CV webpage with Education, Skills, Projects, and Contact sections styled with CSS.
+   6. Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.
+   7. Create a Restaurant Menu Card webpage with starters, main course, desserts, prices, and CSS styling.
+   8. Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.
+   9. Create an E-Commerce Product Card displaying a product photo, title, price, short description, and a hover-styled "Buy Now" button.
+  10. Create a Travel Destination webpage (e.g., Pune Tourism) with a banner header, photo, description, and bullet list of attractions.
+  11. Create a College Department Homepage with a header, navigation menu, main content area, notice sidebar, and footer.
+  12. Design a College Event Notice or Poster webpage using HTML and CSS with a bordered box, colored background, event title, date/venue details, and a styled Register button.
+  13. Create a Blog Article webpage featuring a title, author/date metadata, formatted paragraphs, a styled blockquote, and category tags.
 
 ================================================================================
-[1/13] Birthday_Card_Pink.txt
+[1/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q69)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -59,7 +55,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/13] Birthday_Card_Orange.txt
+[2/13]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #3
 Section: Previous Paper Questions
@@ -113,7 +109,7 @@ p {
 </html>
 
 ================================================================================
-[3/13] Portfolio_Card_Box.txt
+[3/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q70)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -151,7 +147,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/13] Portfolio_Rahul_Sections.txt
+[4/13]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #4
 Section: Previous Paper Questions
@@ -206,7 +202,7 @@ h1, h2 {
 </html>
 
 ================================================================================
-[5/13] Resume_CV_Page_CSS.txt
+[5/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q71)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -244,7 +240,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/13] Resume_BioData_CSS.txt
+[6/13]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #20
 Category: CSS & Mini Webpages
@@ -314,7 +310,7 @@ th, td {
 </html>
 
 ================================================================================
-[7/13] Restaurant_Menu_Georgia.txt
+[7/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q72)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -351,7 +347,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/13] Restaurant_Spice_Garden.txt
+[8/13]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #19
 Category: CSS & Mini Webpages
@@ -405,7 +401,7 @@ h1, h2 {
 </html>
 
 ================================================================================
-[9/13] Product_Card_Hover.txt
+[9/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q73)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -437,7 +433,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/13] Tourism_Pune_Header.txt
+[10/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q75)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -476,7 +472,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/13] Header_Dept_Homepage.txt
+[11/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q76)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -517,7 +513,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/13] College_Event_Poster.txt
+[12/13]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #22
 Category: CSS & Mini Webpages
@@ -569,7 +565,7 @@ h1 {
 </html>
 
 ================================================================================
-[13/13] Blog_Article_Quote.txt
+[13/13]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q78)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)

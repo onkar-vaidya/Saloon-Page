@@ -1,31 +1,27 @@
-================================================================================
-TOPIC: Hyperlinks, Navigation Anchors, Images, Audio, Video & Iframes (20 Questions)
-================================================================================
-
 Table of Contents:
-   1. Link_Website_Click.txt — Create a webpage with a clickable hyperlink to a website.
-   2. Link_New_Tab_Blank.txt — Create a webpage with a clickable hyperlink to a website (opening in a new tab using target="_blank").
-   3. Links_Internal_External.txt — Create a webpage containing internal links and external links for navigation.
-   4. Links_Nav_About_Contact.txt — Create a webpage containing internal links and external links for navigation.
-   5. Links_Gmail_Photo_Jump.txt — Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and add links jumping within the same page.
-   6. Links_Gmail_Logo_Top.txt — Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and create links within the same page.
-   7. Links_Mailto_And_Tel.txt — Create a webpage with clickable email (mailto:) and phone number (tel:) links.
-   8. Links_Mailto_Tel_Blank.txt — Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target="_blank").
-   9. Long_Page_Back_Top.txt — Create a long multi-section webpage with a working "Back to Top" bookmark link at the bottom.
-  10. Single_Page_Sections.txt — Create a single webpage with three sections (Home, About, Contact) and navigation links at the top that jump directly to each section.
-  11. Mini_Site_3_Pages.txt — Create a 3-page connected mini-website (home.html, about.html, contact.html) linked via relative URLs.
-  12. Image_Display_Alt.txt — Create a webpage displaying an image with proper width, height, and alt attributes.
-  13. Image_Width_Height.txt — Create a webpage displaying an image with proper width and height.
-  14. Three_Images_Borders.txt — Create a webpage displaying 3 images side by side with fixed width, height, alt text, and borders.
-  15. Gallery_Figure_Caption.txt — Create a 4-photo gallery with captions using <figure> and <figcaption> tags.
-  16. Image_Map_Area_Links.txt — Create a clickable image map using <map> and <area> tags linking different parts of an image to different URLs.
-  17. Audio_Player_Controls.txt — Create a webpage that embeds an audio player using the HTML5 <audio> tag with controls.
-  18. Video_Player_Poster.txt — Create a webpage that embeds a video player using the HTML5 <video> tag with controls, width, height, and poster.
-  19. Audio_Video_Controls.txt — Create a webpage that embeds an audio file and a video file with playback controls using HTML5 <audio> and <video> tags.
-  20. Iframe_Embed_Page.txt — Create a webpage that embeds another webpage or map using an <iframe> tag with custom dimensions.
+   1. Create a webpage with a clickable hyperlink to a website.
+   2. Create a webpage with a clickable hyperlink to a website (opening in a new tab using target="_blank").
+   3. Create a webpage containing internal links and external links for navigation.
+   4. Create a webpage containing internal links and external links for navigation.
+   5. Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and add links jumping within the same page.
+   6. Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and create links within the same page.
+   7. Create a webpage with clickable email (mailto:) and phone number (tel:) links.
+   8. Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target="_blank").
+   9. Create a long multi-section webpage with a working "Back to Top" bookmark link at the bottom.
+  10. Create a single webpage with three sections (Home, About, Contact) and navigation links at the top that jump directly to each section.
+  11. Create a 3-page connected mini-website (home.html, about.html, contact.html) linked via relative URLs.
+  12. Create a webpage displaying an image with proper width, height, and alt attributes.
+  13. Create a webpage displaying an image with proper width and height.
+  14. Create a webpage displaying 3 images side by side with fixed width, height, alt text, and borders.
+  15. Create a 4-photo gallery with captions using <figure> and <figcaption> tags.
+  16. Create a clickable image map using <map> and <area> tags linking different parts of an image to different URLs.
+  17. Create a webpage that embeds an audio player using the HTML5 <audio> tag with controls.
+  18. Create a webpage that embeds a video player using the HTML5 <video> tag with controls, width, height, and poster.
+  19. Create a webpage that embeds an audio file and a video file with playback controls using HTML5 <audio> and <video> tags.
+  20. Create a webpage that embeds another webpage or map using an <iframe> tag with custom dimensions.
 
 ================================================================================
-[1/20] Link_Website_Click.txt
+[1/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #12
 Section: Previous Paper Questions
@@ -47,7 +43,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/20] Link_New_Tab_Blank.txt
+[2/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q19)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -69,7 +65,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/20] Links_Internal_External.txt
+[3/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q20)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -97,7 +93,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/20] Links_Nav_About_Contact.txt
+[4/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #7
 Section: Previous Paper Questions
@@ -128,7 +124,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/20] Links_Gmail_Photo_Jump.txt
+[5/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q21)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -163,7 +159,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/20] Links_Gmail_Logo_Top.txt
+[6/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #10
 Section: Previous Paper Questions
@@ -190,7 +186,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/20] Links_Mailto_And_Tel.txt
+[7/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q23)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -213,7 +209,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/20] Links_Mailto_Tel_Blank.txt
+[8/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #6
 Category: HTML Basics, Lists, Links & Media
@@ -236,7 +232,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/20] Long_Page_Back_Top.txt
+[9/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q26)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -270,7 +266,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/20] Single_Page_Sections.txt
+[10/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #7
 Category: HTML Basics, Lists, Links & Media
@@ -308,7 +304,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/20] Mini_Site_3_Pages.txt
+[11/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q24)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -352,7 +348,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/20] Image_Display_Alt.txt
+[12/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q22)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -374,7 +370,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/20] Image_Width_Height.txt
+[13/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #11
 Section: Previous Paper Questions
@@ -396,7 +392,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/20] Three_Images_Borders.txt
+[14/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #5
 Category: HTML Basics, Lists, Links & Media
@@ -420,7 +416,7 @@ Answer:
 </html>
 
 ================================================================================
-[15/20] Gallery_Figure_Caption.txt
+[15/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q25)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -457,7 +453,7 @@ Answer:
 </html>
 
 ================================================================================
-[16/20] Image_Map_Area_Links.txt
+[16/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q30)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -484,7 +480,7 @@ Answer:
 </html>
 
 ================================================================================
-[17/20] Audio_Player_Controls.txt
+[17/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q27)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -509,7 +505,7 @@ Answer:
 </html>
 
 ================================================================================
-[18/20] Video_Player_Poster.txt
+[18/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q28)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -534,7 +530,7 @@ Answer:
 </html>
 
 ================================================================================
-[19/20] Audio_Video_Controls.txt
+[19/20]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #8
 Category: HTML Basics, Lists, Links & Media
@@ -562,7 +558,7 @@ Answer:
 </html>
 
 ================================================================================
-[20/20] Iframe_Embed_Page.txt
+[20/20]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q29)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)

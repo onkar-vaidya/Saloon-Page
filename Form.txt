@@ -1,28 +1,24 @@
-================================================================================
-TOPIC: HTML Forms, Input Controls, Login Pages & Form Validation (17 Questions)
-================================================================================
-
 Table of Contents:
-   1. Admission_Form_HTML5.txt — Create a College Admission Inquiry Form using HTML5 input types (email, number, date, tel) and the required attribute.
-   2. Contact_Form_Select.txt — Create a Contact Us Form with Name, Email, Subject dropdown, Message textarea, and a Submit button.
-   3. Datalist_Autocomplete.txt — Create a City/Course selection form using <datalist> to provide autocomplete suggestions.
-   4. Feedback_Fieldset_Form.txt — Create a College Feedback Form using <fieldset> and <legend> to organize personal info and rating options.
-   5. Feedback_Rating_Form.txt — Create a Feedback Form using HTML with Name, Email, Rating (radio buttons 1 to 5), Comments (<textarea>), and a Submit button.
-   6. Food_Order_Form.txt — Create an Online Food Order Form with menu item checkboxes, quantity selectors, delivery address, and payment method options.
-   7. HTML5_Input_Types.txt — Create an HTML5 form showcasing new input types: email, date, time, color, range, number, and file.
-   8. Job_Form_Validation.txt — Create a Job Application Form using HTML5 built-in validation attributes (required, placeholder, maxlength, min, max, pattern).
-   9. Login_Box_Centered.txt — Create a modern Login Box centered both vertically and horizontally on the page using CSS Flexbox.
-  10. Login_Form_Remember.txt — Design a User Login Form with Username, Password, "Remember Me" checkbox, and Submit button.
-  11. Login_Page_CSS.txt — Create a simple Login Page using HTML and CSS with Username, Password, a "Remember Me" checkbox, and a styled Login button.
-  12. Optgroup_Menu_Select.txt — Create a Menu Selection Form using <optgroup> to group options inside a <select> dropdown.
-  13. Student_Reg_Address_Form.txt — Design a Student Registration Form containing text fields, password, radio buttons (Gender), checkboxes (Hobbies), a dropdown (<select> for Course), textarea (Address), and Submit/Reset buttons.
-  14. Student_Reg_Email_Form.txt — Design a Student Registration Form using HTML containing text inputs (Name, Email), password, radio buttons (Gender), checkboxes (Hobbies), a dropdown menu (Course), and Submit/Reset buttons.
-  15. Ticket_Booking_Form.txt — Create a Bus/Train Ticket Booking Form with source/destination dropdowns, journey date, passenger count, and class radio buttons.
-  16. JS_Form_Validation.txt — Create a JavaScript Form Validation script for a registration form (check empty Name, valid Email containing @, and Password length ≥ 6).
-  17. JS_Login_Empty_Check.txt — Write a JavaScript program to validate a login form so that it shows an alert if the Username or Password field is left empty.
+   1. Create a College Admission Inquiry Form using HTML5 input types (email, number, date, tel) and the required attribute.
+   2. Create a Contact Us Form with Name, Email, Subject dropdown, Message textarea, and a Submit button.
+   3. Create a City/Course selection form using <datalist> to provide autocomplete suggestions.
+   4. Create a College Feedback Form using <fieldset> and <legend> to organize personal info and rating options.
+   5. Create a Feedback Form using HTML with Name, Email, Rating (radio buttons 1 to 5), Comments (<textarea>), and a Submit button.
+   6. Create an Online Food Order Form with menu item checkboxes, quantity selectors, delivery address, and payment method options.
+   7. Create an HTML5 form showcasing new input types: email, date, time, color, range, number, and file.
+   8. Create a Job Application Form using HTML5 built-in validation attributes (required, placeholder, maxlength, min, max, pattern).
+   9. Create a modern Login Box centered both vertically and horizontally on the page using CSS Flexbox.
+  10. Design a User Login Form with Username, Password, "Remember Me" checkbox, and Submit button.
+  11. Create a simple Login Page using HTML and CSS with Username, Password, a "Remember Me" checkbox, and a styled Login button.
+  12. Create a Menu Selection Form using <optgroup> to group options inside a <select> dropdown.
+  13. Design a Student Registration Form containing text fields, password, radio buttons (Gender), checkboxes (Hobbies), a dropdown (<select> for Course), textarea (Address), and Submit/Reset buttons.
+  14. Design a Student Registration Form using HTML containing text inputs (Name, Email), password, radio buttons (Gender), checkboxes (Hobbies), a dropdown menu (Course), and Submit/Reset buttons.
+  15. Create a Bus/Train Ticket Booking Form with source/destination dropdowns, journey date, passenger count, and class radio buttons.
+  16. Create a JavaScript Form Validation script for a registration form (check empty Name, valid Email containing @, and Password length ≥ 6).
+  17. Write a JavaScript program to validate a login form so that it shows an alert if the Username or Password field is left empty.
 
 ================================================================================
-[1/17] Admission_Form_HTML5.txt
+[1/17]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #15
 Category: HTML Tables & Forms
@@ -51,7 +47,7 @@ Phone: <input type="tel" required><br><br>
 </html>
 
 ================================================================================
-[2/17] Contact_Form_Select.txt
+[2/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q43)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -85,7 +81,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/17] Datalist_Autocomplete.txt
+[3/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q44)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -117,7 +113,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/17] Feedback_Fieldset_Form.txt
+[4/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q38)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -154,7 +150,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/17] Feedback_Rating_Form.txt
+[5/17]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #13
 Category: HTML Tables & Forms
@@ -188,7 +184,7 @@ Comments:<br>
 </html>
 
 ================================================================================
-[6/17] Food_Order_Form.txt
+[6/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q42)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -222,7 +218,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/17] HTML5_Input_Types.txt
+[7/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q39)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -253,7 +249,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/17] Job_Form_Validation.txt
+[8/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q40)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -281,7 +277,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/17] Login_Box_Centered.txt
+[9/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q77)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -326,7 +322,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/17] Login_Form_Remember.txt
+[10/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q37)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -353,7 +349,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/17] Login_Page_CSS.txt
+[11/17]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #12
 Category: HTML Tables & Forms
@@ -410,7 +406,7 @@ Password:<br>
 </html>
 
 ================================================================================
-[12/17] Optgroup_Menu_Select.txt
+[12/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q45)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -449,7 +445,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/17] Student_Reg_Address_Form.txt
+[13/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q36)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -491,7 +487,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/17] Student_Reg_Email_Form.txt
+[14/17]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #11
 Category: HTML Tables & Forms
@@ -532,7 +528,7 @@ Course:
 </html>
 
 ================================================================================
-[15/17] Ticket_Booking_Form.txt
+[15/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q41)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -573,7 +569,7 @@ Answer:
 </html>
 
 ================================================================================
-[16/17] JS_Form_Validation.txt
+[16/17]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q97)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -614,7 +610,7 @@ Answer:
 </html>
 
 ================================================================================
-[17/17] JS_Login_Empty_Check.txt
+[17/17]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #30
 Category: Basic JavaScript

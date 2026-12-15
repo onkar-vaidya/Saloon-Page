@@ -1,22 +1,18 @@
-================================================================================
-TOPIC: CSS Display, Position, Float, Flexbox, Grid, Navbars & Media Queries (11 Questions)
-================================================================================
-
 Table of Contents:
-   1. CSS_Display_Modes.txt — Create a webpage demonstrating CSS display property values: block, inline, inline-block, and none.
-   2. CSS_Position_5_Types.txt — Create a webpage demonstrating CSS position values (static, relative, absolute, fixed, and sticky).
-   3. CSS_Float_Clear_Wrap.txt — Create a webpage using CSS float (left / right) and clear to wrap text cleanly around an image.
-   4. CSS_Overflow_Modes.txt — Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
-   5. CSS_Opacity_Z_Index.txt — Create a webpage demonstrating CSS opacity and z-index with overlapping <div> elements.
-   6. Navbar_Float_Hover.txt — Create a horizontal Navigation Bar using an unordered list (<ul>) and CSS with hover effects.
-   7. Navbar_InlineBlock_Hover.txt — Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
-   8. Flexbox_3_Cards_Row.txt — Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
-   9. CSS_Grid_Photo_Layout.txt — Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
-  10. Pricing_Table_Flex.txt — Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
-  11. Media_Query_Responsive.txt — Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
+   1. Create a webpage demonstrating CSS display property values: block, inline, inline-block, and none.
+   2. Create a webpage demonstrating CSS position values (static, relative, absolute, fixed, and sticky).
+   3. Create a webpage using CSS float (left / right) and clear to wrap text cleanly around an image.
+   4. Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
+   5. Create a webpage demonstrating CSS opacity and z-index with overlapping <div> elements.
+   6. Create a horizontal Navigation Bar using an unordered list (<ul>) and CSS with hover effects.
+   7. Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
+   8. Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
+   9. Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
+  10. Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
+  11. Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
 
 ================================================================================
-[1/11] CSS_Display_Modes.txt
+[1/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q57)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -47,7 +43,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/11] CSS_Position_5_Types.txt
+[2/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q59)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -80,7 +76,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/11] CSS_Float_Clear_Wrap.txt
+[3/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q60)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -107,7 +103,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/11] CSS_Overflow_Modes.txt
+[4/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q66)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -138,7 +134,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/11] CSS_Opacity_Z_Index.txt
+[5/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q68)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -172,7 +168,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/11] Navbar_Float_Hover.txt
+[6/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q58)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -204,7 +200,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/11] Navbar_InlineBlock_Hover.txt
+[7/11]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #18
 Category: CSS & Mini Webpages
@@ -250,7 +246,7 @@ li a:hover {
 </html>
 
 ================================================================================
-[8/11] Flexbox_3_Cards_Row.txt
+[8/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q61)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -290,7 +286,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/11] CSS_Grid_Photo_Layout.txt
+[9/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q62)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -324,7 +320,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/11] Pricing_Table_Flex.txt
+[10/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q74)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -365,7 +361,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/11] Media_Query_Responsive.txt
+[11/11]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q67)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)

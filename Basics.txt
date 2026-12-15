@@ -1,26 +1,22 @@
-================================================================================
-TOPIC: HTML Headings, Text Formatting, Semantic Tags, Quotes & Entities (15 Questions)
-================================================================================
-
 Table of Contents:
-   1. Headings_H1_H6.txt — Create a webpage with different heading tags from <h1> to <h6>.
-   2. HTML_Heading_Tags.txt — Create a webpage with different heading tags from <h1> to <h6>.
-   3. Text_Format_Strong_Big.txt — Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
-   4. Text_Format_Sub_Sup.txt — Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
-   5. Formulas_Sub_Sup.txt — Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
-   6. Preformatted_Pre_Tag.txt — Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
-   7. Quotes_Blockquote_Cite.txt — Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
-   8. HTML_Char_Entities.txt — Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
-   9. Header_Semantic_Layout.txt — Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
-  10. FAQ_Details_Summary.txt — Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
-  11. Banner_Marquee_Notice.txt — Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
-  12. College_Info_HR_BR.txt — Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
-  13. Car_Aura_BgColor_Attr.txt — Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
-  14. Car_Aura_Inline_CSS.txt — Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
-  15. Favorite_City_Pune.txt — Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
+   1. Create a webpage with different heading tags from <h1> to <h6>.
+   2. Create a webpage with different heading tags from <h1> to <h6>.
+   3. Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
+   4. Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
+   5. Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
+   6. Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
+   7. Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
+   8. Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
+   9. Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
+  10. Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
+  11. Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
+  12. Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
+  13. Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
+  14. Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
+  15. Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
 
 ================================================================================
-[1/15] Headings_H1_H6.txt
+[1/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q1)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -46,7 +42,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/15] HTML_Heading_Tags.txt
+[2/15]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #8
 Section: Previous Paper Questions
@@ -72,7 +68,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/15] Text_Format_Strong_Big.txt
+[3/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q7)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -102,7 +98,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/15] Text_Format_Sub_Sup.txt
+[4/15]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #1
 Category: HTML Basics, Lists, Links & Media
@@ -130,7 +126,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/15] Formulas_Sub_Sup.txt
+[5/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q8)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -158,7 +154,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/15] Preformatted_Pre_Tag.txt
+[6/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q11)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -194,7 +190,7 @@ int main() {
 </html>
 
 ================================================================================
-[7/15] Quotes_Blockquote_Cite.txt
+[7/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q12)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -222,7 +218,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/15] HTML_Char_Entities.txt
+[8/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q15)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -250,7 +246,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/15] Header_Semantic_Layout.txt
+[9/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q17)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -296,7 +292,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/15] FAQ_Details_Summary.txt
+[10/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q14)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -329,7 +325,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/15] Banner_Marquee_Notice.txt
+[11/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q18)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -359,7 +355,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/15] College_Info_HR_BR.txt
+[12/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q9)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -388,7 +384,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/15] Car_Aura_BgColor_Attr.txt
+[13/15]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q10)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -415,7 +411,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/15] Car_Aura_Inline_CSS.txt
+[14/15]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #6
 Section: Previous Paper Questions
@@ -442,7 +438,7 @@ Answer:
 </html>
 
 ================================================================================
-[15/15] Favorite_City_Pune.txt
+[15/15]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #4
 Category: HTML Basics, Lists, Links & Media
