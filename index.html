@@ -125,7 +125,7 @@
 
     function renderSidebar() {
       list.innerHTML = FILES.map(f => {
-        const path = 'Topics/' + encodeURIComponent(f.name);
+        const path = encodeURIComponent(f.name);
         const cls = f.name === activeFile ? ' class="active-item"' : '';
         return `<li${cls}><a href="${path}" data-file="${f.name}">${f.name} (${f.count})</a><a class="raw-link" href="${path}" target="_blank">[Raw]</a></li>`;
       }).join('');
@@ -164,7 +164,7 @@
     async function loadFile(fname) {
       activeFile = fname;
       fileNameEl.textContent = fname;
-      const path = 'Topics/' + encodeURIComponent(fname);
+      const path = encodeURIComponent(fname);
       rawHeaderLink.href = path;
       codeView.textContent = 'Loading...';
       filterInput.value = '';
