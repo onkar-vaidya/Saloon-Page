@@ -1,0 +1,34 @@
+Source: TMV AWD 100 Practical Questions (Q70)
+Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
+
+Question:
+Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Personal Portfolio</title>
+  <style>
+    body { font-family: Arial; margin: 30px; background: #f4f4f4; }
+    .box { background: white; padding: 20px; border-radius: 8px; max-width: 600px; margin: auto; }
+    h1, h2 { color: #1b365d; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Onkar Vaidya</h1>
+    <p>BCA (Cyber Security) Student | Web Developer</p>
+    <hr>
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python &amp; Java</li>
+      <li>SQL &amp; Linux</li>
+    </ul>
+    <h2>Contact</h2>
+    <p>Email: onkar@example.com<br>City: Pune, Maharashtra</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #10
+Category: HTML Tables & Forms
+
+Question:
+Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rowspan and Colspan</title>
+</head>
+<body>
+<h2>Course Fee Table</h2>
+<table border="1" cellpadding="8">
+<tr>
+<th colspan="3">BCA Course Details</th>
+</tr>
+<tr>
+<th>Course</th>
+<th>Semester</th>
+<th>Fees</th>
+</tr>
+<tr>
+<td rowspan="2">BCA</td>
+<td>Semester 1</td>
+<td>25000</td>
+</tr>
+<tr>
+<td>Semester 2</td>
+<td>25000</td>
+</tr>
+</table>
+</body>
+</html>

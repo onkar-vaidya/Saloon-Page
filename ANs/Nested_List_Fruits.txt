@@ -1,0 +1,30 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #9
+Section: Previous Paper Questions
+
+Question:
+Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nested List</title>
+</head>
+<body>
+<ol style="color:green;">
+<li>Fruits
+<ul style="color:red;">
+<li>Apple</li>
+<li>Mango</li>
+</ul>
+</li>
+<li>Vegetables
+<ul style="color:red;">
+<li>Potato</li>
+<li>Tomato</li>
+</ul>
+</li>
+</ol>
+</body>
+</html>

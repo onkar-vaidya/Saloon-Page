@@ -1,0 +1,28 @@
+Source: TMV AWD 100 Practical Questions (Q44)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a City/Course selection form using <datalist> to provide autocomplete suggestions.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Datalist Example</title>
+</head>
+<body>
+  <h2>Select City</h2>
+  <form>
+    City: <input list="cities" name="city" placeholder="Type city name">
+    <datalist id="cities">
+      <option value="Pune">
+      <option value="Mumbai">
+      <option value="Nashik">
+      <option value="Nagpur">
+      <option value="Kolhapur">
+    </datalist>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

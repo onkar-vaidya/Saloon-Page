@@ -1,0 +1,23 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #6
+Section: Previous Paper Questions
+
+Question:
+Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Car - Hyundai Aura</title>
+</head>
+<body style="background-color:blue;">
+<h1 style="color:red; font-size:48px;">Hyundai Aura</h1>
+<ul>
+<li style="color:yellow; font-style:italic; font-family:Arial;">1.2L Petrol Engine</li>
+<li style="color:white; font-weight:bold; font-family:Georgia;">Touchscreen Infotainment System</li>
+<li style="color:lightgreen; text-decoration:underline; font-family:Courier New;">Rear Parking Camera</li>
+<li style="color:orange; font-style:oblique; font-family:Verdana;">Dual Airbags and ABS</li>
+</ul>
+</body>
+</html>

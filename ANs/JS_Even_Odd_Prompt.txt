@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q80)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to check whether an entered number is Even or Odd.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Even or Odd</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter a number:"));
+    if (n % 2 == 0) {
+      document.write(n + " is Even");
+    } else {
+      document.write(n + " is Odd");
+    }
+  </script>
+</body>
+</html>

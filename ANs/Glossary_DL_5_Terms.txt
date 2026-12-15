@@ -1,0 +1,29 @@
+Source: TMV AWD 100 Practical Questions (Q16)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a glossary of 5 web development terms using a definition list (<dl>, <dt>, <dd>).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Web Glossary</title>
+</head>
+<body>
+  <h2>Web Development Glossary</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Language used to structure web content.</dd>
+    <dt>CSS</dt>
+    <dd>Language used for webpage styling and layout.</dd>
+    <dt>JavaScript</dt>
+    <dd>Scripting language for interactive web features.</dd>
+    <dt>URL</dt>
+    <dd>Uniform Resource Locator, the web address of a page.</dd>
+    <dt>HTTP</dt>
+    <dd>Protocol used to transfer web pages over the internet.</dd>
+  </dl>
+</body>
+</html>

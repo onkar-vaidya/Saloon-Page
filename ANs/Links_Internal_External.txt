@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q20)
+Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
+
+Question:
+Create a webpage containing internal links and external links for navigation.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internal and External Links</title>
+</head>
+<body>
+  <h2>Navigation</h2>
+  <a href="#about">Go to About Section (Internal Link)</a><br>
+  <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia (External Link)</a>
+
+  <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+  <h2 id="about">About Section</h2>
+  <p>You jumped to this internal section on the same page.</p>
+</body>
+</html>

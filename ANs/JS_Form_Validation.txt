@@ -1,0 +1,37 @@
+Source: TMV AWD 100 Practical Questions (Q97)
+Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
+
+Question:
+Create a JavaScript Form Validation script for a registration form (check empty Name, valid Email containing @, and Password length ≥ 6).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Validation</title>
+</head>
+<body>
+  <form onsubmit="return validate()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Password: <input type="password" id="pass"><br><br>
+    <input type="submit" value="Register">
+  </form>
+
+  <script>
+    function validate() {
+      let n = document.getElementById("name").value;
+      let e = document.getElementById("email").value;
+      let p = document.getElementById("pass").value;
+
+      if (n == "") { alert("Name cannot be empty"); return false; }
+      if (!e.includes("@")) { alert("Enter valid email"); return false; }
+      if (p.length < 6) { alert("Password must be at least 6 characters"); return false; }
+
+      alert("Form Submitted!");
+      return true;
+    }
+  </script>
+</body>
+</html>

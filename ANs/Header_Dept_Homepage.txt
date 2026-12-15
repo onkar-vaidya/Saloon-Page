@@ -1,0 +1,37 @@
+Source: TMV AWD 100 Practical Questions (Q76)
+Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
+
+Question:
+Create a College Department Homepage with a header, navigation menu, main content area, notice sidebar, and footer.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Computer Science Dept</title>
+  <style>
+    body { font-family: Arial; margin: 0; }
+    header, footer { background: navy; color: white; text-align: center; padding: 15px; }
+    nav { background: #ddd; padding: 10px; text-align: center; }
+    .container { display: flex; }
+    main { flex: 3; padding: 20px; }
+    aside { flex: 1; background: #f9f9f9; padding: 20px; border-left: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <header><h1>TMV - Department of Computer Science</h1></header>
+  <nav><a href="#">Home</a> | <a href="#">Courses</a> | <a href="#">Faculty</a></nav>
+  <div class="container">
+    <main>
+      <h2>Welcome</h2>
+      <p>Offering BCA, BCA Cyber Security, and MCA programs.</p>
+    </main>
+    <aside>
+      <h3>Notices</h3>
+      <p>Practical exams start next week.</p>
+    </aside>
+  </div>
+  <footer>&copy; 2026 TMV Pune</footer>
+</body>
+</html>

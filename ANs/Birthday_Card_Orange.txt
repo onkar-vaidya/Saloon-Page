@@ -1,0 +1,50 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #3
+Section: Previous Paper Questions
+
+Question:
+Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Invitation</title>
+<style>
+body {
+  background-color: #fff3e0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+.card {
+  width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border: 4px dashed #ff5722;
+  border-radius: 12px;
+}
+h1 {
+  color: #e91e63;
+}
+p {
+  color: #333333;
+  font-size: 16px;
+}
+.highlight {
+  color: #ff5722;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>You Are Invited!</h1>
+<p>Come celebrate my <span class="highlight">Birthday Party</span></p>
+<p><b>Date:</b> 28 July 2026</p>
+<p><b>Time:</b> 6:00 PM onwards</p>
+<p><b>Venue:</b> Blue Diamond Hall, Pune</p>
+<p class="highlight">Food, Music, and Fun await you!</p>
+</div>
+</body>
+</html>

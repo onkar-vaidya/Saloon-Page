@@ -3,79 +3,271 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ADBMS Practical Exam Solutions (SQL &amp; PL/SQL)</title>
+  <title>AWD Practical Exam Solutions (144 files)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1100px; margin: 24px auto; padding: 0 16px; background: #f8fafc; color: #0f172a; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 1200px; margin: 24px auto; padding: 0 16px; background: #f8fafc; color: #0f172a; }
     h1 { font-size: 1.5rem; margin-bottom: 4px; }
     .sub { color: #475569; margin-bottom: 18px; font-size: 0.95rem; }
-    .layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; align-items: start; }
-    @media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }
+    .layout { display: grid; grid-template-columns: 330px 1fr; gap: 16px; align-items: start; }
+    @media (max-width: 820px) { .layout { grid-template-columns: 1fr; } }
     .card { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { padding: 6px 8px; border-bottom: 1px solid #f1f5f9; font-size: 0.92rem; display: flex; justify-content: space-between; align-items: center; }
+    .search-box { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.9rem; margin-bottom: 8px; }
+    .count { font-size: 0.8rem; color: #64748b; margin-bottom: 8px; }
+    ul { list-style: none; padding: 0; margin: 0; max-height: 70vh; overflow-y: auto; }
+    li { padding: 6px 8px; border-bottom: 1px solid #f1f5f9; font-size: 0.88rem; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     li:last-child { border-bottom: none; }
-    a { color: #1d4ed8; text-decoration: none; }
+    a { color: #1d4ed8; text-decoration: none; word-break: break-word; }
     a:hover { text-decoration: underline; }
+    .raw-link { font-size: 0.78rem; color: #64748b; flex-shrink: 0; }
     .active-item { background: #eff6ff; border-radius: 4px; font-weight: 600; }
-    .viewer-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
-    button { background: #1d4ed8; color: #fff; border: none; border-radius: 6px; padding: 7px 14px; cursor: pointer; font-size: 0.88rem; font-weight: 600; }
+    .viewer-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-bottom: 10px; gap: 8px; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    button { background: #1d4ed8; color: #fff; border: none; border-radius: 6px; padding: 7px 12px; cursor: pointer; font-size: 0.85rem; font-weight: 600; }
     button:hover { background: #1e40af; }
+    button.secondary { background: #475569; }
+    button.secondary:hover { background: #334155; }
     pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; margin: 0; white-space: pre-wrap; word-break: break-word; }
+    iframe { width: 100%; height: 340px; border: 1px solid #cbd5e1; border-radius: 6px; margin-top: 12px; background: #fff; display: none; }
   </style>
 </head>
 <body>
-  <h1>ADBMS Practical Exam Solutions (19 files)</h1>
-  <div class="sub">Click any file to view &amp; copy, or open <b>[Raw]</b> directly.</div>
+  <h1>AWD Practical Exam Solutions (144 files)</h1>
+  <div class="sub">Search or click any file to view &amp; copy, open <b>[Raw]</b>, or preview HTML output.</div>
   <div class="layout">
     <div class="card">
-      <ul id="fileList">
-        <li><a href="Account.txt" data-file="Account.txt">Account.txt</a> — <a href="Account.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Book.txt" data-file="Book.txt">Book.txt</a> — <a href="Book.txt" target="_blank">[Raw]</a></li>
-    <li><a href="College.txt" data-file="College.txt">College.txt</a> — <a href="College.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Customer.txt" data-file="Customer.txt">Customer.txt</a> — <a href="Customer.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Dept.txt" data-file="Dept.txt">Dept.txt</a> — <a href="Dept.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Doctor.txt" data-file="Doctor.txt">Doctor.txt</a> — <a href="Doctor.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Employee.txt" data-file="Employee.txt">Employee.txt</a> — <a href="Employee.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Flight.txt" data-file="Flight.txt">Flight.txt</a> — <a href="Flight.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Hotel.txt" data-file="Hotel.txt">Hotel.txt</a> — <a href="Hotel.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Library.txt" data-file="Library.txt">Library.txt</a> — <a href="Library.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Movie.txt" data-file="Movie.txt">Movie.txt</a> — <a href="Movie.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Order_master.txt" data-file="Order_master.txt">Order_master.txt</a> — <a href="Order_master.txt" target="_blank">[Raw]</a></li>
-    <li><a href="PL.txt" data-file="PL.txt">PL.txt</a> — <a href="PL.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Patient.txt" data-file="Patient.txt">Patient.txt</a> — <a href="Patient.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Product.txt" data-file="Product.txt">Product.txt</a> — <a href="Product.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Salesman.txt" data-file="Salesman.txt">Salesman.txt</a> — <a href="Salesman.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Student.txt" data-file="Student.txt">Student.txt</a> — <a href="Student.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Supplier.txt" data-file="Supplier.txt">Supplier.txt</a> — <a href="Supplier.txt" target="_blank">[Raw]</a></li>
-    <li><a href="Teacher.txt" data-file="Teacher.txt">Teacher.txt</a> — <a href="Teacher.txt" target="_blank">[Raw]</a></li>
-      </ul>
+      <input id="searchInput" class="search-box" type="search" placeholder="Search topic or filename (e.g. header, css, clock)..." autocomplete="off">
+      <div id="countLabel" class="count"></div>
+      <ul id="fileList"></ul>
     </div>
     <div class="card">
       <div class="viewer-head">
-        <strong id="fileName">Select a file</strong>
         <div>
-          <button id="copyBtn" type="button">Copy All</button>
+          <strong id="fileName">Select a file</strong>
+          <a id="rawHeaderLink" href="#" target="_blank" style="margin-left: 8px; font-size: 0.85rem;">[Raw]</a>
+        </div>
+        <div class="btn-group">
+          <button id="copyCodeBtn" type="button">Copy Code</button>
+          <button id="copyBtn" class="secondary" type="button">Copy All</button>
+          <button id="previewBtn" class="secondary" type="button">Show Preview</button>
         </div>
       </div>
       <pre id="codeView">Loading...</pre>
+      <iframe id="previewFrame" title="Live HTML Preview" sandbox="allow-scripts allow-modals"></iframe>
     </div>
   </div>
 
   <script>
+    const FILES = [
+  "Admission_Form_HTML5.txt",
+  "Audio_Player_Controls.txt",
+  "Audio_Video_Controls.txt",
+  "Banner_Marquee_Notice.txt",
+  "Birthday_Card_Orange.txt",
+  "Birthday_Card_Pink.txt",
+  "Blog_Article_Quote.txt",
+  "CSS_3_Types_External.txt",
+  "CSS_3_Types_Priority.txt",
+  "CSS_Background_Props.txt",
+  "CSS_Borders_Radius.txt",
+  "CSS_Box_Model_2Divs.txt",
+  "CSS_Box_Model_Divs.txt",
+  "CSS_Combinators_Demo.txt",
+  "CSS_Display_Modes.txt",
+  "CSS_Float_Clear_Wrap.txt",
+  "CSS_Font_Text_Props.txt",
+  "CSS_Gradients_Demo.txt",
+  "CSS_Grid_Photo_Layout.txt",
+  "CSS_Keyframes_Anim.txt",
+  "CSS_Opacity_Z_Index.txt",
+  "CSS_Overflow_Modes.txt",
+  "CSS_Position_5_Types.txt",
+  "CSS_Pseudo_Classes.txt",
+  "CSS_Pseudo_Elements.txt",
+  "CSS_Selectors_5_Types.txt",
+  "CSS_Selectors_Demo.txt",
+  "CSS_Text_Box_Shadow.txt",
+  "CSS_Text_Font_Props.txt",
+  "CSS_Transition_Scale.txt",
+  "Car_Aura_BgColor_Attr.txt",
+  "Car_Aura_Inline_CSS.txt",
+  "College_Event_Poster.txt",
+  "College_Info_HR_BR.txt",
+  "Contact_Form_Select.txt",
+  "DL_Web_Technologies.txt",
+  "Datalist_Autocomplete.txt",
+  "FAQ_Details_Summary.txt",
+  "Favorite_City_Pune.txt",
+  "Fee_Rowspan_Colspan.txt",
+  "Feedback_Fieldset_Form.txt",
+  "Feedback_Rating_Form.txt",
+  "Flexbox_3_Cards_Row.txt",
+  "Food_Order_Form.txt",
+  "Formulas_Sub_Sup.txt",
+  "Gallery_Figure_Caption.txt",
+  "Glossary_DL_5_Terms.txt",
+  "HTML5_Input_Types.txt",
+  "HTML_Char_Entities.txt",
+  "HTML_Heading_Tags.txt",
+  "Header_Dept_Homepage.txt",
+  "Header_Semantic_Layout.txt",
+  "Headings_H1_H6.txt",
+  "Iframe_Embed_Page.txt",
+  "Image_Display_Alt.txt",
+  "Image_Map_Area_Links.txt",
+  "Image_Width_Height.txt",
+  "JS_2D_Matrix_Array.txt",
+  "JS_Alert_Confirm_Prompt.txt",
+  "JS_BgColor_Buttons.txt",
+  "JS_Bulb_Image_Toggle.txt",
+  "JS_Calculator_Add_Div.txt",
+  "JS_Calculator_Symbols.txt",
+  "JS_DOM_Text_Color.txt",
+  "JS_Dialog_Boxes_Btns.txt",
+  "JS_Digital_Clock.txt",
+  "JS_Even_Odd_Input.txt",
+  "JS_Even_Odd_Prompt.txt",
+  "JS_Factorial_Func.txt",
+  "JS_Factorial_Input.txt",
+  "JS_Fibonacci_Series.txt",
+  "JS_Form_Validation.txt",
+  "JS_Largest_Of_3_Input.txt",
+  "JS_Largest_Of_3_Prompt.txt",
+  "JS_Login_Empty_Check.txt",
+  "JS_Mouse_Key_Events.txt",
+  "JS_Mult_Table_Input.txt",
+  "JS_Mult_Table_Loop.txt",
+  "JS_Pos_Neg_Zero_Input.txt",
+  "JS_Pos_Neg_Zero_Prompt.txt",
+  "JS_Prime_Check_Func.txt",
+  "JS_Reverse_Palindrome.txt",
+  "JS_Shapes_Area_Funcs.txt",
+  "JS_Sort_Array_Asc_Desc.txt",
+  "JS_Sum_Of_Digits.txt",
+  "JS_Voting_Age_Check.txt",
+  "JS_Vowels_Case_String.txt",
+  "JS_Weekday_Switch.txt",
+  "Job_Form_Validation.txt",
+  "Link_New_Tab_Blank.txt",
+  "Link_Website_Click.txt",
+  "Links_Gmail_Logo_Top.txt",
+  "Links_Gmail_Photo_Jump.txt",
+  "Links_Internal_External.txt",
+  "Links_Mailto_And_Tel.txt",
+  "Links_Mailto_Tel_Blank.txt",
+  "Links_Nav_About_Contact.txt",
+  "Lists_OL_UL_DL.txt",
+  "Login_Box_Centered.txt",
+  "Login_Form_Remember.txt",
+  "Login_Page_CSS.txt",
+  "Long_Page_Back_Top.txt",
+  "Marksheet_Table_Total.txt",
+  "Marksheet_Thead_Tfoot.txt",
+  "Media_Query_Responsive.txt",
+  "Mini_Site_3_Pages.txt",
+  "Navbar_Float_Hover.txt",
+  "Navbar_InlineBlock_Hover.txt",
+  "Nested_List_Frontend.txt",
+  "Nested_List_Fruits.txt",
+  "Nested_List_States.txt",
+  "Nested_Table_Demo.txt",
+  "OL_5_Fruits_List.txt",
+  "OL_Ordered_Fruits.txt",
+  "OL_Roman_Start5.txt",
+  "Optgroup_Menu_Select.txt",
+  "Portfolio_Card_Box.txt",
+  "Portfolio_Rahul_Sections.txt",
+  "Preformatted_Pre_Tag.txt",
+  "Price_List_Alt_Rows.txt",
+  "Price_Table_Caption.txt",
+  "Pricing_Table_Flex.txt",
+  "Product_Card_Hover.txt",
+  "Quotes_Blockquote_Cite.txt",
+  "Restaurant_Menu_Georgia.txt",
+  "Restaurant_Spice_Garden.txt",
+  "Result_Rowspan_Colspan.txt",
+  "Resume_BioData_CSS.txt",
+  "Resume_CV_Page_CSS.txt",
+  "Single_Page_Sections.txt",
+  "Student_Reg_Address_Form.txt",
+  "Student_Reg_Email_Form.txt",
+  "Text_Format_Strong_Big.txt",
+  "Text_Format_Sub_Sup.txt",
+  "Three_Divs_Headings.txt",
+  "Three_Divs_Padded.txt",
+  "Three_Images_Borders.txt",
+  "Ticket_Booking_Form.txt",
+  "Timetable_5Day_Yellow.txt",
+  "Timetable_BCA_Navy.txt",
+  "Tourism_Pune_Header.txt",
+  "UL_Hobbies_Square.txt",
+  "UL_Languages_Square.txt",
+  "Video_Player_Poster.txt"
+];
     const list = document.getElementById('fileList');
+    const searchInput = document.getElementById('searchInput');
+    const countLabel = document.getElementById('countLabel');
     const fileNameEl = document.getElementById('fileName');
+    const rawHeaderLink = document.getElementById('rawHeaderLink');
     const codeView = document.getElementById('codeView');
     const copyBtn = document.getElementById('copyBtn');
+    const copyCodeBtn = document.getElementById('copyCodeBtn');
+    const previewBtn = document.getElementById('previewBtn');
+    const previewFrame = document.getElementById('previewFrame');
+
+    let activeFile = FILES[0];
+    let showPreview = false;
+
+    function extractCode(rawText) {
+      const norm = rawText.replace(/\r\n/g, '\n');
+      const marker = 'Answer:\n' + '-'.repeat(80) + '\n';
+      const idx = norm.indexOf(marker);
+      if (idx === -1) return norm;
+      let code = norm.slice(idx + marker.length);
+      const extIdx = code.indexOf('\n\nExternal CSS (');
+      if (extIdx !== -1) {
+        code = code.slice(0, extIdx);
+      }
+      return code.trim();
+    }
+
+    function updateActiveHighlight() {
+      list.querySelectorAll('li').forEach(li => {
+        const a = li.querySelector('a[data-file]');
+        li.classList.toggle('active-item', Boolean(a && a.dataset.file === activeFile));
+      });
+    }
+
+    function renderList(filterText = '') {
+      const q = filterText.trim().toLowerCase();
+      const filtered = q ? FILES.filter(f => f.toLowerCase().includes(q)) : FILES;
+      countLabel.textContent = `Showing ${filtered.length} of ${FILES.length} files`;
+      list.innerHTML = filtered.map(fname => {
+        const path = 'ANs/' + encodeURIComponent(fname);
+        const cls = fname === activeFile ? ' class="active-item"' : '';
+        return `<li${cls}><a href="${path}" data-file="${fname}">${fname}</a><a class="raw-link" href="${path}" target="_blank">[Raw]</a></li>`;
+      }).join('');
+    }
 
     async function loadFile(fname) {
+      activeFile = fname;
       fileNameEl.textContent = fname;
+      const path = 'ANs/' + encodeURIComponent(fname);
+      rawHeaderLink.href = path;
       codeView.textContent = 'Loading...';
-      document.querySelectorAll('#fileList li').forEach(li => {
-        const a = li.querySelector('a[data-file]');
-        li.classList.toggle('active-item', a && a.dataset.file === fname);
-      });
-      const res = await fetch(fname);
-      codeView.textContent = await res.text();
+      updateActiveHighlight();
+      window.location.hash = encodeURIComponent(fname);
+      try {
+        const res = await fetch(path);
+        if (!res.ok) throw new Error(res.status + ' ' + res.statusText);
+        const text = await res.text();
+        codeView.textContent = text;
+        if (showPreview) {
+          previewFrame.srcdoc = extractCode(text);
+        }
+      } catch (err) {
+        codeView.textContent = 'Failed to load ' + fname + ': ' + err.message;
+      }
     }
 
     list.addEventListener('click', (e) => {
@@ -85,13 +277,33 @@
       loadFile(a.dataset.file);
     });
 
+    searchInput.addEventListener('input', () => renderList(searchInput.value));
+
     copyBtn.addEventListener('click', async () => {
       await navigator.clipboard.writeText(codeView.textContent);
       copyBtn.textContent = 'Copied!';
       setTimeout(() => copyBtn.textContent = 'Copy All', 1500);
     });
 
-    loadFile('Student.txt');
+    copyCodeBtn.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(extractCode(codeView.textContent));
+      copyCodeBtn.textContent = 'Code Copied!';
+      setTimeout(() => copyCodeBtn.textContent = 'Copy Code', 1500);
+    });
+
+    previewBtn.addEventListener('click', () => {
+      showPreview = !showPreview;
+      previewFrame.style.display = showPreview ? 'block' : 'none';
+      previewBtn.textContent = showPreview ? 'Hide Preview' : 'Show Preview';
+      if (showPreview) {
+        previewFrame.srcdoc = extractCode(codeView.textContent);
+      }
+    });
+
+    renderList();
+    const initialFromHash = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+    const initialFile = FILES.includes(initialFromHash) ? initialFromHash : FILES[0];
+    loadFile(initialFile);
   </script>
 </body>
 </html>

@@ -1,0 +1,28 @@
+Source: TMV AWD 100 Practical Questions (Q85)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript function to calculate the Factorial of a given number.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factorial</title>
+</head>
+<body>
+  <script>
+    function factorial(n) {
+      let fact = 1;
+      for (let i = 1; i <= n; i++) {
+        fact = fact * i;
+      }
+      return fact;
+    }
+
+    let num = Number(prompt("Enter a number:"));
+    document.write("Factorial = " + factorial(num));
+  </script>
+</body>
+</html>

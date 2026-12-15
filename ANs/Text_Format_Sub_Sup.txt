@@ -1,0 +1,24 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #1
+Category: HTML Basics, Lists, Links & Media
+
+Question:
+Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Text Formatting Tags</title>
+</head>
+<body>
+<p><b>Bold Text</b></p>
+<p><i>Italic Text</i></p>
+<p><u>Underlined Text</u></p>
+<p><mark>Highlighted Text</mark></p>
+<p><small>Small Text</small></p>
+<p>Water Formula: H<sub>2</sub>O</p>
+<p>Math Power: X<sup>2</sup></p>
+<p><del>Deleted Text</del></p>
+</body>
+</html>

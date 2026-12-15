@@ -1,0 +1,53 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #12
+Category: HTML Tables & Forms
+
+Question:
+Create a simple Login Page using HTML and CSS with Username, Password, a "Remember Me" checkbox, and a styled Login button.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Page</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee;
+}
+.login-box {
+  width: 300px;
+  margin: 60px auto;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #cccccc;
+}
+input[type="text"], input[type="password"] {
+  width: 95%;
+  padding: 6px;
+  margin: 6px 0;
+}
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<div class="login-box">
+<h2>Login</h2>
+<form>
+Username:<br>
+<input type="text" name="username"><br>
+Password:<br>
+<input type="password" name="password"><br>
+<input type="checkbox"> Remember Me<br><br>
+<button type="submit">Login</button>
+</form>
+</div>
+</body>
+</html>

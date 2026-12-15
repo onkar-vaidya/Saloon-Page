@@ -1,0 +1,26 @@
+Source: TMV AWD 100 Practical Questions (Q18)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Announcements</title>
+</head>
+<body>
+  <marquee bgcolor="yellow" behavior="scroll" direction="left">
+    Important Notice: Practical exams begin on Monday at 10:00 AM!
+  </marquee>
+
+  <p style="color: blue; font-size: 18px;">
+    Notice 1: Bring your college ID card and journal to the lab.
+  </p>
+  <p style="color: red; font-weight: bold;">
+    Notice 2: Mobile phones are strictly prohibited in the exam hall.
+  </p>
+</body>
+</html>

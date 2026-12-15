@@ -1,0 +1,31 @@
+Source: TMV AWD 100 Practical Questions (Q49)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS combinators: Descendant ( ), Child (>), Adjacent Sibling (+), and General Sibling (~).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Combinators</title>
+  <style>
+    div p { color: blue; }
+    div > span { color: red; }
+    h2 + p { background: yellow; }
+    h3 ~ p { color: green; }
+  </style>
+</head>
+<body>
+  <div>
+    <p>Descendant paragraph inside div</p>
+    <span>Direct child span inside div</span>
+  </div>
+  <h2>Heading 2</h2>
+  <p>Adjacent sibling of h2</p>
+  <h3>Heading 3</h3>
+  <p>General sibling 1 of h3</p>
+  <p>General sibling 2 of h3</p>
+</body>
+</html>

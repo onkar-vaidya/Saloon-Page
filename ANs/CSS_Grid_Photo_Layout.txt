@@ -1,0 +1,30 @@
+Source: TMV AWD 100 Practical Questions (Q62)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Grid Photo Layout</title>
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 160px);
+      gap: 10px;
+    }
+    img { width: 160px; height: 120px; }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <img src="img1.jpg" alt="Photo 1">
+    <img src="img2.jpg" alt="Photo 2">
+    <img src="img3.jpg" alt="Photo 3">
+    <img src="img4.jpg" alt="Photo 4">
+  </div>
+</body>
+</html>

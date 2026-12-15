@@ -1,0 +1,23 @@
+Source: TMV AWD 100 Practical Questions (Q37)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Design a User Login Form with Username, Password, "Remember Me" checkbox, and Submit button.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Login</title>
+</head>
+<body>
+  <h2>Login Form</h2>
+  <form>
+    Username: <input type="text" name="username" required><br><br>
+    Password: <input type="password" name="password" required><br><br>
+    <input type="checkbox" name="remember"> Remember Me<br><br>
+    <input type="submit" value="Login">
+  </form>
+</body>
+</html>

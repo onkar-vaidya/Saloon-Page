@@ -1,0 +1,33 @@
+Source: TMV AWD 100 Practical Questions (Q25)
+Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
+
+Question:
+Create a 4-photo gallery with captions using <figure> and <figcaption> tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Photo Gallery</title>
+</head>
+<body>
+  <h2>My Photo Gallery</h2>
+  <figure>
+    <img src="img1.jpg" alt="Fort" width="200" height="150">
+    <figcaption>1. Sinhagad Fort</figcaption>
+  </figure>
+  <figure>
+    <img src="img2.jpg" alt="Beach" width="200" height="150">
+    <figcaption>2. Diveagar Beach</figcaption>
+  </figure>
+  <figure>
+    <img src="img3.jpg" alt="Caves" width="200" height="150">
+    <figcaption>3. Ellora Caves</figcaption>
+  </figure>
+  <figure>
+    <img src="img4.jpg" alt="Hills" width="200" height="150">
+    <figcaption>4. Lonavala Hills</figcaption>
+  </figure>
+</body>
+</html>

@@ -1,0 +1,37 @@
+Source: TMV AWD 100 Practical Questions (Q4)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage demonstrating all three HTML list types: ordered (<ol>), unordered (<ul>), and definition (<dl>) lists.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML List Types</title>
+</head>
+<body>
+  <h3>Ordered List</h3>
+  <ol>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ol>
+
+  <h3>Unordered List</h3>
+  <ul>
+    <li>Chrome</li>
+    <li>Firefox</li>
+    <li>Edge</li>
+  </ul>
+
+  <h3>Definition List</h3>
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+  </dl>
+</body>
+</html>

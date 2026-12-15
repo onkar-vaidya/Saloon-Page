@@ -1,0 +1,29 @@
+Source: TMV AWD 100 Practical Questions (Q14)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FAQ Section</title>
+</head>
+<body>
+  <h2>Frequently Asked Questions</h2>
+  <details>
+    <summary>What is HTML?</summary>
+    <p>HTML is used to create the structure of webpages.</p>
+  </details>
+  <details>
+    <summary>What is CSS?</summary>
+    <p>CSS is used to style and design webpages.</p>
+  </details>
+  <details>
+    <summary>What is JavaScript?</summary>
+    <p>JavaScript adds interactivity to webpages.</p>
+  </details>
+</body>
+</html>

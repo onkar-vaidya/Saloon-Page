@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q8)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subscript and Superscript</title>
+</head>
+<body>
+  <h3>Chemical Formulas</h3>
+  <p>Water: H<sub>2</sub>O</p>
+  <p>Carbon Dioxide: CO<sub>2</sub></p>
+  <p>Sulfuric Acid: H<sub>2</sub>SO<sub>4</sub></p>
+
+  <h3>Algebraic Formulas</h3>
+  <p>Pythagoras: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></p>
+  <p>Formula: (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></p>
+</body>
+</html>

@@ -1,0 +1,40 @@
+Source: TMV AWD 100 Practical Questions (Q24)
+Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
+
+Question:
+Create a 3-page connected mini-website (home.html, about.html, contact.html) linked via relative URLs.
+
+Answer:
+--------------------------------------------------------------------------------
+<!-- File 1: home.html -->
+<!DOCTYPE html>
+<html>
+<head><title>Home</title></head>
+<body>
+  <a href="home.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a>
+  <h1>Home Page</h1>
+  <p>Welcome to our website.</p>
+</body>
+</html>
+
+<!-- File 2: about.html -->
+<!DOCTYPE html>
+<html>
+<head><title>About</title></head>
+<body>
+  <a href="home.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a>
+  <h1>About Us</h1>
+  <p>We are BCA students at TMV Pune.</p>
+</body>
+</html>
+
+<!-- File 3: contact.html -->
+<!DOCTYPE html>
+<html>
+<head><title>Contact</title></head>
+<body>
+  <a href="home.html">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a>
+  <h1>Contact Us</h1>
+  <p>Email: contact@example.com</p>
+</body>
+</html>

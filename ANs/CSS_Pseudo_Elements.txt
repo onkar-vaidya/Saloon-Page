@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q51)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS pseudo-elements (::first-letter, ::first-line, ::before, ::after) on paragraphs.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Pseudo-elements</title>
+  <style>
+    p::first-letter { font-size: 32px; color: red; }
+    p::first-line { font-weight: bold; }
+    h2::before { content: ">> "; color: blue; }
+    h2::after { content: " <<"; color: blue; }
+  </style>
+</head>
+<body>
+  <h2>Pseudo-Elements</h2>
+  <p>This is the first line of the paragraph.<br>This is the second line of the paragraph.</p>
+</body>
+</html>

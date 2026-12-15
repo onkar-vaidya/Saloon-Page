@@ -1,0 +1,29 @@
+Source: TMV AWD 100 Practical Questions (Q78)
+Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
+
+Question:
+Create a Blog Article webpage featuring a title, author/date metadata, formatted paragraphs, a styled blockquote, and category tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog Article</title>
+  <style>
+    body { font-family: Arial; max-width: 650px; margin: 20px auto; line-height: 1.6; }
+    blockquote { border-left: 4px solid #007bff; padding-left: 12px; color: #555; }
+    .tag { background: #e0f0ff; padding: 4px 8px; margin-right: 5px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Getting Started with Web Design</h1>
+  <p><small>By Onkar Vaidya | May 2026</small></p>
+  <p>Web design combines HTML for structure and CSS for visual appearance.</p>
+  <blockquote>"Simplicity is the soul of efficiency."</blockquote>
+  <p>Start small, practice tags daily, and build real pages.</p>
+  <span class="tag">#HTML</span>
+  <span class="tag">#CSS</span>
+  <span class="tag">#WebDesign</span>
+</body>
+</html>

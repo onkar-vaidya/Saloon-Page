@@ -1,0 +1,37 @@
+Source: TMV AWD 100 Practical Questions (Q41)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a Bus/Train Ticket Booking Form with source/destination dropdowns, journey date, passenger count, and class radio buttons.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ticket Booking</title>
+</head>
+<body>
+  <h2>Ticket Booking Form</h2>
+  <form>
+    From:
+    <select>
+      <option>Pune</option>
+      <option>Mumbai</option>
+      <option>Nagpur</option>
+    </select><br><br>
+    To:
+    <select>
+      <option>Mumbai</option>
+      <option>Delhi</option>
+      <option>Goa</option>
+    </select><br><br>
+    Journey Date: <input type="date" required><br><br>
+    Passengers: <input type="number" min="1" max="6" value="1"><br><br>
+    Class:
+    <input type="radio" name="cls"> Sleeper
+    <input type="radio" name="cls"> AC<br><br>
+    <input type="submit" value="Book Ticket">
+  </form>
+</body>
+</html>

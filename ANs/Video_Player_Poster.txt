@@ -1,0 +1,21 @@
+Source: TMV AWD 100 Practical Questions (Q28)
+Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
+
+Question:
+Create a webpage that embeds a video player using the HTML5 <video> tag with controls, width, height, and poster.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML5 Video</title>
+</head>
+<body>
+  <h2>Video Player</h2>
+  <video width="400" height="250" controls poster="thumb.jpg">
+    <source src="movie.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+</body>
+</html>

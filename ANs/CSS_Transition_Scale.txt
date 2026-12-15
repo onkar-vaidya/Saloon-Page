@@ -1,0 +1,39 @@
+Source: TMV AWD 100 Practical Questions (Q64)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create an interactive button and card using CSS transition and transform (scale, rotate) on hover.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Transition and Transform</title>
+  <style>
+    button {
+      padding: 10px 20px;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.2);
+      background: navy;
+      color: white;
+    }
+    .card {
+      width: 150px;
+      padding: 20px;
+      margin-top: 20px;
+      background: lightblue;
+      transition: 0.4s;
+    }
+    .card:hover {
+      transform: rotate(5deg);
+    }
+  </style>
+</head>
+<body>
+  <button>Hover Button</button>
+  <div class="card">Hover Card</div>
+</body>
+</html>

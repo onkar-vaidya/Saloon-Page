@@ -1,0 +1,50 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #19
+Category: CSS & Mini Webpages
+
+Question:
+Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Restaurant Menu Card</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8e1;
+}
+.menu {
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid #8d6e63;
+}
+h1, h2 {
+  color: #5d4037;
+}
+</style>
+</head>
+<body>
+<div class="menu">
+<h1>Spice Garden Menu</h1>
+<h2>Starters</h2>
+<ul>
+<li>Paneer Tikka - Rs. 220</li>
+<li>Veg Manchurian - Rs. 180</li>
+</ul>
+<h2>Main Course</h2>
+<ul>
+<li>Paneer Butter Masala - Rs. 260</li>
+<li>Chicken Biryani - Rs. 280</li>
+</ul>
+<h2>Desserts</h2>
+<ul>
+<li>Gulab Jamun - Rs. 90</li>
+<li>Ice Cream - Rs. 110</li>
+</ul>
+</div>
+</body>
+</html>

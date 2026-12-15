@@ -1,0 +1,43 @@
+Source: TMV AWD 100 Practical Questions (Q31)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Design a webpage showing a timetable using HTML tables with proper rows, columns, borders, background colors, and text colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Timetable</title>
+</head>
+<body>
+  <h2>BCA Timetable</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr bgcolor="navy" style="color: white;">
+      <th>Day</th>
+      <th>10:00 - 11:00</th>
+      <th>11:00 - 12:00</th>
+      <th>12:00 - 1:00</th>
+    </tr>
+    <tr bgcolor="lightyellow" style="color: black;">
+      <td>Monday</td>
+      <td>AWD</td>
+      <td>Java</td>
+      <td>DBMS</td>
+    </tr>
+    <tr bgcolor="lightblue" style="color: darkblue;">
+      <td>Tuesday</td>
+      <td>Python</td>
+      <td>AWD Lab</td>
+      <td>Linux</td>
+    </tr>
+    <tr bgcolor="lightyellow" style="color: black;">
+      <td>Wednesday</td>
+      <td>DBMS</td>
+      <td>C#</td>
+      <td>Cyber Security</td>
+    </tr>
+  </table>
+</body>
+</html>

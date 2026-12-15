@@ -1,0 +1,18 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #12
+Section: Previous Paper Questions
+
+Question:
+Create a webpage with a clickable hyperlink to a website.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clickable Hyperlink</title>
+</head>
+<body>
+<h2>Website Link</h2>
+<a href="https://www.google.com">Visit Google</a>
+</body>
+</html>

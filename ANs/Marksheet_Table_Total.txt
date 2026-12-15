@@ -1,0 +1,51 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #9
+Category: HTML Tables & Forms
+
+Question:
+Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Marksheet</title>
+</head>
+<body>
+<h2>Student Marksheet</h2>
+<table border="1" cellpadding="6">
+<tr bgcolor="lightblue">
+<th>Roll No</th>
+<th>Name</th>
+<th>HTML</th>
+<th>CSS</th>
+<th>JavaScript</th>
+<th>Total</th>
+</tr>
+<tr>
+<td>101</td>
+<td>Amit</td>
+<td>85</td>
+<td>80</td>
+<td>90</td>
+<td>255</td>
+</tr>
+<tr>
+<td>102</td>
+<td>Priya</td>
+<td>92</td>
+<td>88</td>
+<td>85</td>
+<td>265</td>
+</tr>
+<tr>
+<td>103</td>
+<td>Rohan</td>
+<td>78</td>
+<td>82</td>
+<td>80</td>
+<td>240</td>
+</tr>
+</table>
+</body>
+</html>

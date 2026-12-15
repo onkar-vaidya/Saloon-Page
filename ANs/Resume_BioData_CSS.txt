@@ -1,0 +1,66 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #20
+Category: CSS & Mini Webpages
+
+Question:
+Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 25px;
+}
+h1, h2 {
+  color: #1a237e;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  border: 1px solid #333333;
+  padding: 6px;
+  text-align: left;
+}
+</style>
+</head>
+<body>
+<h1>Sneha Kulkarni</h1>
+<p><b>Date of Birth:</b> 15 May 2005</p>
+<p><b>Address:</b> Pune, Maharashtra</p>
+<h2>Educational Qualification</h2>
+<table>
+<tr>
+<th>Course</th>
+<th>Institute</th>
+<th>Year</th>
+<th>Percentage</th>
+</tr>
+<tr>
+<td>BCA</td>
+<td>TMV Pune</td>
+<td>2026</td>
+<td>82%</td>
+</tr>
+<tr>
+<td>HSC</td>
+<td>Fergusson College</td>
+<td>2023</td>
+<td>85%</td>
+</tr>
+</table>
+<h2>Skills</h2>
+<ul>
+<li>HTML & CSS</li>
+<li>JavaScript</li>
+<li>Python</li>
+</ul>
+<h2>Contact Info</h2>
+<p>Email: sneha@example.com | Phone: 9876543210</p>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #6
+Category: HTML Basics, Lists, Links & Media
+
+Question:
+Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target="_blank").
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Special Links</title>
+</head>
+<body>
+<p><a href="mailto:student@example.com">Send Email</a></p>
+<p><a href="tel:+919876543210">Call Us</a></p>
+<p><a href="https://www.google.com" target="_blank">Open Google in New Tab</a></p>
+</body>
+</html>

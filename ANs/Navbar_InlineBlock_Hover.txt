@@ -1,0 +1,42 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #18
+Category: CSS & Mini Webpages
+
+Question:
+Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Horizontal Navigation Bar</title>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+}
+li {
+  display: inline-block;
+}
+li a {
+  display: block;
+  color: white;
+  padding: 12px 18px;
+  text-decoration: none;
+}
+li a:hover {
+  background-color: #ff5722;
+}
+</style>
+</head>
+<body>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</body>
+</html>

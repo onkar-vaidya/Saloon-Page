@@ -1,0 +1,26 @@
+Source: TMV AWD 100 Practical Questions (Q79)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to check whether an entered number is Positive, Negative, or Zero.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Positive Negative Zero</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter a number:"));
+    if (n > 0) {
+      document.write(n + " is Positive");
+    } else if (n < 0) {
+      document.write(n + " is Negative");
+    } else {
+      document.write("Number is Zero");
+    }
+  </script>
+</body>
+</html>

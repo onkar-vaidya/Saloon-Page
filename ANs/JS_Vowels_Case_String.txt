@@ -1,0 +1,27 @@
+Source: TMV AWD 100 Practical Questions (Q92)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to count the number of vowels in an input string and display its length, uppercase, and lowercase versions.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>String Operations</title>
+</head>
+<body>
+  <script>
+    let s = prompt("Enter a string:");
+    let count = 0;
+    for (let ch of s.toLowerCase()) {
+      if ("aeiou".includes(ch)) count++;
+    }
+    document.write("Length: " + s.length + "<br>");
+    document.write("Uppercase: " + s.toUpperCase() + "<br>");
+    document.write("Lowercase: " + s.toLowerCase() + "<br>");
+    document.write("Vowels: " + count);
+  </script>
+</body>
+</html>

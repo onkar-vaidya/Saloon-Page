@@ -1,0 +1,31 @@
+Source: TMV AWD 100 Practical Questions (Q91)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to accept and display elements of a 2D array (matrix).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>2D Array</title>
+</head>
+<body>
+  <script>
+    let mat = [];
+    for (let i = 0; i < 2; i++) {
+      mat[i] = [];
+      for (let j = 0; j < 2; j++) {
+        mat[i][j] = prompt("Enter element [" + i + "][" + j + "]:");
+      }
+    }
+    for (let i = 0; i < 2; i++) {
+      for (let j = 0; j < 2; j++) {
+        document.write(mat[i][j] + " ");
+      }
+      document.write("<br>");
+    }
+  </script>
+</body>
+</html>

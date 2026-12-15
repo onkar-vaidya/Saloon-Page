@@ -1,0 +1,23 @@
+Source: TMV AWD 100 Practical Questions (Q90)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to sort an array of numbers in ascending and descending order.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sort Array</title>
+</head>
+<body>
+  <script>
+    let arr = [40, 10, 50, 20, 30];
+    arr.sort(function(a, b) { return a - b; });
+    document.write("Ascending: " + arr + "<br>");
+    arr.sort(function(a, b) { return b - a; });
+    document.write("Descending: " + arr);
+  </script>
+</body>
+</html>

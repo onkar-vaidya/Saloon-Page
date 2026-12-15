@@ -1,0 +1,19 @@
+Source: TMV AWD 100 Practical Questions (Q23)
+Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
+
+Question:
+Create a webpage with clickable email (mailto:) and phone number (tel:) links.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Email and Phone Links</title>
+</head>
+<body>
+  <h2>Contact Us</h2>
+  <p>Email: <a href="mailto:student@example.com">student@example.com</a></p>
+  <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+</body>
+</html>

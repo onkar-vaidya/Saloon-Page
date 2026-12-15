@@ -1,0 +1,32 @@
+Source: TMV AWD 100 Practical Questions (Q11)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Preformatted Text</title>
+</head>
+<body>
+  <h3>Poem</h3>
+  <pre>
+Twinkle, twinkle, little star,
+    How I wonder what you are!
+Up above the world so high,
+    Like a diamond in the sky.
+  </pre>
+
+  <h3>C Program</h3>
+  <pre>
+#include &lt;stdio.h&gt;
+int main() {
+    printf("Hello World");
+    return 0;
+}
+  </pre>
+</body>
+</html>

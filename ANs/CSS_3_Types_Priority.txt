@@ -1,0 +1,28 @@
+Source: TMV AWD 100 Practical Questions (Q48)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating Inline, Internal (Embedded), and External CSS on the same page to show style priority.
+
+Answer:
+--------------------------------------------------------------------------------
+<!-- File 1: index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Types of CSS</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h2 { color: green; }
+  </style>
+</head>
+<body>
+  <h1>Styled by External CSS (Blue)</h1>
+  <h2>Styled by Internal CSS (Green)</h2>
+  <h2 style="color: red;">Styled by Inline CSS (Red - Highest Priority)</h2>
+</body>
+</html>
+
+<!-- File 2: style.css -->
+h1 { color: blue; }
+h2 { color: orange; }

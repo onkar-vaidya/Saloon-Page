@@ -1,0 +1,260 @@
+{
+  "subject": "Advanced Web Designing (AWD) Practical Exam",
+  "total_questions": 44,
+  "previous_paper_questions": [
+    {
+      "id": 1,
+      "question": "Create a webpage containing an ordered list of 5 fruits.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Ordered List of Fruits</title>\n</head>\n<body>\n<h2>List of 5 Fruits</h2>\n<ol>\n<li>Apple</li>\n<li>Banana</li>\n<li>Mango</li>\n<li>Orange</li>\n<li>Grapes</li>\n</ol>\n</body>\n</html>"
+    },
+    {
+      "id": 2,
+      "question": "Design a webpage that shows a timetable using HTML tables with proper rows, columns, and borders. Apply background and text colors.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Class Timetable</title>\n</head>\n<body bgcolor=\"lightyellow\" text=\"darkblue\">\n<h2>Class Timetable</h2>\n<table border=\"1\" cellpadding=\"8\" bgcolor=\"white\">\n<tr bgcolor=\"darkblue\" style=\"color:white;\">\n<th>Day</th>\n<th>9:00 - 10:00</th>\n<th>10:00 - 11:00</th>\n<th>11:00 - 12:00</th>\n</tr>\n<tr>\n<td>Monday</td>\n<td>HTML</td>\n<td>CSS</td>\n<td>JavaScript</td>\n</tr>\n<tr>\n<td>Tuesday</td>\n<td>Java</td>\n<td>DBMS</td>\n<td>HTML Lab</td>\n</tr>\n<tr>\n<td>Wednesday</td>\n<td>Python</td>\n<td>CSS</td>\n<td>Networking</td>\n</tr>\n<tr>\n<td>Thursday</td>\n<td>DBMS</td>\n<td>JavaScript</td>\n<td>Java Lab</td>\n</tr>\n<tr>\n<td>Friday</td>\n<td>HTML</td>\n<td>Python</td>\n<td>Project</td>\n</tr>\n</table>\n</body>\n</html>"
+    },
+    {
+      "id": 3,
+      "question": "Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Birthday Invitation</title>\n<style>\nbody {\n  background-color: #fff3e0;\n  font-family: Arial, sans-serif;\n  text-align: center;\n}\n.card {\n  width: 400px;\n  margin: 40px auto;\n  padding: 25px;\n  background-color: #ffffff;\n  border: 4px dashed #ff5722;\n  border-radius: 12px;\n}\nh1 {\n  color: #e91e63;\n}\np {\n  color: #333333;\n  font-size: 16px;\n}\n.highlight {\n  color: #ff5722;\n  font-weight: bold;\n}\n</style>\n</head>\n<body>\n<div class=\"card\">\n<h1>You Are Invited!</h1>\n<p>Come celebrate my <span class=\"highlight\">Birthday Party</span></p>\n<p><b>Date:</b> 28 July 2026</p>\n<p><b>Time:</b> 6:00 PM onwards</p>\n<p><b>Venue:</b> Blue Diamond Hall, Pune</p>\n<p class=\"highlight\">Food, Music, and Fun await you!</p>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 4,
+      "question": "Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Personal Portfolio</title>\n<style>\nbody {\n  font-family: Arial, sans-serif;\n  background-color: #f4f4f4;\n  margin: 20px;\n}\n.section {\n  background-color: white;\n  padding: 15px;\n  margin-bottom: 15px;\n  border: 1px solid #cccccc;\n}\nh1, h2 {\n  color: #2c3e50;\n}\n</style>\n</head>\n<body>\n<div class=\"section\">\n<h1>Rahul Sharma</h1>\n<p>BCA Student and Web Developer from Pune.</p>\n</div>\n<div class=\"section\">\n<h2>Skills</h2>\n<ul>\n<li>HTML</li>\n<li>CSS</li>\n<li>JavaScript</li>\n<li>Python</li>\n</ul>\n</div>\n<div class=\"section\">\n<h2>Contact Details</h2>\n<p>Email: rahul@example.com</p>\n<p>Phone: 9876543210</p>\n<p>Location: Pune, Maharashtra</p>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 5,
+      "question": "Write a JavaScript program to check whether the entered number is Positive, Negative, or Zero.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Positive Negative or Zero</title>\n</head>\n<body>\n<h2>Check Positive, Negative, or Zero</h2>\n<input type=\"number\" id=\"num\" placeholder=\"Enter a number\">\n<button onclick=\"checkNumber()\">Check</button>\n<p id=\"result\"></p>\n<script>\nfunction checkNumber() {\n  var n = Number(document.getElementById(\"num\").value);\n  if (n > 0) {\n    document.getElementById(\"result\").innerHTML = \"Positive\";\n  } else if (n < 0) {\n    document.getElementById(\"result\").innerHTML = \"Negative\";\n  } else {\n    document.getElementById(\"result\").innerHTML = \"Zero\";\n  }\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 6,
+      "question": "Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>My Car - Hyundai Aura</title>\n</head>\n<body style=\"background-color:blue;\">\n<h1 style=\"color:red; font-size:48px;\">Hyundai Aura</h1>\n<ul>\n<li style=\"color:yellow; font-style:italic; font-family:Arial;\">1.2L Petrol Engine</li>\n<li style=\"color:white; font-weight:bold; font-family:Georgia;\">Touchscreen Infotainment System</li>\n<li style=\"color:lightgreen; text-decoration:underline; font-family:Courier New;\">Rear Parking Camera</li>\n<li style=\"color:orange; font-style:oblique; font-family:Verdana;\">Dual Airbags and ABS</li>\n</ul>\n</body>\n</html>"
+    },
+    {
+      "id": 7,
+      "question": "Create a webpage containing internal links and external links for navigation.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Internal and External Links</title>\n</head>\n<body>\n<h2>Navigation</h2>\n<a href=\"#about\">About (Internal)</a> |\n<a href=\"#contact\">Contact (Internal)</a> |\n<a href=\"https://www.google.com\">Google (External)</a> |\n<a href=\"https://www.wikipedia.org\">Wikipedia (External)</a>\n<hr>\n<h3 id=\"about\">About Section</h3>\n<p>This is the internal about section of the webpage.</p>\n<br><br><br><br><br><br><br><br><br><br>\n<h3 id=\"contact\">Contact Section</h3>\n<p>This is the internal contact section of the webpage.</p>\n</body>\n</html>"
+    },
+    {
+      "id": 8,
+      "question": "Create a webpage with different heading tags from <h1> to <h6>.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>HTML Heading Tags</title>\n</head>\n<body>\n<h1>Heading 1</h1>\n<h2>Heading 2</h2>\n<h3>Heading 3</h3>\n<h4>Heading 4</h4>\n<h5>Heading 5</h5>\n<h6>Heading 6</h6>\n</body>\n</html>"
+    },
+    {
+      "id": 9,
+      "question": "Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Nested List</title>\n</head>\n<body>\n<ol style=\"color:green;\">\n<li>Fruits\n<ul style=\"color:red;\">\n<li>Apple</li>\n<li>Mango</li>\n</ul>\n</li>\n<li>Vegetables\n<ul style=\"color:red;\">\n<li>Potato</li>\n<li>Tomato</li>\n</ul>\n</li>\n</ol>\n</body>\n</html>"
+    },
+    {
+      "id": 10,
+      "question": "Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and create links within the same page.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Hyperlinks Demo</title>\n</head>\n<body>\n<h2 id=\"top\">Hyperlinks</h2>\n<p><a href=\"https://www.gmail.com\">Open Gmail</a></p>\n<p><a href=\"https://www.google.com\"><img src=\"logo.jpg\" alt=\"Google Link\" width=\"150\" height=\"80\"></a></p>\n<p><a href=\"#bottom\">Jump to Bottom</a></p>\n<br><br><br><br><br><br><br><br><br><br><br><br>\n<h3 id=\"bottom\">Bottom Section</h3>\n<p><a href=\"#top\">Back to Top</a></p>\n</body>\n</html>"
+    },
+    {
+      "id": 11,
+      "question": "Create a webpage displaying an image with proper width and height.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Display Image</title>\n</head>\n<body>\n<h2>Sample Image</h2>\n<img src=\"nature.jpg\" alt=\"Nature Image\" width=\"400\" height=\"250\">\n</body>\n</html>"
+    },
+    {
+      "id": 12,
+      "question": "Create a webpage with a clickable hyperlink to a website.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Clickable Hyperlink</title>\n</head>\n<body>\n<h2>Website Link</h2>\n<a href=\"https://www.google.com\">Visit Google</a>\n</body>\n</html>"
+    },
+    {
+      "id": 13,
+      "question": "Write a program in HTML and CSS to show the use of different types of selectors.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>CSS Selectors</title>\n<style>\n* {\n  font-family: Arial, sans-serif;\n}\nh1 {\n  color: navy;\n}\n#unique {\n  color: green;\n}\n.highlight {\n  background-color: yellow;\n}\nh2, p {\n  margin: 10px;\n}\n</style>\n</head>\n<body>\n<h1>Element Selector</h1>\n<h2 id=\"unique\">ID Selector</h2>\n<p class=\"highlight\">Class Selector</p>\n<p>Group and Universal Selector</p>\n</body>\n</html>"
+    },
+    {
+      "id": 14,
+      "question": "Create a webpage containing three div sections with different background colors.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Three Div Sections</title>\n</head>\n<body>\n<div style=\"background-color:lightblue;\">\n<h2>Section 1</h2>\n<p>First div section.</p>\n</div>\n<div style=\"background-color:lightgreen;\">\n<h2>Section 2</h2>\n<p>Second div section.</p>\n</div>\n<div style=\"background-color:lightcoral;\">\n<h2>Section 3</h2>\n<p>Third div section.</p>\n</div>\n</body>\n</html>"
+    }
+  ],
+  "additional_questions": [
+    {
+      "id": 1,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Text Formatting Tags</title>\n</head>\n<body>\n<p><b>Bold Text</b></p>\n<p><i>Italic Text</i></p>\n<p><u>Underlined Text</u></p>\n<p><mark>Highlighted Text</mark></p>\n<p><small>Small Text</small></p>\n<p>Water Formula: H<sub>2</sub>O</p>\n<p>Math Power: X<sup>2</sup></p>\n<p><del>Deleted Text</del></p>\n</body>\n</html>"
+    },
+    {
+      "id": 2,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create a webpage containing an unordered list of 5 programming languages with square bullets and a light background color.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Programming Languages</title>\n</head>\n<body bgcolor=\"lightyellow\">\n<h2>Programming Languages</h2>\n<ul type=\"square\">\n<li>C</li>\n<li>C++</li>\n<li>Java</li>\n<li>Python</li>\n<li>JavaScript</li>\n</ul>\n</body>\n</html>"
+    },
+    {
+      "id": 3,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Write HTML code to display a description list (<dl>, <dt>, <dd>) defining 4 web technologies (HTML, CSS, JavaScript, SQL).",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Description List</title>\n</head>\n<body>\n<h2>Web Technologies</h2>\n<dl>\n<dt>HTML</dt>\n<dd>Used to create the structure of a webpage.</dd>\n<dt>CSS</dt>\n<dd>Used to style and design web pages.</dd>\n<dt>JavaScript</dt>\n<dd>Used to add interactivity to web pages.</dd>\n<dt>SQL</dt>\n<dd>Used to store and manage database records.</dd>\n</dl>\n</body>\n</html>"
+    },
+    {
+      "id": 4,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>My Favorite City - Pune</title>\n</head>\n<body bgcolor=\"lightcyan\">\n<h1 align=\"center\">Pune</h1>\n<p>Pune is a vibrant city in Maharashtra known for its education, IT hubs, pleasant weather, and rich history.</p>\n<img src=\"pune.jpg\" alt=\"Pune City\" width=\"350\" height=\"200\">\n<h3>Top 4 Tourist Places</h3>\n<ol>\n<li>Shaniwar Wada</li>\n<li>Sinhagad Fort</li>\n<li>Aga Khan Palace</li>\n<li>Dagdusheth Halwai Temple</li>\n</ol>\n</body>\n</html>"
+    },
+    {
+      "id": 5,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create a webpage displaying 3 images side by side with fixed width, height, alt text, and borders.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Three Images</title>\n</head>\n<body>\n<h2>Image Gallery</h2>\n<img src=\"img1.jpg\" alt=\"Image 1\" width=\"200\" height=\"150\" border=\"2\">\n<img src=\"img2.jpg\" alt=\"Image 2\" width=\"200\" height=\"150\" border=\"2\">\n<img src=\"img3.jpg\" alt=\"Image 3\" width=\"200\" height=\"150\" border=\"2\">\n</body>\n</html>"
+    },
+    {
+      "id": 6,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target=\"_blank\").",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Special Links</title>\n</head>\n<body>\n<p><a href=\"mailto:student@example.com\">Send Email</a></p>\n<p><a href=\"tel:+919876543210\">Call Us</a></p>\n<p><a href=\"https://www.google.com\" target=\"_blank\">Open Google in New Tab</a></p>\n</body>\n</html>"
+    },
+    {
+      "id": 7,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create a single webpage with three sections (Home, About, Contact) and navigation links at the top that jump directly to each section.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Single Page Navigation</title>\n</head>\n<body>\n<a href=\"#home\">Home</a> |\n<a href=\"#about\">About</a> |\n<a href=\"#contact\">Contact</a>\n<hr>\n<div id=\"home\">\n<h2>Home</h2>\n<p>Welcome to our website.</p>\n</div>\n<br><br><br><br><br><br><br><br><br><br>\n<div id=\"about\">\n<h2>About</h2>\n<p>This webpage demonstrates single page section links.</p>\n</div>\n<br><br><br><br><br><br><br><br><br><br>\n<div id=\"contact\">\n<h2>Contact</h2>\n<p>Email: contact@example.com</p>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 8,
+      "category": "HTML Basics, Lists, Links & Media",
+      "question": "Create a webpage that embeds an audio file and a video file with playback controls using HTML5 <audio> and <video> tags.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Audio and Video</title>\n</head>\n<body>\n<h2>Audio Player</h2>\n<audio controls>\n<source src=\"song.mp3\" type=\"audio/mpeg\">\n</audio>\n<h2>Video Player</h2>\n<video width=\"360\" height=\"240\" controls>\n<source src=\"movie.mp4\" type=\"video/mp4\">\n</video>\n</body>\n</html>"
+    },
+    {
+      "id": 9,
+      "category": "HTML Tables & Forms",
+      "question": "Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Student Marksheet</title>\n</head>\n<body>\n<h2>Student Marksheet</h2>\n<table border=\"1\" cellpadding=\"6\">\n<tr bgcolor=\"lightblue\">\n<th>Roll No</th>\n<th>Name</th>\n<th>HTML</th>\n<th>CSS</th>\n<th>JavaScript</th>\n<th>Total</th>\n</tr>\n<tr>\n<td>101</td>\n<td>Amit</td>\n<td>85</td>\n<td>80</td>\n<td>90</td>\n<td>255</td>\n</tr>\n<tr>\n<td>102</td>\n<td>Priya</td>\n<td>92</td>\n<td>88</td>\n<td>85</td>\n<td>265</td>\n</tr>\n<tr>\n<td>103</td>\n<td>Rohan</td>\n<td>78</td>\n<td>82</td>\n<td>80</td>\n<td>240</td>\n</tr>\n</table>\n</body>\n</html>"
+    },
+    {
+      "id": 10,
+      "category": "HTML Tables & Forms",
+      "question": "Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Rowspan and Colspan</title>\n</head>\n<body>\n<h2>Course Fee Table</h2>\n<table border=\"1\" cellpadding=\"8\">\n<tr>\n<th colspan=\"3\">BCA Course Details</th>\n</tr>\n<tr>\n<th>Course</th>\n<th>Semester</th>\n<th>Fees</th>\n</tr>\n<tr>\n<td rowspan=\"2\">BCA</td>\n<td>Semester 1</td>\n<td>25000</td>\n</tr>\n<tr>\n<td>Semester 2</td>\n<td>25000</td>\n</tr>\n</table>\n</body>\n</html>"
+    },
+    {
+      "id": 11,
+      "category": "HTML Tables & Forms",
+      "question": "Design a Student Registration Form using HTML containing text inputs (Name, Email), password, radio buttons (Gender), checkboxes (Hobbies), a dropdown menu (Course), and Submit/Reset buttons.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Student Registration Form</title>\n</head>\n<body>\n<h2>Student Registration Form</h2>\n<form>\nName: <input type=\"text\" name=\"name\"><br><br>\nEmail: <input type=\"email\" name=\"email\"><br><br>\nPassword: <input type=\"password\" name=\"password\"><br><br>\nGender:\n<input type=\"radio\" name=\"gender\" value=\"Male\"> Male\n<input type=\"radio\" name=\"gender\" value=\"Female\"> Female<br><br>\nHobbies:\n<input type=\"checkbox\" name=\"hobby\" value=\"Reading\"> Reading\n<input type=\"checkbox\" name=\"hobby\" value=\"Sports\"> Sports\n<input type=\"checkbox\" name=\"hobby\" value=\"Music\"> Music<br><br>\nCourse:\n<select name=\"course\">\n<option>BCA</option>\n<option>BSc CS</option>\n<option>MCA</option>\n</select><br><br>\n<input type=\"submit\" value=\"Submit\">\n<input type=\"reset\" value=\"Reset\">\n</form>\n</body>\n</html>"
+    },
+    {
+      "id": 12,
+      "category": "HTML Tables & Forms",
+      "question": "Create a simple Login Page using HTML and CSS with Username, Password, a \"Remember Me\" checkbox, and a styled Login button.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Login Page</title>\n<style>\nbody {\n  font-family: Arial, sans-serif;\n  background-color: #eeeeee;\n}\n.login-box {\n  width: 300px;\n  margin: 60px auto;\n  padding: 20px;\n  background-color: white;\n  border: 1px solid #cccccc;\n}\ninput[type=\"text\"], input[type=\"password\"] {\n  width: 95%;\n  padding: 6px;\n  margin: 6px 0;\n}\nbutton {\n  width: 100%;\n  padding: 8px;\n  background-color: #2196f3;\n  color: white;\n  border: none;\n  cursor: pointer;\n}\n</style>\n</head>\n<body>\n<div class=\"login-box\">\n<h2>Login</h2>\n<form>\nUsername:<br>\n<input type=\"text\" name=\"username\"><br>\nPassword:<br>\n<input type=\"password\" name=\"password\"><br>\n<input type=\"checkbox\"> Remember Me<br><br>\n<button type=\"submit\">Login</button>\n</form>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 13,
+      "category": "HTML Tables & Forms",
+      "question": "Create a Feedback Form using HTML with Name, Email, Rating (radio buttons 1 to 5), Comments (<textarea>), and a Submit button.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Feedback Form</title>\n</head>\n<body>\n<h2>Feedback Form</h2>\n<form>\nName: <input type=\"text\" name=\"name\"><br><br>\nEmail: <input type=\"email\" name=\"email\"><br><br>\nRating:\n<input type=\"radio\" name=\"rating\" value=\"1\"> 1\n<input type=\"radio\" name=\"rating\" value=\"2\"> 2\n<input type=\"radio\" name=\"rating\" value=\"3\"> 3\n<input type=\"radio\" name=\"rating\" value=\"4\"> 4\n<input type=\"radio\" name=\"rating\" value=\"5\"> 5<br><br>\nComments:<br>\n<textarea rows=\"4\" cols=\"35\"></textarea><br><br>\n<input type=\"submit\" value=\"Submit\">\n</form>\n</body>\n</html>"
+    },
+    {
+      "id": 14,
+      "category": "HTML Tables & Forms",
+      "question": "Design a Product Price List webpage using an HTML table with Product ID, Name, Category, and Price, applying cell padding and alternating row colors.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Product Price List</title>\n</head>\n<body>\n<h2>Product Price List</h2>\n<table border=\"1\" cellpadding=\"8\">\n<tr bgcolor=\"lightgray\">\n<th>Product ID</th>\n<th>Name</th>\n<th>Category</th>\n<th>Price</th>\n</tr>\n<tr bgcolor=\"white\">\n<td>P01</td>\n<td>Keyboard</td>\n<td>Accessories</td>\n<td>800</td>\n</tr>\n<tr bgcolor=\"lightyellow\">\n<td>P02</td>\n<td>Mouse</td>\n<td>Accessories</td>\n<td>500</td>\n</tr>\n<tr bgcolor=\"white\">\n<td>P03</td>\n<td>Monitor</td>\n<td>Display</td>\n<td>9000</td>\n</tr>\n<tr bgcolor=\"lightyellow\">\n<td>P04</td>\n<td>Headphones</td>\n<td>Audio</td>\n<td>1500</td>\n</tr>\n</table>\n</body>\n</html>"
+    },
+    {
+      "id": 15,
+      "category": "HTML Tables & Forms",
+      "question": "Create a College Admission Inquiry Form using HTML5 input types (email, number, date, tel) and the required attribute.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>College Admission Inquiry</title>\n</head>\n<body>\n<h2>College Admission Inquiry Form</h2>\n<form>\nFull Name: <input type=\"text\" required><br><br>\nEmail: <input type=\"email\" required><br><br>\nAge: <input type=\"number\" min=\"16\" max=\"40\" required><br><br>\nDate of Birth: <input type=\"date\" required><br><br>\nPhone: <input type=\"tel\" required><br><br>\n<input type=\"submit\" value=\"Submit Inquiry\">\n</form>\n</body>\n</html>"
+    },
+    {
+      "id": 16,
+      "category": "CSS & Mini Webpages",
+      "question": "Write an HTML and CSS program to demonstrate all three ways of applying CSS: Inline, Internal, and External CSS.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Types of CSS</title>\n<link rel=\"stylesheet\" href=\"style.css\">\n<style>\nh2 {\n  color: blue;\n}\n</style>\n</head>\n<body>\n<h1 style=\"color:red;\">Inline CSS Heading</h1>\n<h2>Internal CSS Heading</h2>\n<p>External CSS Paragraph</p>\n</body>\n</html>",
+      "external_css_file": "style.css",
+      "external_css_code": "p {\n  color: green;\n  font-size: 18px;\n}"
+    },
+    {
+      "id": 17,
+      "category": "CSS & Mini Webpages",
+      "question": "Create a webpage demonstrating the CSS Box Model by applying margin, border, padding, and background-color to two <div> boxes.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>CSS Box Model</title>\n<style>\n.box1 {\n  background-color: lightblue;\n  border: 4px solid navy;\n  padding: 20px;\n  margin: 20px;\n}\n.box2 {\n  background-color: lightgreen;\n  border: 4px dashed darkgreen;\n  padding: 15px;\n  margin: 30px;\n}\n</style>\n</head>\n<body>\n<div class=\"box1\">Box 1 demonstrating margin, border, padding, and background color.</div>\n<div class=\"box2\">Box 2 demonstrating margin, border, padding, and background color.</div>\n</body>\n</html>"
+    },
+    {
+      "id": 18,
+      "category": "CSS & Mini Webpages",
+      "question": "Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Horizontal Navigation Bar</title>\n<style>\nul {\n  list-style-type: none;\n  margin: 0;\n  padding: 0;\n  background-color: #333333;\n}\nli {\n  display: inline-block;\n}\nli a {\n  display: block;\n  color: white;\n  padding: 12px 18px;\n  text-decoration: none;\n}\nli a:hover {\n  background-color: #ff5722;\n}\n</style>\n</head>\n<body>\n<ul>\n<li><a href=\"#\">Home</a></li>\n<li><a href=\"#\">About</a></li>\n<li><a href=\"#\">Services</a></li>\n<li><a href=\"#\">Contact</a></li>\n</ul>\n</body>\n</html>"
+    },
+    {
+      "id": 19,
+      "category": "CSS & Mini Webpages",
+      "question": "Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Restaurant Menu Card</title>\n<style>\nbody {\n  font-family: Arial, sans-serif;\n  background-color: #fff8e1;\n}\n.menu {\n  width: 400px;\n  margin: 20px auto;\n  padding: 20px;\n  background-color: white;\n  border: 2px solid #8d6e63;\n}\nh1, h2 {\n  color: #5d4037;\n}\n</style>\n</head>\n<body>\n<div class=\"menu\">\n<h1>Spice Garden Menu</h1>\n<h2>Starters</h2>\n<ul>\n<li>Paneer Tikka - Rs. 220</li>\n<li>Veg Manchurian - Rs. 180</li>\n</ul>\n<h2>Main Course</h2>\n<ul>\n<li>Paneer Butter Masala - Rs. 260</li>\n<li>Chicken Biryani - Rs. 280</li>\n</ul>\n<h2>Desserts</h2>\n<ul>\n<li>Gulab Jamun - Rs. 90</li>\n<li>Ice Cream - Rs. 110</li>\n</ul>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 20,
+      "category": "CSS & Mini Webpages",
+      "question": "Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Resume</title>\n<style>\nbody {\n  font-family: Arial, sans-serif;\n  margin: 25px;\n}\nh1, h2 {\n  color: #1a237e;\n}\ntable {\n  border-collapse: collapse;\n  width: 100%;\n}\nth, td {\n  border: 1px solid #333333;\n  padding: 6px;\n  text-align: left;\n}\n</style>\n</head>\n<body>\n<h1>Sneha Kulkarni</h1>\n<p><b>Date of Birth:</b> 15 May 2005</p>\n<p><b>Address:</b> Pune, Maharashtra</p>\n<h2>Educational Qualification</h2>\n<table>\n<tr>\n<th>Course</th>\n<th>Institute</th>\n<th>Year</th>\n<th>Percentage</th>\n</tr>\n<tr>\n<td>BCA</td>\n<td>TMV Pune</td>\n<td>2026</td>\n<td>82%</td>\n</tr>\n<tr>\n<td>HSC</td>\n<td>Fergusson College</td>\n<td>2023</td>\n<td>85%</td>\n</tr>\n</table>\n<h2>Skills</h2>\n<ul>\n<li>HTML & CSS</li>\n<li>JavaScript</li>\n<li>Python</li>\n</ul>\n<h2>Contact Info</h2>\n<p>Email: sneha@example.com | Phone: 9876543210</p>\n</body>\n</html>"
+    },
+    {
+      "id": 21,
+      "category": "CSS & Mini Webpages",
+      "question": "Create a webpage demonstrating CSS text and font properties (font-family, font-size, font-weight, text-align, text-decoration, and letter-spacing).",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>CSS Text and Font Properties</title>\n<style>\nh1 {\n  font-family: Georgia, serif;\n  font-size: 32px;\n  font-weight: bold;\n  text-align: center;\n  text-decoration: underline;\n  letter-spacing: 3px;\n}\np {\n  font-family: Arial, sans-serif;\n  font-size: 18px;\n  font-weight: normal;\n  text-align: justify;\n  letter-spacing: 1px;\n}\n</style>\n</head>\n<body>\n<h1>CSS Text Styling</h1>\n<p>This paragraph demonstrates font-family, font-size, font-weight, text-align, text-decoration, and letter-spacing properties.</p>\n</body>\n</html>"
+    },
+    {
+      "id": 22,
+      "category": "CSS & Mini Webpages",
+      "question": "Design a College Event Notice or Poster webpage using HTML and CSS with a bordered box, colored background, event title, date/venue details, and a styled Register button.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>College Event Poster</title>\n<style>\nbody {\n  font-family: Arial, sans-serif;\n  background-color: #e3f2fd;\n  text-align: center;\n}\n.poster {\n  width: 420px;\n  margin: 40px auto;\n  padding: 25px;\n  background-color: #ffffff;\n  border: 3px solid #1565c0;\n}\nh1 {\n  color: #1565c0;\n}\n.btn {\n  padding: 10px 20px;\n  background-color: #1565c0;\n  color: white;\n  border: none;\n  font-size: 16px;\n  cursor: pointer;\n}\n</style>\n</head>\n<body>\n<div class=\"poster\">\n<h1>TechFest 2026</h1>\n<p>Annual Inter-College Coding & Web Design Competition</p>\n<p><b>Date:</b> 20 December 2026</p>\n<p><b>Venue:</b> College Auditorium, Pune</p>\n<button class=\"btn\">Register Now</button>\n</div>\n</body>\n</html>"
+    },
+    {
+      "id": 23,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to check whether an entered number is Even or Odd.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Even or Odd</title>\n</head>\n<body>\n<h2>Check Even or Odd</h2>\n<input type=\"number\" id=\"num\" placeholder=\"Enter a number\">\n<button onclick=\"checkEvenOdd()\">Check</button>\n<p id=\"result\"></p>\n<script>\nfunction checkEvenOdd() {\n  var n = Number(document.getElementById(\"num\").value);\n  if (n % 2 == 0) {\n    document.getElementById(\"result\").innerHTML = \"Even\";\n  } else {\n    document.getElementById(\"result\").innerHTML = \"Odd\";\n  }\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 24,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to find the largest among three numbers entered by the user.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Largest of Three Numbers</title>\n</head>\n<body>\n<h2>Largest of Three Numbers</h2>\n<input type=\"number\" id=\"n1\" placeholder=\"Number 1\">\n<input type=\"number\" id=\"n2\" placeholder=\"Number 2\">\n<input type=\"number\" id=\"n3\" placeholder=\"Number 3\">\n<button onclick=\"findLargest()\">Find Largest</button>\n<p id=\"result\"></p>\n<script>\nfunction findLargest() {\n  var a = Number(document.getElementById(\"n1\").value);\n  var b = Number(document.getElementById(\"n2\").value);\n  var c = Number(document.getElementById(\"n3\").value);\n  var max = a;\n  if (b > max) max = b;\n  if (c > max) max = c;\n  document.getElementById(\"result\").innerHTML = \"Largest: \" + max;\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 25,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to build a simple calculator that performs Addition, Subtraction, Multiplication, and Division of two numbers.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Simple Calculator</title>\n</head>\n<body>\n<h2>Simple Calculator</h2>\n<input type=\"number\" id=\"a\" placeholder=\"First number\">\n<input type=\"number\" id=\"b\" placeholder=\"Second number\"><br><br>\n<button onclick=\"calc('+')\">+</button>\n<button onclick=\"calc('-')\">-</button>\n<button onclick=\"calc('*')\">*</button>\n<button onclick=\"calc('/')\">/</button>\n<p id=\"result\"></p>\n<script>\nfunction calc(op) {\n  var x = Number(document.getElementById(\"a\").value);\n  var y = Number(document.getElementById(\"b\").value);\n  var res;\n  if (op == '+') res = x + y;\n  else if (op == '-') res = x - y;\n  else if (op == '*') res = x * y;\n  else if (op == '/') res = y != 0 ? x / y : \"Cannot divide by zero\";\n  document.getElementById(\"result\").innerHTML = \"Result: \" + res;\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 26,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to print the multiplication table of a given number.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Multiplication Table</title>\n</head>\n<body>\n<h2>Multiplication Table</h2>\n<input type=\"number\" id=\"num\" placeholder=\"Enter a number\">\n<button onclick=\"printTable()\">Print Table</button>\n<p id=\"result\"></p>\n<script>\nfunction printTable() {\n  var n = Number(document.getElementById(\"num\").value);\n  var out = \"\";\n  for (var i = 1; i <= 10; i++) {\n    out += n + \" x \" + i + \" = \" + (n * i) + \"<br>\";\n  }\n  document.getElementById(\"result\").innerHTML = out;\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 27,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to check whether a person is eligible to vote (age 18 or above) using if-else.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Voting Eligibility</title>\n</head>\n<body>\n<h2>Check Voting Eligibility</h2>\n<input type=\"number\" id=\"age\" placeholder=\"Enter age\">\n<button onclick=\"checkAge()\">Check</button>\n<p id=\"result\"></p>\n<script>\nfunction checkAge() {\n  var age = Number(document.getElementById(\"age\").value);\n  if (age >= 18) {\n    document.getElementById(\"result\").innerHTML = \"Eligible to vote\";\n  } else {\n    document.getElementById(\"result\").innerHTML = \"Not eligible to vote\";\n  }\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 28,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to find the factorial of a number entered by the user.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Factorial</title>\n</head>\n<body>\n<h2>Find Factorial</h2>\n<input type=\"number\" id=\"num\" placeholder=\"Enter a number\">\n<button onclick=\"findFactorial()\">Calculate</button>\n<p id=\"result\"></p>\n<script>\nfunction findFactorial() {\n  var n = Number(document.getElementById(\"num\").value);\n  var fact = 1;\n  for (var i = 1; i <= n; i++) {\n    fact *= i;\n  }\n  document.getElementById(\"result\").innerHTML = \"Factorial: \" + fact;\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 29,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to demonstrate alert(), confirm(), and prompt() dialog boxes using buttons.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Dialog Boxes</title>\n</head>\n<body>\n<h2>JavaScript Dialog Boxes</h2>\n<button onclick=\"showAlert()\">Alert</button>\n<button onclick=\"showConfirm()\">Confirm</button>\n<button onclick=\"showPrompt()\">Prompt</button>\n<p id=\"output\"></p>\n<script>\nfunction showAlert() {\n  alert(\"This is an alert box\");\n}\nfunction showConfirm() {\n  var ans = confirm(\"Do you want to continue?\");\n  document.getElementById(\"output\").innerHTML = \"Confirm result: \" + ans;\n}\nfunction showPrompt() {\n  var name = prompt(\"Enter your name:\");\n  document.getElementById(\"output\").innerHTML = \"Hello \" + name;\n}\n</script>\n</body>\n</html>"
+    },
+    {
+      "id": 30,
+      "category": "Basic JavaScript",
+      "question": "Write a JavaScript program to validate a login form so that it shows an alert if the Username or Password field is left empty.",
+      "code": "<!DOCTYPE html>\n<html>\n<head>\n<title>Login Form Validation</title>\n</head>\n<body>\n<h2>Login Validation</h2>\n<form onsubmit=\"return validate()\">\nUsername: <input type=\"text\" id=\"user\"><br><br>\nPassword: <input type=\"password\" id=\"pass\"><br><br>\n<input type=\"submit\" value=\"Login\">\n</form>\n<script>\nfunction validate() {\n  var u = document.getElementById(\"user\").value;\n  var p = document.getElementById(\"pass\").value;\n  if (u == \"\" || p == \"\") {\n    alert(\"Username and Password cannot be empty\");\n    return false;\n  }\n  alert(\"Login Successful\");\n  return true;\n}\n</script>\n</body>\n</html>"
+    }
+  ]
+}

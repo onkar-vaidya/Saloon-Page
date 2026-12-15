@@ -1,0 +1,32 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #17
+Category: CSS & Mini Webpages
+
+Question:
+Create a webpage demonstrating the CSS Box Model by applying margin, border, padding, and background-color to two <div> boxes.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Box Model</title>
+<style>
+.box1 {
+  background-color: lightblue;
+  border: 4px solid navy;
+  padding: 20px;
+  margin: 20px;
+}
+.box2 {
+  background-color: lightgreen;
+  border: 4px dashed darkgreen;
+  padding: 15px;
+  margin: 30px;
+}
+</style>
+</head>
+<body>
+<div class="box1">Box 1 demonstrating margin, border, padding, and background color.</div>
+<div class="box2">Box 2 demonstrating margin, border, padding, and background color.</div>
+</body>
+</html>

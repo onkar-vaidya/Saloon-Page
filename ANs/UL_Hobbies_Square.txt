@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q3)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage containing an unordered list of 5 favorite hobbies using square bullets.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hobbies</title>
+</head>
+<body>
+  <h2>My Favorite Hobbies</h2>
+  <ul type="square">
+    <li>Coding</li>
+    <li>Reading</li>
+    <li>Playing Sports</li>
+    <li>Listening to Music</li>
+    <li>Traveling</li>
+  </ul>
+</body>
+</html>

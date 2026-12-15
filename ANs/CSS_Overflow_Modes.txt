@@ -1,0 +1,27 @@
+Source: TMV AWD 100 Practical Questions (Q66)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Overflow</title>
+  <style>
+    div { width: 180px; height: 50px; border: 1px solid black; margin-bottom: 25px; }
+    .vis { overflow: visible; }
+    .hid { overflow: hidden; }
+    .scr { overflow: scroll; }
+    .aut { overflow: auto; }
+  </style>
+</head>
+<body>
+  <div class="vis">Visible: Extra text spills outside the box boundary clearly.</div>
+  <div class="hid">Hidden: Extra text outside the box boundary gets cut off.</div>
+  <div class="scr">Scroll: Scrollbars are always shown for this text box.</div>
+  <div class="aut">Auto: Scrollbar appears only when content overflows the box.</div>
+</body>
+</html>

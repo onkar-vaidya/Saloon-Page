@@ -1,0 +1,23 @@
+Source: TMV AWD 100 Practical Questions (Q10)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Car - Hyundai Aura</title>
+</head>
+<body bgcolor="blue">
+  <h1 style="color: red; font-size: 48px;">Hyundai Aura</h1>
+  <ul>
+    <li style="color: yellow; font-family: Arial; font-weight: bold;">1.2L Petrol Engine</li>
+    <li style="color: white; font-family: Georgia; font-style: italic;">Touchscreen Infotainment System</li>
+    <li style="color: lightgreen; font-family: Courier New; text-decoration: underline;">6 Airbags &amp; ABS Safety</li>
+    <li style="color: orange; font-family: Verdana; font-size: 20px;">Spacious Boot &amp; Comfort Seats</li>
+  </ul>
+</body>
+</html>

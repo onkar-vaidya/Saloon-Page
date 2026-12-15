@@ -1,0 +1,24 @@
+Source: TMV AWD 100 Practical Questions (Q40)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a Job Application Form using HTML5 built-in validation attributes (required, placeholder, maxlength, min, max, pattern).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Application Form</title>
+</head>
+<body>
+  <h2>Job Application</h2>
+  <form>
+    Full Name: <input type="text" placeholder="Enter full name" maxlength="30" required><br><br>
+    Email: <input type="email" placeholder="name@example.com" required><br><br>
+    Phone (10 digits): <input type="text" pattern="[0-9]{10}" placeholder="9876543210" required><br><br>
+    Experience (Years): <input type="number" min="0" max="20" required><br><br>
+    <input type="submit" value="Apply Now">
+  </form>
+</body>
+</html>

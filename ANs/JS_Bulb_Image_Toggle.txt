@@ -1,0 +1,19 @@
+Source: TMV AWD 100 Practical Questions (Q100)
+Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
+
+Question:
+Create an interactive Image Toggle (e.g., Light Bulb ON / OFF) that swaps the <img> source when a button is clicked.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Toggle</title>
+</head>
+<body>
+  <img id="bulb" src="bulb_off.jpg" alt="Bulb" width="150"><br><br>
+  <button onclick="document.getElementById('bulb').src='bulb_on.jpg'">Turn ON</button>
+  <button onclick="document.getElementById('bulb').src='bulb_off.jpg'">Turn OFF</button>
+</body>
+</html>

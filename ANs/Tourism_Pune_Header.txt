@@ -1,0 +1,35 @@
+Source: TMV AWD 100 Practical Questions (Q75)
+Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
+
+Question:
+Create a Travel Destination webpage (e.g., Pune Tourism) with a banner header, photo, description, and bullet list of attractions.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pune Tourism</title>
+  <style>
+    body { font-family: Arial; margin: 0; }
+    header { background: #1b365d; color: white; padding: 20px; text-align: center; }
+    .content { padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Pune Tourism</h1>
+  </header>
+  <div class="content">
+    <img src="pune.jpg" alt="Pune" width="350" height="200">
+    <p>Pune is the cultural and educational capital of Maharashtra.</p>
+    <h3>Top Attractions</h3>
+    <ul>
+      <li>Shaniwar Wada</li>
+      <li>Sinhagad Fort</li>
+      <li>Aga Khan Palace</li>
+      <li>Dagdusheth Halwai Ganpati</li>
+    </ul>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #14
+Section: Previous Paper Questions
+
+Question:
+Create a webpage containing three div sections with different background colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Three Div Sections</title>
+</head>
+<body>
+<div style="background-color:lightblue;">
+<h2>Section 1</h2>
+<p>First div section.</p>
+</div>
+<div style="background-color:lightgreen;">
+<h2>Section 2</h2>
+<p>Second div section.</p>
+</div>
+<div style="background-color:lightcoral;">
+<h2>Section 3</h2>
+<p>Third div section.</p>
+</div>
+</body>
+</html>

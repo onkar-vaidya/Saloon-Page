@@ -1,0 +1,31 @@
+Source: TMV AWD 100 Practical Questions (Q35)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a nested HTML table by placing a secondary table inside a cell of an outer table.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nested Table</title>
+</head>
+<body>
+  <table border="1" cellpadding="10">
+    <tr>
+      <th>Department</th>
+      <th>Courses</th>
+    </tr>
+    <tr>
+      <td>Computer Science</td>
+      <td>
+        <table border="1" cellpadding="5">
+          <tr><td>BCA</td><td>3 Years</td></tr>
+          <tr><td>MCA</td><td>2 Years</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

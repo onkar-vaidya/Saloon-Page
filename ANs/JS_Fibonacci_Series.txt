@@ -1,0 +1,26 @@
+Source: TMV AWD 100 Practical Questions (Q86)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to print the Fibonacci series up to n terms.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fibonacci Series</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter number of terms:"));
+    let a = 0, b = 1;
+    for (let i = 1; i <= n; i++) {
+      document.write(a + " ");
+      let next = a + b;
+      a = b;
+      b = next;
+    }
+  </script>
+</body>
+</html>
