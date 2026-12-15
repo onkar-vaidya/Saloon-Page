@@ -3,22 +3,19 @@ Table of Contents:
    2. Create a Contact Us Form with Name, Email, Subject dropdown, Message textarea, and a Submit button.
    3. Create a City/Course selection form using <datalist> to provide autocomplete suggestions.
    4. Create a College Feedback Form using <fieldset> and <legend> to organize personal info and rating options.
-   5. Create a Feedback Form using HTML with Name, Email, Rating (radio buttons 1 to 5), Comments (<textarea>), and a Submit button.
-   6. Create an Online Food Order Form with menu item checkboxes, quantity selectors, delivery address, and payment method options.
-   7. Create an HTML5 form showcasing new input types: email, date, time, color, range, number, and file.
-   8. Create a Job Application Form using HTML5 built-in validation attributes (required, placeholder, maxlength, min, max, pattern).
-   9. Create a modern Login Box centered both vertically and horizontally on the page using CSS Flexbox.
-  10. Design a User Login Form with Username, Password, "Remember Me" checkbox, and Submit button.
-  11. Create a simple Login Page using HTML and CSS with Username, Password, a "Remember Me" checkbox, and a styled Login button.
-  12. Create a Menu Selection Form using <optgroup> to group options inside a <select> dropdown.
-  13. Design a Student Registration Form containing text fields, password, radio buttons (Gender), checkboxes (Hobbies), a dropdown (<select> for Course), textarea (Address), and Submit/Reset buttons.
-  14. Design a Student Registration Form using HTML containing text inputs (Name, Email), password, radio buttons (Gender), checkboxes (Hobbies), a dropdown menu (Course), and Submit/Reset buttons.
-  15. Create a Bus/Train Ticket Booking Form with source/destination dropdowns, journey date, passenger count, and class radio buttons.
-  16. Create a JavaScript Form Validation script for a registration form (check empty Name, valid Email containing @, and Password length ≥ 6).
-  17. Write a JavaScript program to validate a login form so that it shows an alert if the Username or Password field is left empty.
+   5. Create an Online Food Order Form with menu item checkboxes, quantity selectors, delivery address, and payment method options.
+   6. Create an HTML5 form showcasing new input types: email, date, time, color, range, number, and file.
+   7. Create a Job Application Form using HTML5 built-in validation attributes (required, placeholder, maxlength, min, max, pattern).
+   8. Create a modern Login Box centered both vertically and horizontally on the page using CSS Flexbox.
+   9. Design a User Login Form with Username, Password, "Remember Me" checkbox, and Submit button.
+  10. Create a Menu Selection Form using <optgroup> to group options inside a <select> dropdown.
+  11. Design a Student Registration Form containing text fields, password, radio buttons (Gender), checkboxes (Hobbies), a dropdown (<select> for Course), textarea (Address), and Submit/Reset buttons.
+  12. Create a Bus/Train Ticket Booking Form with source/destination dropdowns, journey date, passenger count, and class radio buttons.
+  13. Create a JavaScript Form Validation script for a registration form (check empty Name, valid Email containing @, and Password length ≥ 6).
+  14. Write a JavaScript program to validate a login form so that it shows an alert if the Username or Password field is left empty.
 
 ================================================================================
-[1/17]
+[1/14]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #15
 Category: HTML Tables & Forms
@@ -47,7 +44,7 @@ Phone: <input type="tel" required><br><br>
 </html>
 
 ================================================================================
-[2/17]
+[2/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q43)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -81,7 +78,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/17]
+[3/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q44)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -113,7 +110,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/17]
+[4/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q38)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -150,41 +147,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/17]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #13
-Category: HTML Tables & Forms
-
-Question:
-Create a Feedback Form using HTML with Name, Email, Rating (radio buttons 1 to 5), Comments (<textarea>), and a Submit button.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Feedback Form</title>
-</head>
-<body>
-<h2>Feedback Form</h2>
-<form>
-Name: <input type="text" name="name"><br><br>
-Email: <input type="email" name="email"><br><br>
-Rating:
-<input type="radio" name="rating" value="1"> 1
-<input type="radio" name="rating" value="2"> 2
-<input type="radio" name="rating" value="3"> 3
-<input type="radio" name="rating" value="4"> 4
-<input type="radio" name="rating" value="5"> 5<br><br>
-Comments:<br>
-<textarea rows="4" cols="35"></textarea><br><br>
-<input type="submit" value="Submit">
-</form>
-</body>
-</html>
-
-================================================================================
-[6/17]
+[5/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q42)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -218,7 +181,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/17]
+[6/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q39)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -249,7 +212,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/17]
+[7/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q40)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -277,7 +240,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/17]
+[8/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q77)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -322,7 +285,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/17]
+[9/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q37)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -349,64 +312,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/17]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #12
-Category: HTML Tables & Forms
-
-Question:
-Create a simple Login Page using HTML and CSS with Username, Password, a "Remember Me" checkbox, and a styled Login button.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Login Page</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  background-color: #eeeeee;
-}
-.login-box {
-  width: 300px;
-  margin: 60px auto;
-  padding: 20px;
-  background-color: white;
-  border: 1px solid #cccccc;
-}
-input[type="text"], input[type="password"] {
-  width: 95%;
-  padding: 6px;
-  margin: 6px 0;
-}
-button {
-  width: 100%;
-  padding: 8px;
-  background-color: #2196f3;
-  color: white;
-  border: none;
-  cursor: pointer;
-}
-</style>
-</head>
-<body>
-<div class="login-box">
-<h2>Login</h2>
-<form>
-Username:<br>
-<input type="text" name="username"><br>
-Password:<br>
-<input type="password" name="password"><br>
-<input type="checkbox"> Remember Me<br><br>
-<button type="submit">Login</button>
-</form>
-</div>
-</body>
-</html>
-
-================================================================================
-[12/17]
+[10/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q45)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -445,7 +351,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/17]
+[11/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q36)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -487,48 +393,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/17]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #11
-Category: HTML Tables & Forms
-
-Question:
-Design a Student Registration Form using HTML containing text inputs (Name, Email), password, radio buttons (Gender), checkboxes (Hobbies), a dropdown menu (Course), and Submit/Reset buttons.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Student Registration Form</title>
-</head>
-<body>
-<h2>Student Registration Form</h2>
-<form>
-Name: <input type="text" name="name"><br><br>
-Email: <input type="email" name="email"><br><br>
-Password: <input type="password" name="password"><br><br>
-Gender:
-<input type="radio" name="gender" value="Male"> Male
-<input type="radio" name="gender" value="Female"> Female<br><br>
-Hobbies:
-<input type="checkbox" name="hobby" value="Reading"> Reading
-<input type="checkbox" name="hobby" value="Sports"> Sports
-<input type="checkbox" name="hobby" value="Music"> Music<br><br>
-Course:
-<select name="course">
-<option>BCA</option>
-<option>BSc CS</option>
-<option>MCA</option>
-</select><br><br>
-<input type="submit" value="Submit">
-<input type="reset" value="Reset">
-</form>
-</body>
-</html>
-
-================================================================================
-[15/17]
+[12/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q41)
 Section: Section 3: HTML Tables & Forms (Q31–Q45)
@@ -569,7 +434,7 @@ Answer:
 </html>
 
 ================================================================================
-[16/17]
+[13/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q97)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -610,7 +475,7 @@ Answer:
 </html>
 
 ================================================================================
-[17/17]
+[14/14]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #30
 Category: Basic JavaScript

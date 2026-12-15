@@ -1,46 +1,15 @@
 Table of Contents:
-   1. Write a JavaScript program demonstrating popup boxes (alert(), confirm(), and prompt()) and printing the user's input on the webpage.
-   2. Write a JavaScript program to demonstrate alert(), confirm(), and prompt() dialog boxes using buttons.
-   3. Create a webpage with a button that changes a paragraph's text and font color using document.getElementById().
-   4. Create a webpage with Red, Green, and Blue buttons that dynamically change the page's background color on click (onclick).
-   5. Create a webpage demonstrating JavaScript events: onclick, ondblclick, onmouseover, onmouseout, and onkeyup.
-   6. Create a Live Digital Clock webpage displaying current time and date using JavaScript's Date() object and setInterval().
-   7. Create an interactive Image Toggle (e.g., Light Bulb ON / OFF) that swaps the <img> source when a button is clicked.
-   8. Write a JavaScript program to reverse a string or number and check if it is a Palindrome.
-   9. Write a JavaScript program to count the number of vowels in an input string and display its length, uppercase, and lowercase versions.
+   1. Write a JavaScript program to demonstrate alert(), confirm(), and prompt() dialog boxes using buttons.
+   2. Create a webpage with a button that changes a paragraph's text and font color using document.getElementById().
+   3. Create a webpage with Red, Green, and Blue buttons that dynamically change the page's background color on click (onclick).
+   4. Create a webpage demonstrating JavaScript events: onclick, ondblclick, onmouseover, onmouseout, and onkeyup.
+   5. Create a Live Digital Clock webpage displaying current time and date using JavaScript's Date() object and setInterval().
+   6. Create an interactive Image Toggle (e.g., Light Bulb ON / OFF) that swaps the <img> source when a button is clicked.
+   7. Write a JavaScript program to reverse a string or number and check if it is a Palindrome.
+   8. Write a JavaScript program to count the number of vowels in an input string and display its length, uppercase, and lowercase versions.
 
 ================================================================================
-[1/9]
-================================================================================
-Source: TMV AWD 100 Practical Questions (Q93)
-Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
-
-Question:
-Write a JavaScript program demonstrating popup boxes (alert(), confirm(), and prompt()) and printing the user's input on the webpage.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Popup Boxes</title>
-</head>
-<body>
-  <script>
-    alert("Welcome to JavaScript!");
-    let ok = confirm("Do you want to continue?");
-    if (ok) {
-      let name = prompt("Enter your name:");
-      document.write("Hello, " + name);
-    } else {
-      document.write("You clicked Cancel.");
-    }
-  </script>
-</body>
-</html>
-
-================================================================================
-[2/9]
+[1/8]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #29
 Category: Basic JavaScript
@@ -78,7 +47,7 @@ function showPrompt() {
 </html>
 
 ================================================================================
-[3/9]
+[2/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q94)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -108,7 +77,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/9]
+[3/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q95)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -132,7 +101,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/9]
+[4/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q98)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -162,7 +131,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/9]
+[5/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q99)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -192,7 +161,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/9]
+[6/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q100)
 Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
@@ -215,7 +184,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/9]
+[7/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q88)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
@@ -245,7 +214,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/9]
+[8/8]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q92)
 Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)

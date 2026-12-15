@@ -5,14 +5,13 @@ Table of Contents:
    4. Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
    5. Create a webpage demonstrating CSS opacity and z-index with overlapping <div> elements.
    6. Create a horizontal Navigation Bar using an unordered list (<ul>) and CSS with hover effects.
-   7. Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
-   8. Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
-   9. Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
-  10. Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
-  11. Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
+   7. Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
+   8. Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
+   9. Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
+  10. Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
 
 ================================================================================
-[1/11]
+[1/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q57)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -43,7 +42,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/11]
+[2/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q59)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -76,7 +75,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/11]
+[3/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q60)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -103,7 +102,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/11]
+[4/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q66)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -134,7 +133,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/11]
+[5/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q68)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -168,7 +167,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/11]
+[6/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q58)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -200,53 +199,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/11]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #18
-Category: CSS & Mini Webpages
-
-Question:
-Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Horizontal Navigation Bar</title>
-<style>
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  background-color: #333333;
-}
-li {
-  display: inline-block;
-}
-li a {
-  display: block;
-  color: white;
-  padding: 12px 18px;
-  text-decoration: none;
-}
-li a:hover {
-  background-color: #ff5722;
-}
-</style>
-</head>
-<body>
-<ul>
-<li><a href="#">Home</a></li>
-<li><a href="#">About</a></li>
-<li><a href="#">Services</a></li>
-<li><a href="#">Contact</a></li>
-</ul>
-</body>
-</html>
-
-================================================================================
-[8/11]
+[7/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q61)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -286,7 +239,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/11]
+[8/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q62)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
@@ -320,7 +273,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/11]
+[9/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q74)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -361,7 +314,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/11]
+[10/10]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q67)
 Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)

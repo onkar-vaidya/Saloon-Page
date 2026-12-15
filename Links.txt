@@ -1,49 +1,21 @@
 Table of Contents:
-   1. Create a webpage with a clickable hyperlink to a website.
-   2. Create a webpage with a clickable hyperlink to a website (opening in a new tab using target="_blank").
-   3. Create a webpage containing internal links and external links for navigation.
-   4. Create a webpage containing internal links and external links for navigation.
-   5. Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and add links jumping within the same page.
-   6. Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and create links within the same page.
-   7. Create a webpage with clickable email (mailto:) and phone number (tel:) links.
-   8. Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target="_blank").
-   9. Create a long multi-section webpage with a working "Back to Top" bookmark link at the bottom.
-  10. Create a single webpage with three sections (Home, About, Contact) and navigation links at the top that jump directly to each section.
-  11. Create a 3-page connected mini-website (home.html, about.html, contact.html) linked via relative URLs.
-  12. Create a webpage displaying an image with proper width, height, and alt attributes.
-  13. Create a webpage displaying an image with proper width and height.
-  14. Create a webpage displaying 3 images side by side with fixed width, height, alt text, and borders.
-  15. Create a 4-photo gallery with captions using <figure> and <figcaption> tags.
-  16. Create a clickable image map using <map> and <area> tags linking different parts of an image to different URLs.
-  17. Create a webpage that embeds an audio player using the HTML5 <audio> tag with controls.
-  18. Create a webpage that embeds a video player using the HTML5 <video> tag with controls, width, height, and poster.
-  19. Create a webpage that embeds an audio file and a video file with playback controls using HTML5 <audio> and <video> tags.
-  20. Create a webpage that embeds another webpage or map using an <iframe> tag with custom dimensions.
+   1. Create a webpage with a clickable hyperlink to a website (opening in a new tab using target="_blank").
+   2. Create a webpage containing internal links and external links for navigation.
+   3. Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and add links jumping within the same page.
+   4. Create a webpage with clickable email (mailto:) and phone number (tel:) links.
+   5. Create a long multi-section webpage with a working "Back to Top" bookmark link at the bottom.
+   6. Create a single webpage with three sections (Home, About, Contact) and navigation links at the top that jump directly to each section.
+   7. Create a 3-page connected mini-website (home.html, about.html, contact.html) linked via relative URLs.
+   8. Create a webpage displaying an image with proper width, height, and alt attributes.
+   9. Create a webpage displaying 3 images side by side with fixed width, height, alt text, and borders.
+  10. Create a 4-photo gallery with captions using <figure> and <figcaption> tags.
+  11. Create a clickable image map using <map> and <area> tags linking different parts of an image to different URLs.
+  12. Create a webpage that embeds an audio player using the HTML5 <audio> tag with controls.
+  13. Create a webpage that embeds a video player using the HTML5 <video> tag with controls, width, height, and poster.
+  14. Create a webpage that embeds another webpage or map using an <iframe> tag with custom dimensions.
 
 ================================================================================
-[1/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #12
-Section: Previous Paper Questions
-
-Question:
-Create a webpage with a clickable hyperlink to a website.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Clickable Hyperlink</title>
-</head>
-<body>
-<h2>Website Link</h2>
-<a href="https://www.google.com">Visit Google</a>
-</body>
-</html>
-
-================================================================================
-[2/20]
+[1/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q19)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -65,7 +37,7 @@ Answer:
 </html>
 
 ================================================================================
-[3/20]
+[2/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q20)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -93,38 +65,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #7
-Section: Previous Paper Questions
-
-Question:
-Create a webpage containing internal links and external links for navigation.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Internal and External Links</title>
-</head>
-<body>
-<h2>Navigation</h2>
-<a href="#about">About (Internal)</a> |
-<a href="#contact">Contact (Internal)</a> |
-<a href="https://www.google.com">Google (External)</a> |
-<a href="https://www.wikipedia.org">Wikipedia (External)</a>
-<hr>
-<h3 id="about">About Section</h3>
-<p>This is the internal about section of the webpage.</p>
-<br><br><br><br><br><br><br><br><br><br>
-<h3 id="contact">Contact Section</h3>
-<p>This is the internal contact section of the webpage.</p>
-</body>
-</html>
-
-================================================================================
-[5/20]
+[3/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q21)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -159,34 +100,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #10
-Section: Previous Paper Questions
-
-Question:
-Write HTML code to create a hyperlink to gmail.com, use an image as a hyperlink, and create links within the same page.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Hyperlinks Demo</title>
-</head>
-<body>
-<h2 id="top">Hyperlinks</h2>
-<p><a href="https://www.gmail.com">Open Gmail</a></p>
-<p><a href="https://www.google.com"><img src="logo.jpg" alt="Google Link" width="150" height="80"></a></p>
-<p><a href="#bottom">Jump to Bottom</a></p>
-<br><br><br><br><br><br><br><br><br><br><br><br>
-<h3 id="bottom">Bottom Section</h3>
-<p><a href="#top">Back to Top</a></p>
-</body>
-</html>
-
-================================================================================
-[7/20]
+[4/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q23)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -209,30 +123,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #6
-Category: HTML Basics, Lists, Links & Media
-
-Question:
-Write HTML code to create an email link (mailto:), a phone link (tel:), and a link that opens a website in a new tab (target="_blank").
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Special Links</title>
-</head>
-<body>
-<p><a href="mailto:student@example.com">Send Email</a></p>
-<p><a href="tel:+919876543210">Call Us</a></p>
-<p><a href="https://www.google.com" target="_blank">Open Google in New Tab</a></p>
-</body>
-</html>
-
-================================================================================
-[9/20]
+[5/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q26)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -266,7 +157,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/20]
+[6/14]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #7
 Category: HTML Basics, Lists, Links & Media
@@ -304,7 +195,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/20]
+[7/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q24)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -348,7 +239,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/20]
+[8/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q22)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -370,29 +261,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #11
-Section: Previous Paper Questions
-
-Question:
-Create a webpage displaying an image with proper width and height.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Display Image</title>
-</head>
-<body>
-<h2>Sample Image</h2>
-<img src="nature.jpg" alt="Nature Image" width="400" height="250">
-</body>
-</html>
-
-================================================================================
-[14/20]
+[9/14]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #5
 Category: HTML Basics, Lists, Links & Media
@@ -416,7 +285,7 @@ Answer:
 </html>
 
 ================================================================================
-[15/20]
+[10/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q25)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -453,7 +322,7 @@ Answer:
 </html>
 
 ================================================================================
-[16/20]
+[11/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q30)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -480,7 +349,7 @@ Answer:
 </html>
 
 ================================================================================
-[17/20]
+[12/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q27)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -505,7 +374,7 @@ Answer:
 </html>
 
 ================================================================================
-[18/20]
+[13/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q28)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)
@@ -530,35 +399,7 @@ Answer:
 </html>
 
 ================================================================================
-[19/20]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #8
-Category: HTML Basics, Lists, Links & Media
-
-Question:
-Create a webpage that embeds an audio file and a video file with playback controls using HTML5 <audio> and <video> tags.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Audio and Video</title>
-</head>
-<body>
-<h2>Audio Player</h2>
-<audio controls>
-<source src="song.mp3" type="audio/mpeg">
-</audio>
-<h2>Video Player</h2>
-<video width="360" height="240" controls>
-<source src="movie.mp4" type="video/mp4">
-</video>
-</body>
-</html>
-
-================================================================================
-[20/20]
+[14/14]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q29)
 Section: Section 2: Hyperlinks, Images & HTML5 Multimedia (Q19–Q30)

@@ -1,22 +1,19 @@
 Table of Contents:
    1. Create a webpage with different heading tags from <h1> to <h6>.
-   2. Create a webpage with different heading tags from <h1> to <h6>.
-   3. Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
-   4. Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
-   5. Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
-   6. Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
-   7. Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
-   8. Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
-   9. Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
-  10. Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
-  11. Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
-  12. Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
-  13. Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
-  14. Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
-  15. Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
+   2. Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
+   3. Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
+   4. Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
+   5. Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
+   6. Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
+   7. Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
+   8. Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
+   9. Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
+  10. Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
+  11. Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
+  12. Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
 
 ================================================================================
-[1/15]
+[1/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q1)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -42,33 +39,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/15]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #8
-Section: Previous Paper Questions
-
-Question:
-Create a webpage with different heading tags from <h1> to <h6>.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>HTML Heading Tags</title>
-</head>
-<body>
-<h1>Heading 1</h1>
-<h2>Heading 2</h2>
-<h3>Heading 3</h3>
-<h4>Heading 4</h4>
-<h5>Heading 5</h5>
-<h6>Heading 6</h6>
-</body>
-</html>
-
-================================================================================
-[3/15]
+[2/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q7)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -98,35 +69,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/15]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #1
-Category: HTML Basics, Lists, Links & Media
-
-Question:
-Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Text Formatting Tags</title>
-</head>
-<body>
-<p><b>Bold Text</b></p>
-<p><i>Italic Text</i></p>
-<p><u>Underlined Text</u></p>
-<p><mark>Highlighted Text</mark></p>
-<p><small>Small Text</small></p>
-<p>Water Formula: H<sub>2</sub>O</p>
-<p>Math Power: X<sup>2</sup></p>
-<p><del>Deleted Text</del></p>
-</body>
-</html>
-
-================================================================================
-[5/15]
+[3/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q8)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -154,7 +97,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/15]
+[4/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q11)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -190,7 +133,7 @@ int main() {
 </html>
 
 ================================================================================
-[7/15]
+[5/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q12)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -218,7 +161,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/15]
+[6/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q15)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -246,7 +189,7 @@ Answer:
 </html>
 
 ================================================================================
-[9/15]
+[7/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q17)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -292,7 +235,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/15]
+[8/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q14)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -325,7 +268,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/15]
+[9/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q18)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -355,7 +298,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/15]
+[10/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q9)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -384,7 +327,7 @@ Answer:
 </html>
 
 ================================================================================
-[13/15]
+[11/12]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q10)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -411,34 +354,7 @@ Answer:
 </html>
 
 ================================================================================
-[14/15]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #6
-Section: Previous Paper Questions
-
-Question:
-Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>My Car - Hyundai Aura</title>
-</head>
-<body style="background-color:blue;">
-<h1 style="color:red; font-size:48px;">Hyundai Aura</h1>
-<ul>
-<li style="color:yellow; font-style:italic; font-family:Arial;">1.2L Petrol Engine</li>
-<li style="color:white; font-weight:bold; font-family:Georgia;">Touchscreen Infotainment System</li>
-<li style="color:lightgreen; text-decoration:underline; font-family:Courier New;">Rear Parking Camera</li>
-<li style="color:orange; font-style:oblique; font-family:Verdana;">Dual Airbags and ABS</li>
-</ul>
-</body>
-</html>
-
-================================================================================
-[15/15]
+[12/12]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #4
 Category: HTML Basics, Lists, Links & Media

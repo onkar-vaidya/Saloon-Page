@@ -1,20 +1,16 @@
 Table of Contents:
    1. Write HTML and CSS code to create an attractive birthday party invitation card with venue, date, time, and decorative styling.
-   2. Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.
-   3. Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
-   4. Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
-   5. Create a structured Resume / CV webpage with Education, Skills, Projects, and Contact sections styled with CSS.
-   6. Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.
-   7. Create a Restaurant Menu Card webpage with starters, main course, desserts, prices, and CSS styling.
-   8. Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.
-   9. Create an E-Commerce Product Card displaying a product photo, title, price, short description, and a hover-styled "Buy Now" button.
-  10. Create a Travel Destination webpage (e.g., Pune Tourism) with a banner header, photo, description, and bullet list of attractions.
-  11. Create a College Department Homepage with a header, navigation menu, main content area, notice sidebar, and footer.
-  12. Design a College Event Notice or Poster webpage using HTML and CSS with a bordered box, colored background, event title, date/venue details, and a styled Register button.
-  13. Create a Blog Article webpage featuring a title, author/date metadata, formatted paragraphs, a styled blockquote, and category tags.
+   2. Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
+   3. Create a structured Resume / CV webpage with Education, Skills, Projects, and Contact sections styled with CSS.
+   4. Create a Restaurant Menu Card webpage with starters, main course, desserts, prices, and CSS styling.
+   5. Create an E-Commerce Product Card displaying a product photo, title, price, short description, and a hover-styled "Buy Now" button.
+   6. Create a Travel Destination webpage (e.g., Pune Tourism) with a banner header, photo, description, and bullet list of attractions.
+   7. Create a College Department Homepage with a header, navigation menu, main content area, notice sidebar, and footer.
+   8. Design a College Event Notice or Poster webpage using HTML and CSS with a bordered box, colored background, event title, date/venue details, and a styled Register button.
+   9. Create a Blog Article webpage featuring a title, author/date metadata, formatted paragraphs, a styled blockquote, and category tags.
 
 ================================================================================
-[1/13]
+[1/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q69)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -55,61 +51,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/13]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #3
-Section: Previous Paper Questions
-
-Question:
-Write HTML code to create an invitation card for your birthday party. Use necessary HTML tags along with CSS properties to make it attractive and lively.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Birthday Invitation</title>
-<style>
-body {
-  background-color: #fff3e0;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-.card {
-  width: 400px;
-  margin: 40px auto;
-  padding: 25px;
-  background-color: #ffffff;
-  border: 4px dashed #ff5722;
-  border-radius: 12px;
-}
-h1 {
-  color: #e91e63;
-}
-p {
-  color: #333333;
-  font-size: 16px;
-}
-.highlight {
-  color: #ff5722;
-  font-weight: bold;
-}
-</style>
-</head>
-<body>
-<div class="card">
-<h1>You Are Invited!</h1>
-<p>Come celebrate my <span class="highlight">Birthday Party</span></p>
-<p><b>Date:</b> 28 July 2026</p>
-<p><b>Time:</b> 6:00 PM onwards</p>
-<p><b>Venue:</b> Blue Diamond Hall, Pune</p>
-<p class="highlight">Food, Music, and Fun await you!</p>
-</div>
-</body>
-</html>
-
-================================================================================
-[3/13]
+[2/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q70)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -147,62 +89,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/13]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #4
-Section: Previous Paper Questions
-
-Question:
-Create a personal portfolio webpage containing profile information, skills, and contact details using HTML and CSS.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Personal Portfolio</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-  margin: 20px;
-}
-.section {
-  background-color: white;
-  padding: 15px;
-  margin-bottom: 15px;
-  border: 1px solid #cccccc;
-}
-h1, h2 {
-  color: #2c3e50;
-}
-</style>
-</head>
-<body>
-<div class="section">
-<h1>Rahul Sharma</h1>
-<p>BCA Student and Web Developer from Pune.</p>
-</div>
-<div class="section">
-<h2>Skills</h2>
-<ul>
-<li>HTML</li>
-<li>CSS</li>
-<li>JavaScript</li>
-<li>Python</li>
-</ul>
-</div>
-<div class="section">
-<h2>Contact Details</h2>
-<p>Email: rahul@example.com</p>
-<p>Phone: 9876543210</p>
-<p>Location: Pune, Maharashtra</p>
-</div>
-</body>
-</html>
-
-================================================================================
-[5/13]
+[3/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q71)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -240,77 +127,7 @@ Answer:
 </html>
 
 ================================================================================
-[6/13]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #20
-Category: CSS & Mini Webpages
-
-Question:
-Create a Resume / Bio-Data webpage using HTML and CSS including personal details, an educational qualification table, a skills list, and contact info.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Resume</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  margin: 25px;
-}
-h1, h2 {
-  color: #1a237e;
-}
-table {
-  border-collapse: collapse;
-  width: 100%;
-}
-th, td {
-  border: 1px solid #333333;
-  padding: 6px;
-  text-align: left;
-}
-</style>
-</head>
-<body>
-<h1>Sneha Kulkarni</h1>
-<p><b>Date of Birth:</b> 15 May 2005</p>
-<p><b>Address:</b> Pune, Maharashtra</p>
-<h2>Educational Qualification</h2>
-<table>
-<tr>
-<th>Course</th>
-<th>Institute</th>
-<th>Year</th>
-<th>Percentage</th>
-</tr>
-<tr>
-<td>BCA</td>
-<td>TMV Pune</td>
-<td>2026</td>
-<td>82%</td>
-</tr>
-<tr>
-<td>HSC</td>
-<td>Fergusson College</td>
-<td>2023</td>
-<td>85%</td>
-</tr>
-</table>
-<h2>Skills</h2>
-<ul>
-<li>HTML & CSS</li>
-<li>JavaScript</li>
-<li>Python</li>
-</ul>
-<h2>Contact Info</h2>
-<p>Email: sneha@example.com | Phone: 9876543210</p>
-</body>
-</html>
-
-================================================================================
-[7/13]
+[4/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q72)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -347,61 +164,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/13]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #19
-Category: CSS & Mini Webpages
-
-Question:
-Write HTML and CSS code to create a Restaurant Menu Card displaying Starters, Main Course, and Desserts with prices.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Restaurant Menu Card</title>
-<style>
-body {
-  font-family: Arial, sans-serif;
-  background-color: #fff8e1;
-}
-.menu {
-  width: 400px;
-  margin: 20px auto;
-  padding: 20px;
-  background-color: white;
-  border: 2px solid #8d6e63;
-}
-h1, h2 {
-  color: #5d4037;
-}
-</style>
-</head>
-<body>
-<div class="menu">
-<h1>Spice Garden Menu</h1>
-<h2>Starters</h2>
-<ul>
-<li>Paneer Tikka - Rs. 220</li>
-<li>Veg Manchurian - Rs. 180</li>
-</ul>
-<h2>Main Course</h2>
-<ul>
-<li>Paneer Butter Masala - Rs. 260</li>
-<li>Chicken Biryani - Rs. 280</li>
-</ul>
-<h2>Desserts</h2>
-<ul>
-<li>Gulab Jamun - Rs. 90</li>
-<li>Ice Cream - Rs. 110</li>
-</ul>
-</div>
-</body>
-</html>
-
-================================================================================
-[9/13]
+[5/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q73)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -433,7 +196,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/13]
+[6/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q75)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -472,7 +235,7 @@ Answer:
 </html>
 
 ================================================================================
-[11/13]
+[7/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q76)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
@@ -513,7 +276,7 @@ Answer:
 </html>
 
 ================================================================================
-[12/13]
+[8/9]
 ================================================================================
 Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #22
 Category: CSS & Mini Webpages
@@ -565,7 +328,7 @@ h1 {
 </html>
 
 ================================================================================
-[13/13]
+[9/9]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q78)
 Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)

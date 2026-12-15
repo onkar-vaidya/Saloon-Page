@@ -1,18 +1,14 @@
 Table of Contents:
    1. Create a webpage containing an ordered list of 5 fruits.
-   2. Create a webpage containing an ordered list of 5 fruits.
-   3. Create an ordered list using uppercase Roman numerals (I, II, III) starting from 5 (start="5").
-   4. Create a webpage containing an unordered list of 5 favorite hobbies using square bullets.
-   5. Create a webpage containing an unordered list of 5 programming languages with square bullets and a light background color.
-   6. Create a webpage demonstrating all three HTML list types: ordered (<ol>), unordered (<ul>), and definition (<dl>) lists.
-   7. Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
-   8. Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
-   9. Create a webpage displaying a multi-level nested list of 3 Indian states and 3 cities under each state.
-  10. Write HTML code to display a description list (<dl>, <dt>, <dd>) defining 4 web technologies (HTML, CSS, JavaScript, SQL).
-  11. Create a glossary of 5 web development terms using a definition list (<dl>, <dt>, <dd>).
+   2. Create an ordered list using uppercase Roman numerals (I, II, III) starting from 5 (start="5").
+   3. Create a webpage containing an unordered list of 5 favorite hobbies using square bullets.
+   4. Create a webpage demonstrating all three HTML list types: ordered (<ol>), unordered (<ul>), and definition (<dl>) lists.
+   5. Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
+   6. Create a webpage displaying a multi-level nested list of 3 Indian states and 3 cities under each state.
+   7. Create a glossary of 5 web development terms using a definition list (<dl>, <dt>, <dd>).
 
 ================================================================================
-[1/11]
+[1/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q2)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -40,35 +36,7 @@ Answer:
 </html>
 
 ================================================================================
-[2/11]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #1
-Section: Previous Paper Questions
-
-Question:
-Create a webpage containing an ordered list of 5 fruits.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Ordered List of Fruits</title>
-</head>
-<body>
-<h2>List of 5 Fruits</h2>
-<ol>
-<li>Apple</li>
-<li>Banana</li>
-<li>Mango</li>
-<li>Orange</li>
-<li>Grapes</li>
-</ol>
-</body>
-</html>
-
-================================================================================
-[3/11]
+[2/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q6)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -95,7 +63,7 @@ Answer:
 </html>
 
 ================================================================================
-[4/11]
+[3/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q3)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -123,35 +91,7 @@ Answer:
 </html>
 
 ================================================================================
-[5/11]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #2
-Category: HTML Basics, Lists, Links & Media
-
-Question:
-Create a webpage containing an unordered list of 5 programming languages with square bullets and a light background color.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Programming Languages</title>
-</head>
-<body bgcolor="lightyellow">
-<h2>Programming Languages</h2>
-<ul type="square">
-<li>C</li>
-<li>C++</li>
-<li>Java</li>
-<li>Python</li>
-<li>JavaScript</li>
-</ul>
-</body>
-</html>
-
-================================================================================
-[6/11]
+[4/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q4)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -192,7 +132,7 @@ Answer:
 </html>
 
 ================================================================================
-[7/11]
+[5/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q5)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -227,41 +167,7 @@ Answer:
 </html>
 
 ================================================================================
-[8/11]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #9
-Section: Previous Paper Questions
-
-Question:
-Write HTML code to display a nested list where the outer ordered list is in green color and the inner list is in red color.
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Nested List</title>
-</head>
-<body>
-<ol style="color:green;">
-<li>Fruits
-<ul style="color:red;">
-<li>Apple</li>
-<li>Mango</li>
-</ul>
-</li>
-<li>Vegetables
-<ul style="color:red;">
-<li>Potato</li>
-<li>Tomato</li>
-</ul>
-</li>
-</ol>
-</body>
-</html>
-
-================================================================================
-[9/11]
+[6/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q13)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
@@ -305,38 +211,7 @@ Answer:
 </html>
 
 ================================================================================
-[10/11]
-================================================================================
-Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #3
-Category: HTML Basics, Lists, Links & Media
-
-Question:
-Write HTML code to display a description list (<dl>, <dt>, <dd>) defining 4 web technologies (HTML, CSS, JavaScript, SQL).
-
-Answer:
---------------------------------------------------------------------------------
-<!DOCTYPE html>
-<html>
-<head>
-<title>Description List</title>
-</head>
-<body>
-<h2>Web Technologies</h2>
-<dl>
-<dt>HTML</dt>
-<dd>Used to create the structure of a webpage.</dd>
-<dt>CSS</dt>
-<dd>Used to style and design web pages.</dd>
-<dt>JavaScript</dt>
-<dd>Used to add interactivity to web pages.</dd>
-<dt>SQL</dt>
-<dd>Used to store and manage database records.</dd>
-</dl>
-</body>
-</html>
-
-================================================================================
-[11/11]
+[7/7]
 ================================================================================
 Source: TMV AWD 100 Practical Questions (Q16)
 Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
