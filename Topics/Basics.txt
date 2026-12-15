@@ -1,0 +1,472 @@
+================================================================================
+TOPIC: HTML Headings, Text Formatting, Semantic Tags, Quotes & Entities (15 Questions)
+================================================================================
+
+Table of Contents:
+   1. Headings_H1_H6.txt — Create a webpage with different heading tags from <h1> to <h6>.
+   2. HTML_Heading_Tags.txt — Create a webpage with different heading tags from <h1> to <h6>.
+   3. Text_Format_Strong_Big.txt — Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
+   4. Text_Format_Sub_Sup.txt — Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
+   5. Formulas_Sub_Sup.txt — Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
+   6. Preformatted_Pre_Tag.txt — Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
+   7. Quotes_Blockquote_Cite.txt — Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
+   8. HTML_Char_Entities.txt — Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
+   9. Header_Semantic_Layout.txt — Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
+  10. FAQ_Details_Summary.txt — Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
+  11. Banner_Marquee_Notice.txt — Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
+  12. College_Info_HR_BR.txt — Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
+  13. Car_Aura_BgColor_Attr.txt — Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
+  14. Car_Aura_Inline_CSS.txt — Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
+  15. Favorite_City_Pune.txt — Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
+
+================================================================================
+[1/15] Headings_H1_H6.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q1)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage with different heading tags from <h1> to <h6>.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Headings</title>
+</head>
+<body>
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+</body>
+</html>
+
+================================================================================
+[2/15] HTML_Heading_Tags.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #8
+Section: Previous Paper Questions
+
+Question:
+Create a webpage with different heading tags from <h1> to <h6>.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Heading Tags</title>
+</head>
+<body>
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+</body>
+</html>
+
+================================================================================
+[3/15] Text_Format_Strong_Big.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q7)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage demonstrating text formatting tags: <b>, <i>, <u>, <strong>, <em>, <mark>, <del>, <ins>, <small>, and <big>.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Text Formatting</title>
+</head>
+<body>
+  <p><b>Bold text</b></p>
+  <p><i>Italic text</i></p>
+  <p><u>Underlined text</u></p>
+  <p><strong>Strong text</strong></p>
+  <p><em>Emphasized text</em></p>
+  <p><mark>Highlighted text</mark></p>
+  <p><del>Deleted text</del></p>
+  <p><ins>Inserted text</ins></p>
+  <p><small>Small text</small></p>
+  <p><big>Big text</big></p>
+</body>
+</html>
+
+================================================================================
+[4/15] Text_Format_Sub_Sup.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #1
+Category: HTML Basics, Lists, Links & Media
+
+Question:
+Create a webpage demonstrating basic HTML text formatting tags (<b>, <i>, <u>, <mark>, <small>, <sub>, <sup>, and <del>).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Text Formatting Tags</title>
+</head>
+<body>
+<p><b>Bold Text</b></p>
+<p><i>Italic Text</i></p>
+<p><u>Underlined Text</u></p>
+<p><mark>Highlighted Text</mark></p>
+<p><small>Small Text</small></p>
+<p>Water Formula: H<sub>2</sub>O</p>
+<p>Math Power: X<sup>2</sup></p>
+<p><del>Deleted Text</del></p>
+</body>
+</html>
+
+================================================================================
+[5/15] Formulas_Sub_Sup.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q8)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying chemical formulas (H2O, CO2, H2SO4) and algebraic formulas (a2 + b2 = c2) using <sub> and <sup> tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Subscript and Superscript</title>
+</head>
+<body>
+  <h3>Chemical Formulas</h3>
+  <p>Water: H<sub>2</sub>O</p>
+  <p>Carbon Dioxide: CO<sub>2</sub></p>
+  <p>Sulfuric Acid: H<sub>2</sub>SO<sub>4</sub></p>
+
+  <h3>Algebraic Formulas</h3>
+  <p>Pythagoras: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></p>
+  <p>Formula: (a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></p>
+</body>
+</html>
+
+================================================================================
+[6/15] Preformatted_Pre_Tag.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q11)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying a poem or C/Java code snippet preserving exact spaces and line breaks using the <pre> tag.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Preformatted Text</title>
+</head>
+<body>
+  <h3>Poem</h3>
+  <pre>
+Twinkle, twinkle, little star,
+    How I wonder what you are!
+Up above the world so high,
+    Like a diamond in the sky.
+  </pre>
+
+  <h3>C Program</h3>
+  <pre>
+#include &lt;stdio.h&gt;
+int main() {
+    printf("Hello World");
+    return 0;
+}
+  </pre>
+</body>
+</html>
+
+================================================================================
+[7/15] Quotes_Blockquote_Cite.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q12)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage demonstrating quotation and citation tags: <blockquote>, <q>, <abbr>, <cite>, and <address>.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quotation Tags</title>
+</head>
+<body>
+  <blockquote>Knowledge is power. Education is the key to success.</blockquote>
+  <p>He said, <q>Practice makes perfect.</q></p>
+  <p><abbr title="HyperText Markup Language">HTML</abbr> builds webpages.</p>
+  <p>Book: <cite>Web Design Basics</cite> by John Doe.</p>
+  <address>
+    TMV Pune<br>
+    Mukund Nagar, Pune - 411037
+  </address>
+</body>
+</html>
+
+================================================================================
+[8/15] HTML_Char_Entities.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q15)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying HTML special character entities (&copy;, &reg;, &trade;, &lt;, &gt;, &amp;, and &#8377;).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Entities</title>
+</head>
+<body>
+  <h2>HTML Special Characters</h2>
+  <p>Copyright: &copy;</p>
+  <p>Registered: &reg;</p>
+  <p>Trademark: &trade;</p>
+  <p>Less Than: &lt;</p>
+  <p>Greater Than: &gt;</p>
+  <p>Ampersand: &amp;</p>
+  <p>Indian Rupee: &#8377;500</p>
+</body>
+</html>
+
+================================================================================
+[9/15] Header_Semantic_Layout.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q17)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a structured webpage layout using HTML5 semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Semantic HTML5</title>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Latest News</h2>
+      <article>
+        <h3>HTML5 Semantic Tags</h3>
+        <p>Semantic tags clearly describe their meaning to browsers and developers.</p>
+      </article>
+    </section>
+
+    <aside>
+      <h3>Notice</h3>
+      <p>Exam starts next week.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Website</p>
+  </footer>
+</body>
+</html>
+
+================================================================================
+[10/15] FAQ_Details_Summary.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q14)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create an expandable FAQ section with 3 questions and answers using <details> and <summary> tags.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FAQ Section</title>
+</head>
+<body>
+  <h2>Frequently Asked Questions</h2>
+  <details>
+    <summary>What is HTML?</summary>
+    <p>HTML is used to create the structure of webpages.</p>
+  </details>
+  <details>
+    <summary>What is CSS?</summary>
+    <p>CSS is used to style and design webpages.</p>
+  </details>
+  <details>
+    <summary>What is JavaScript?</summary>
+    <p>JavaScript adds interactivity to webpages.</p>
+  </details>
+</body>
+</html>
+
+================================================================================
+[11/15] Banner_Marquee_Notice.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q18)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying an announcement banner using <marquee> along with styled notice paragraphs.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Announcements</title>
+</head>
+<body>
+  <marquee bgcolor="yellow" behavior="scroll" direction="left">
+    Important Notice: Practical exams begin on Monday at 10:00 AM!
+  </marquee>
+
+  <p style="color: blue; font-size: 18px;">
+    Notice 1: Bring your college ID card and journal to the lab.
+  </p>
+  <p style="color: red; font-weight: bold;">
+    Notice 2: Mobile phones are strictly prohibited in the exam hall.
+  </p>
+</body>
+</html>
+
+================================================================================
+[12/15] College_Info_HR_BR.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q9)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create a webpage displaying your college details with a custom <title>, background color, horizontal lines (<hr>), and line breaks (<br>).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TMV Pune College Details</title>
+</head>
+<body bgcolor="lightyellow">
+  <h1>Tilak Maharashtra Vidyapeeth</h1>
+  <hr>
+  <p>
+    Course: BCA (Cyber Security)<br>
+    Address: Mukund Nagar, Pune<br>
+    State: Maharashtra<br>
+    Website: www.tmv.edu.in
+  </p>
+  <hr>
+</body>
+</html>
+
+================================================================================
+[13/15] Car_Aura_BgColor_Attr.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q10)
+Section: Section 1: HTML Basics, Text Formatting & Lists (Q1–Q18)
+
+Question:
+Create an HTML page about your car with: (1) title about your car, (2) blue background color, (3) car name at the top in large red text, and (4) an unordered list of car features each in a different color, style, and font.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Car - Hyundai Aura</title>
+</head>
+<body bgcolor="blue">
+  <h1 style="color: red; font-size: 48px;">Hyundai Aura</h1>
+  <ul>
+    <li style="color: yellow; font-family: Arial; font-weight: bold;">1.2L Petrol Engine</li>
+    <li style="color: white; font-family: Georgia; font-style: italic;">Touchscreen Infotainment System</li>
+    <li style="color: lightgreen; font-family: Courier New; text-decoration: underline;">6 Airbags &amp; ABS Safety</li>
+    <li style="color: orange; font-family: Verdana; font-size: 20px;">Spacious Boot &amp; Comfort Seats</li>
+  </ul>
+</body>
+</html>
+
+================================================================================
+[14/15] Car_Aura_Inline_CSS.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #6
+Section: Previous Paper Questions
+
+Question:
+Create an HTML page to provide information about your car with the following specifications: 1) Title should be about your Car. 2) Apply background color-blue. 3) Place your car name at the top of page in large text and in red color. 4) Using unordered list, list features of your car each in different color, style and font.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Car - Hyundai Aura</title>
+</head>
+<body style="background-color:blue;">
+<h1 style="color:red; font-size:48px;">Hyundai Aura</h1>
+<ul>
+<li style="color:yellow; font-style:italic; font-family:Arial;">1.2L Petrol Engine</li>
+<li style="color:white; font-weight:bold; font-family:Georgia;">Touchscreen Infotainment System</li>
+<li style="color:lightgreen; text-decoration:underline; font-family:Courier New;">Rear Parking Camera</li>
+<li style="color:orange; font-style:oblique; font-family:Verdana;">Dual Airbags and ABS</li>
+</ul>
+</body>
+</html>
+
+================================================================================
+[15/15] Favorite_City_Pune.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #4
+Category: HTML Basics, Lists, Links & Media
+
+Question:
+Create an HTML page about your favorite city with a colored background, a centered heading, a short paragraph, an image, and an ordered list of 4 tourist places.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Favorite City - Pune</title>
+</head>
+<body bgcolor="lightcyan">
+<h1 align="center">Pune</h1>
+<p>Pune is a vibrant city in Maharashtra known for its education, IT hubs, pleasant weather, and rich history.</p>
+<img src="pune.jpg" alt="Pune City" width="350" height="200">
+<h3>Top 4 Tourist Places</h3>
+<ol>
+<li>Shaniwar Wada</li>
+<li>Sinhagad Fort</li>
+<li>Aga Khan Palace</li>
+<li>Dagdusheth Halwai Temple</li>
+</ol>
+</body>
+</html>

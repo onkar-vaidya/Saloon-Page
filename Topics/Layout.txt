@@ -1,0 +1,398 @@
+================================================================================
+TOPIC: CSS Display, Position, Float, Flexbox, Grid, Navbars & Media Queries (11 Questions)
+================================================================================
+
+Table of Contents:
+   1. CSS_Display_Modes.txt — Create a webpage demonstrating CSS display property values: block, inline, inline-block, and none.
+   2. CSS_Position_5_Types.txt — Create a webpage demonstrating CSS position values (static, relative, absolute, fixed, and sticky).
+   3. CSS_Float_Clear_Wrap.txt — Create a webpage using CSS float (left / right) and clear to wrap text cleanly around an image.
+   4. CSS_Overflow_Modes.txt — Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
+   5. CSS_Opacity_Z_Index.txt — Create a webpage demonstrating CSS opacity and z-index with overlapping <div> elements.
+   6. Navbar_Float_Hover.txt — Create a horizontal Navigation Bar using an unordered list (<ul>) and CSS with hover effects.
+   7. Navbar_InlineBlock_Hover.txt — Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
+   8. Flexbox_3_Cards_Row.txt — Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
+   9. CSS_Grid_Photo_Layout.txt — Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
+  10. Pricing_Table_Flex.txt — Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
+  11. Media_Query_Responsive.txt — Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
+
+================================================================================
+[1/11] CSS_Display_Modes.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q57)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS display property values: block, inline, inline-block, and none.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Display Property</title>
+  <style>
+    .blk { display: block; background: lightblue; margin: 5px; }
+    .inl { display: inline; background: lightgreen; }
+    .inblk { display: inline-block; width: 120px; height: 40px; background: orange; }
+    .hide { display: none; }
+  </style>
+</head>
+<body>
+  <span class="blk">Block Span</span>
+  <div class="inl">Inline Div 1</div>
+  <div class="inl">Inline Div 2</div><br><br>
+  <div class="inblk">Inline-Block</div>
+  <div class="hide">Hidden Element</div>
+</body>
+</html>
+
+================================================================================
+[2/11] CSS_Position_5_Types.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q59)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS position values (static, relative, absolute, fixed, and sticky).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Position</title>
+  <style>
+    .static { position: static; background: lightgray; }
+    .relative { position: relative; left: 30px; background: lightblue; }
+    .absolute { position: absolute; top: 120px; right: 20px; background: lightcoral; }
+    .fixed { position: fixed; bottom: 10px; right: 10px; background: lightgreen; }
+    .sticky { position: sticky; top: 0; background: yellow; }
+  </style>
+</head>
+<body>
+  <div class="sticky">Sticky Header</div>
+  <div class="static">Static Box</div>
+  <div class="relative">Relative Box</div>
+  <div class="absolute">Absolute Box</div>
+  <div class="fixed">Fixed Box</div>
+  <p style="height: 800px;">Scroll to test sticky and fixed.</p>
+</body>
+</html>
+
+================================================================================
+[3/11] CSS_Float_Clear_Wrap.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q60)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage using CSS float (left / right) and clear to wrap text cleanly around an image.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Float and Clear</title>
+  <style>
+    img { float: left; margin-right: 15px; }
+    .below { clear: both; }
+  </style>
+</head>
+<body>
+  <img src="photo.jpg" alt="Sample" width="120" height="120">
+  <p>This text wraps neatly on the right side of the floated image.</p>
+  <p class="below">This paragraph appears below the image because of clear: both.</p>
+</body>
+</html>
+
+================================================================================
+[4/11] CSS_Overflow_Modes.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q66)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS overflow properties (visible, hidden, scroll, auto) inside a fixed-height box.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Overflow</title>
+  <style>
+    div { width: 180px; height: 50px; border: 1px solid black; margin-bottom: 25px; }
+    .vis { overflow: visible; }
+    .hid { overflow: hidden; }
+    .scr { overflow: scroll; }
+    .aut { overflow: auto; }
+  </style>
+</head>
+<body>
+  <div class="vis">Visible: Extra text spills outside the box boundary clearly.</div>
+  <div class="hid">Hidden: Extra text outside the box boundary gets cut off.</div>
+  <div class="scr">Scroll: Scrollbars are always shown for this text box.</div>
+  <div class="aut">Auto: Scrollbar appears only when content overflows the box.</div>
+</body>
+</html>
+
+================================================================================
+[5/11] CSS_Opacity_Z_Index.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q68)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a webpage demonstrating CSS opacity and z-index with overlapping <div> elements.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Opacity and Z-Index</title>
+  <style>
+    .b1 {
+      position: absolute; top: 30px; left: 30px;
+      width: 120px; height: 120px;
+      background: red; z-index: 1;
+    }
+    .b2 {
+      position: absolute; top: 70px; left: 70px;
+      width: 120px; height: 120px;
+      background: blue; opacity: 0.6; z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="b1">Box 1</div>
+  <div class="b2">Box 2</div>
+</body>
+</html>
+
+================================================================================
+[6/11] Navbar_Float_Hover.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q58)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a horizontal Navigation Bar using an unordered list (<ul>) and CSS with hover effects.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Navigation Bar</title>
+  <style>
+    ul { list-style: none; margin: 0; padding: 0; background: #333; overflow: hidden; }
+    li { float: left; }
+    li a { display: block; color: white; padding: 12px 18px; text-decoration: none; }
+    li a:hover { background: #007bff; }
+  </style>
+</head>
+<body>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Courses</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</body>
+</html>
+
+================================================================================
+[7/11] Navbar_InlineBlock_Hover.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #18
+Category: CSS & Mini Webpages
+
+Question:
+Design a horizontal navigation bar (Home, About, Services, Contact) using an unordered list (<ul>) and CSS with a hover color effect.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Horizontal Navigation Bar</title>
+<style>
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+}
+li {
+  display: inline-block;
+}
+li a {
+  display: block;
+  color: white;
+  padding: 12px 18px;
+  text-decoration: none;
+}
+li a:hover {
+  background-color: #ff5722;
+}
+</style>
+</head>
+<body>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</body>
+</html>
+
+================================================================================
+[8/11] Flexbox_3_Cards_Row.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q61)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a 3-column card row using CSS Flexbox (display: flex, justify-content, align-items, gap).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flexbox 3-Column Cards</title>
+  <style>
+    .row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+    }
+    .card {
+      padding: 20px;
+      border: 1px solid #333;
+      background: #f0f8ff;
+      width: 150px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="card">Card 1</div>
+    <div class="card">Card 2</div>
+    <div class="card">Card 3</div>
+  </div>
+</body>
+</html>
+
+================================================================================
+[9/11] CSS_Grid_Photo_Layout.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q62)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a 2x2 or 3x3 photo grid layout using CSS Grid (display: grid, grid-template-columns, gap).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Grid Photo Layout</title>
+  <style>
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 160px);
+      gap: 10px;
+    }
+    img { width: 160px; height: 120px; }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <img src="img1.jpg" alt="Photo 1">
+    <img src="img2.jpg" alt="Photo 2">
+    <img src="img3.jpg" alt="Photo 3">
+    <img src="img4.jpg" alt="Photo 4">
+  </div>
+</body>
+</html>
+
+================================================================================
+[10/11] Pricing_Table_Flex.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q74)
+Section: Section 5: Complete Mini-Webpages (HTML + CSS) (Q69–Q78)
+
+Question:
+Create a 3-tier Pricing Table webpage (Basic, Pro, Enterprise) arranged side-by-side using CSS Flexbox.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pricing Table</title>
+  <style>
+    .plans { display: flex; justify-content: center; gap: 20px; font-family: Arial; }
+    .plan { border: 1px solid #333; padding: 20px; width: 180px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="plans">
+    <div class="plan">
+      <h3>Basic</h3>
+      <h2>Rs. 499/mo</h2>
+      <p>5 GB Storage</p>
+    </div>
+    <div class="plan">
+      <h3>Pro</h3>
+      <h2>Rs. 999/mo</h2>
+      <p>50 GB Storage</p>
+    </div>
+    <div class="plan">
+      <h3>Enterprise</h3>
+      <h2>Rs. 2499/mo</h2>
+      <p>Unlimited Storage</p>
+    </div>
+  </div>
+</body>
+</html>
+
+================================================================================
+[11/11] Media_Query_Responsive.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q67)
+Section: Section 4: CSS Selectors, Styling, Box Model & Layouts (Q46–Q68)
+
+Question:
+Create a responsive webpage using a CSS Media Query (@media) that changes the background color and layout below 600px screen width.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Media Query</title>
+  <style>
+    body { background: lightblue; }
+    .box { display: flex; gap: 10px; }
+    @media (max-width: 600px) {
+      body { background: lightgreen; }
+      .box { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <h2>Resize Screen Below 600px</h2>
+  <div class="box">
+    <div>Item 1</div>
+    <div>Item 2</div>
+  </div>
+</body>
+</html>

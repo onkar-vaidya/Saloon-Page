@@ -1,0 +1,676 @@
+================================================================================
+TOPIC: JavaScript Math, Calculations, Loops, Conditions & Number Arrays (20 Questions)
+================================================================================
+
+Table of Contents:
+   1. JS_Calculator_Add_Div.txt — Create a Simple Calculator webpage with two number inputs and buttons for Add, Subtract, Multiply, and Divide.
+   2. JS_Calculator_Symbols.txt — Write a JavaScript program to build a simple calculator that performs Addition, Subtraction, Multiplication, and Division of two numbers.
+   3. JS_Pos_Neg_Zero_Input.txt — Write a JavaScript program to check whether the entered number is Positive, Negative, or Zero.
+   4. JS_Pos_Neg_Zero_Prompt.txt — Write a JavaScript program to check whether an entered number is Positive, Negative, or Zero.
+   5. JS_Even_Odd_Input.txt — Write a JavaScript program to check whether an entered number is Even or Odd.
+   6. JS_Even_Odd_Prompt.txt — Write a JavaScript program to check whether an entered number is Even or Odd.
+   7. JS_Largest_Of_3_Input.txt — Write a JavaScript program to find the largest among three numbers entered by the user.
+   8. JS_Largest_Of_3_Prompt.txt — Write a JavaScript program to find the largest of three numbers entered via prompt().
+   9. JS_Weekday_Switch.txt — Write a JavaScript program using switch-case to display the day of the week based on a number (1 to 7).
+  10. JS_Voting_Age_Check.txt — Write a JavaScript program to check whether a person is eligible to vote (age 18 or above) using if-else.
+  11. JS_Mult_Table_Input.txt — Write a JavaScript program to print the multiplication table of a given number.
+  12. JS_Mult_Table_Loop.txt — Write a JavaScript program to print the multiplication table of a given number using a for loop.
+  13. JS_Prime_Check_Func.txt — Write a JavaScript function to check whether a given number is Prime or not.
+  14. JS_Factorial_Func.txt — Write a JavaScript function to calculate the Factorial of a given number.
+  15. JS_Factorial_Input.txt — Write a JavaScript program to find the factorial of a number entered by the user.
+  16. JS_Fibonacci_Series.txt — Write a JavaScript program to print the Fibonacci series up to n terms.
+  17. JS_Sum_Of_Digits.txt — Write a JavaScript function to calculate the sum of digits of a given number (e.g., 123 → 6).
+  18. JS_Shapes_Area_Funcs.txt — Write a JavaScript program using functions to calculate the Area of a Circle, Rectangle, and Triangle.
+  19. JS_Sort_Array_Asc_Desc.txt — Write a JavaScript program to sort an array of numbers in ascending and descending order.
+  20. JS_2D_Matrix_Array.txt — Write a JavaScript program to accept and display elements of a 2D array (matrix).
+
+================================================================================
+[1/20] JS_Calculator_Add_Div.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q96)
+Section: Section 7: JavaScript DOM, Events & Form Validation (Q93–Q100)
+
+Question:
+Create a Simple Calculator webpage with two number inputs and buttons for Add, Subtract, Multiply, and Divide.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+</head>
+<body>
+  Number 1: <input type="number" id="n1"><br><br>
+  Number 2: <input type="number" id="n2"><br><br>
+  <button onclick="calc('+')">Add</button>
+  <button onclick="calc('-')">Subtract</button>
+  <button onclick="calc('*')">Multiply</button>
+  <button onclick="calc('/')">Divide</button>
+  <h3 id="res"></h3>
+
+  <script>
+    function calc(op) {
+      let a = Number(document.getElementById("n1").value);
+      let b = Number(document.getElementById("n2").value);
+      let ans = 0;
+      if (op == '+') ans = a + b;
+      if (op == '-') ans = a - b;
+      if (op == '*') ans = a * b;
+      if (op == '/') ans = a / b;
+      document.getElementById("res").innerHTML = "Result: " + ans;
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[2/20] JS_Calculator_Symbols.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #25
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to build a simple calculator that performs Addition, Subtraction, Multiplication, and Division of two numbers.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+</head>
+<body>
+<h2>Simple Calculator</h2>
+<input type="number" id="a" placeholder="First number">
+<input type="number" id="b" placeholder="Second number"><br><br>
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+<p id="result"></p>
+<script>
+function calc(op) {
+  var x = Number(document.getElementById("a").value);
+  var y = Number(document.getElementById("b").value);
+  var res;
+  if (op == '+') res = x + y;
+  else if (op == '-') res = x - y;
+  else if (op == '*') res = x * y;
+  else if (op == '/') res = y != 0 ? x / y : "Cannot divide by zero";
+  document.getElementById("result").innerHTML = "Result: " + res;
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[3/20] JS_Pos_Neg_Zero_Input.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #5
+Section: Previous Paper Questions
+
+Question:
+Write a JavaScript program to check whether the entered number is Positive, Negative, or Zero.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Positive Negative or Zero</title>
+</head>
+<body>
+<h2>Check Positive, Negative, or Zero</h2>
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="checkNumber()">Check</button>
+<p id="result"></p>
+<script>
+function checkNumber() {
+  var n = Number(document.getElementById("num").value);
+  if (n > 0) {
+    document.getElementById("result").innerHTML = "Positive";
+  } else if (n < 0) {
+    document.getElementById("result").innerHTML = "Negative";
+  } else {
+    document.getElementById("result").innerHTML = "Zero";
+  }
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[4/20] JS_Pos_Neg_Zero_Prompt.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q79)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to check whether an entered number is Positive, Negative, or Zero.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Positive Negative Zero</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter a number:"));
+    if (n > 0) {
+      document.write(n + " is Positive");
+    } else if (n < 0) {
+      document.write(n + " is Negative");
+    } else {
+      document.write("Number is Zero");
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[5/20] JS_Even_Odd_Input.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #23
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to check whether an entered number is Even or Odd.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Even or Odd</title>
+</head>
+<body>
+<h2>Check Even or Odd</h2>
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="checkEvenOdd()">Check</button>
+<p id="result"></p>
+<script>
+function checkEvenOdd() {
+  var n = Number(document.getElementById("num").value);
+  if (n % 2 == 0) {
+    document.getElementById("result").innerHTML = "Even";
+  } else {
+    document.getElementById("result").innerHTML = "Odd";
+  }
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[6/20] JS_Even_Odd_Prompt.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q80)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to check whether an entered number is Even or Odd.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Even or Odd</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter a number:"));
+    if (n % 2 == 0) {
+      document.write(n + " is Even");
+    } else {
+      document.write(n + " is Odd");
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[7/20] JS_Largest_Of_3_Input.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #24
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to find the largest among three numbers entered by the user.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Largest of Three Numbers</title>
+</head>
+<body>
+<h2>Largest of Three Numbers</h2>
+<input type="number" id="n1" placeholder="Number 1">
+<input type="number" id="n2" placeholder="Number 2">
+<input type="number" id="n3" placeholder="Number 3">
+<button onclick="findLargest()">Find Largest</button>
+<p id="result"></p>
+<script>
+function findLargest() {
+  var a = Number(document.getElementById("n1").value);
+  var b = Number(document.getElementById("n2").value);
+  var c = Number(document.getElementById("n3").value);
+  var max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  document.getElementById("result").innerHTML = "Largest: " + max;
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[8/20] JS_Largest_Of_3_Prompt.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q81)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to find the largest of three numbers entered via prompt().
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Largest of Three</title>
+</head>
+<body>
+  <script>
+    let a = Number(prompt("Enter first number:"));
+    let b = Number(prompt("Enter second number:"));
+    let c = Number(prompt("Enter third number:"));
+    let max = Math.max(a, b, c);
+    document.write("Largest number is: " + max);
+  </script>
+</body>
+</html>
+
+================================================================================
+[9/20] JS_Weekday_Switch.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q82)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program using switch-case to display the day of the week based on a number (1 to 7).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Day of Week</title>
+</head>
+<body>
+  <script>
+    let day = Number(prompt("Enter day number (1-7):"));
+    switch (day) {
+      case 1: document.write("Monday"); break;
+      case 2: document.write("Tuesday"); break;
+      case 3: document.write("Wednesday"); break;
+      case 4: document.write("Thursday"); break;
+      case 5: document.write("Friday"); break;
+      case 6: document.write("Saturday"); break;
+      case 7: document.write("Sunday"); break;
+      default: document.write("Invalid number");
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[10/20] JS_Voting_Age_Check.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #27
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to check whether a person is eligible to vote (age 18 or above) using if-else.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Voting Eligibility</title>
+</head>
+<body>
+<h2>Check Voting Eligibility</h2>
+<input type="number" id="age" placeholder="Enter age">
+<button onclick="checkAge()">Check</button>
+<p id="result"></p>
+<script>
+function checkAge() {
+  var age = Number(document.getElementById("age").value);
+  if (age >= 18) {
+    document.getElementById("result").innerHTML = "Eligible to vote";
+  } else {
+    document.getElementById("result").innerHTML = "Not eligible to vote";
+  }
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[11/20] JS_Mult_Table_Input.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #26
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to print the multiplication table of a given number.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Multiplication Table</title>
+</head>
+<body>
+<h2>Multiplication Table</h2>
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="printTable()">Print Table</button>
+<p id="result"></p>
+<script>
+function printTable() {
+  var n = Number(document.getElementById("num").value);
+  var out = "";
+  for (var i = 1; i <= 10; i++) {
+    out += n + " x " + i + " = " + (n * i) + "<br>";
+  }
+  document.getElementById("result").innerHTML = out;
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[12/20] JS_Mult_Table_Loop.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q83)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to print the multiplication table of a given number using a for loop.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multiplication Table</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter a number:"));
+    for (let i = 1; i <= 10; i++) {
+      document.write(n + " x " + i + " = " + (n * i) + "<br>");
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[13/20] JS_Prime_Check_Func.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q84)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript function to check whether a given number is Prime or not.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prime Number</title>
+</head>
+<body>
+  <script>
+    function isPrime(n) {
+      if (n < 2) return false;
+      for (let i = 2; i <= n / 2; i++) {
+        if (n % i == 0) return false;
+      }
+      return true;
+    }
+
+    let num = Number(prompt("Enter a number:"));
+    document.write(isPrime(num) ? num + " is Prime" : num + " is Not Prime");
+  </script>
+</body>
+</html>
+
+================================================================================
+[14/20] JS_Factorial_Func.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q85)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript function to calculate the Factorial of a given number.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Factorial</title>
+</head>
+<body>
+  <script>
+    function factorial(n) {
+      let fact = 1;
+      for (let i = 1; i <= n; i++) {
+        fact = fact * i;
+      }
+      return fact;
+    }
+
+    let num = Number(prompt("Enter a number:"));
+    document.write("Factorial = " + factorial(num));
+  </script>
+</body>
+</html>
+
+================================================================================
+[15/20] JS_Factorial_Input.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #28
+Category: Basic JavaScript
+
+Question:
+Write a JavaScript program to find the factorial of a number entered by the user.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Factorial</title>
+</head>
+<body>
+<h2>Find Factorial</h2>
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="findFactorial()">Calculate</button>
+<p id="result"></p>
+<script>
+function findFactorial() {
+  var n = Number(document.getElementById("num").value);
+  var fact = 1;
+  for (var i = 1; i <= n; i++) {
+    fact *= i;
+  }
+  document.getElementById("result").innerHTML = "Factorial: " + fact;
+}
+</script>
+</body>
+</html>
+
+================================================================================
+[16/20] JS_Fibonacci_Series.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q86)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to print the Fibonacci series up to n terms.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fibonacci Series</title>
+</head>
+<body>
+  <script>
+    let n = Number(prompt("Enter number of terms:"));
+    let a = 0, b = 1;
+    for (let i = 1; i <= n; i++) {
+      document.write(a + " ");
+      let next = a + b;
+      a = b;
+      b = next;
+    }
+  </script>
+</body>
+</html>
+
+================================================================================
+[17/20] JS_Sum_Of_Digits.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q87)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript function to calculate the sum of digits of a given number (e.g., 123 → 6).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum of Digits</title>
+</head>
+<body>
+  <script>
+    function sumOfDigits(n) {
+      let sum = 0;
+      while (n > 0) {
+        sum = sum + (n % 10);
+        n = Math.floor(n / 10);
+      }
+      return sum;
+    }
+
+    let num = Number(prompt("Enter a number:"));
+    document.write("Sum of digits = " + sumOfDigits(num));
+  </script>
+</body>
+</html>
+
+================================================================================
+[18/20] JS_Shapes_Area_Funcs.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q89)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program using functions to calculate the Area of a Circle, Rectangle, and Triangle.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Area Calculator</title>
+</head>
+<body>
+  <script>
+    function circleArea(r) { return 3.14 * r * r; }
+    function rectArea(l, b) { return l * b; }
+    function triArea(b, h) { return 0.5 * b * h; }
+
+    document.write("Circle Area (r=5): " + circleArea(5) + "<br>");
+    document.write("Rectangle Area (4x6): " + rectArea(4, 6) + "<br>");
+    document.write("Triangle Area (b=6, h=8): " + triArea(6, 8));
+  </script>
+</body>
+</html>
+
+================================================================================
+[19/20] JS_Sort_Array_Asc_Desc.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q90)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to sort an array of numbers in ascending and descending order.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sort Array</title>
+</head>
+<body>
+  <script>
+    let arr = [40, 10, 50, 20, 30];
+    arr.sort(function(a, b) { return a - b; });
+    document.write("Ascending: " + arr + "<br>");
+    arr.sort(function(a, b) { return b - a; });
+    document.write("Descending: " + arr);
+  </script>
+</body>
+</html>
+
+================================================================================
+[20/20] JS_2D_Matrix_Array.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q91)
+Section: Section 6: JavaScript Basics, Loops, Functions, Arrays & Strings (Q79–Q92)
+
+Question:
+Write a JavaScript program to accept and display elements of a 2D array (matrix).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>2D Array</title>
+</head>
+<body>
+  <script>
+    let mat = [];
+    for (let i = 0; i < 2; i++) {
+      mat[i] = [];
+      for (let j = 0; j < 2; j++) {
+        mat[i][j] = prompt("Enter element [" + i + "][" + j + "]:");
+      }
+    }
+    for (let i = 0; i < 2; i++) {
+      for (let j = 0; j < 2; j++) {
+        document.write(mat[i][j] + " ");
+      }
+      document.write("<br>");
+    }
+  </script>
+</body>
+</html>

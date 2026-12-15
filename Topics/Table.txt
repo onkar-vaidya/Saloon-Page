@@ -1,0 +1,447 @@
+================================================================================
+TOPIC: HTML Tables, Timetables, Marksheets, Rowspan & Colspan (9 Questions)
+================================================================================
+
+Table of Contents:
+   1. Timetable_BCA_Navy.txt — Design a webpage showing a timetable using HTML tables with proper rows, columns, borders, background colors, and text colors.
+   2. Timetable_5Day_Yellow.txt — Design a webpage that shows a timetable using HTML tables with proper rows, columns, and borders. Apply background and text colors.
+   3. Marksheet_Thead_Tfoot.txt — Create a Student Marksheet table with columns for Roll No, Name, 3 Subjects, Total, and Grade using <thead>, <tbody>, and <tfoot>.
+   4. Marksheet_Table_Total.txt — Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.
+   5. Result_Rowspan_Colspan.txt — Create an HTML table demonstrating rowspan and colspan (e.g., merging semester headers and subject groups in a BCA result table).
+   6. Fee_Rowspan_Colspan.txt — Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).
+   7. Price_Table_Caption.txt — Create a Product Price List table using <caption>, cellpadding, cellspacing, and alternating row colors.
+   8. Price_List_Alt_Rows.txt — Design a Product Price List webpage using an HTML table with Product ID, Name, Category, and Price, applying cell padding and alternating row colors.
+   9. Nested_Table_Demo.txt — Create a nested HTML table by placing a secondary table inside a cell of an outer table.
+
+================================================================================
+[1/9] Timetable_BCA_Navy.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q31)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Design a webpage showing a timetable using HTML tables with proper rows, columns, borders, background colors, and text colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Timetable</title>
+</head>
+<body>
+  <h2>BCA Timetable</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr bgcolor="navy" style="color: white;">
+      <th>Day</th>
+      <th>10:00 - 11:00</th>
+      <th>11:00 - 12:00</th>
+      <th>12:00 - 1:00</th>
+    </tr>
+    <tr bgcolor="lightyellow" style="color: black;">
+      <td>Monday</td>
+      <td>AWD</td>
+      <td>Java</td>
+      <td>DBMS</td>
+    </tr>
+    <tr bgcolor="lightblue" style="color: darkblue;">
+      <td>Tuesday</td>
+      <td>Python</td>
+      <td>AWD Lab</td>
+      <td>Linux</td>
+    </tr>
+    <tr bgcolor="lightyellow" style="color: black;">
+      <td>Wednesday</td>
+      <td>DBMS</td>
+      <td>C#</td>
+      <td>Cyber Security</td>
+    </tr>
+  </table>
+</body>
+</html>
+
+================================================================================
+[2/9] Timetable_5Day_Yellow.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Previous Paper Question #2
+Section: Previous Paper Questions
+
+Question:
+Design a webpage that shows a timetable using HTML tables with proper rows, columns, and borders. Apply background and text colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Class Timetable</title>
+</head>
+<body bgcolor="lightyellow" text="darkblue">
+<h2>Class Timetable</h2>
+<table border="1" cellpadding="8" bgcolor="white">
+<tr bgcolor="darkblue" style="color:white;">
+<th>Day</th>
+<th>9:00 - 10:00</th>
+<th>10:00 - 11:00</th>
+<th>11:00 - 12:00</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>HTML</td>
+<td>CSS</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>Java</td>
+<td>DBMS</td>
+<td>HTML Lab</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>Python</td>
+<td>CSS</td>
+<td>Networking</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>DBMS</td>
+<td>JavaScript</td>
+<td>Java Lab</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>HTML</td>
+<td>Python</td>
+<td>Project</td>
+</tr>
+</table>
+</body>
+</html>
+
+================================================================================
+[3/9] Marksheet_Thead_Tfoot.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q32)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a Student Marksheet table with columns for Roll No, Name, 3 Subjects, Total, and Grade using <thead>, <tbody>, and <tfoot>.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Marksheet</title>
+</head>
+<body>
+  <h2>Student Marksheet</h2>
+  <table border="1" cellpadding="6">
+    <thead>
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>HTML</th>
+        <th>CSS</th>
+        <th>JS</th>
+        <th>Total</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>101</td>
+        <td>Amit</td>
+        <td>85</td>
+        <td>80</td>
+        <td>90</td>
+        <td>255</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>102</td>
+        <td>Sneha</td>
+        <td>92</td>
+        <td>88</td>
+        <td>95</td>
+        <td>275</td>
+        <td>A+</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="7" align="center">Result Status: All Passed</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>
+
+================================================================================
+[4/9] Marksheet_Table_Total.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #9
+Category: HTML Tables & Forms
+
+Question:
+Design a student marksheet webpage using an HTML table showing Roll No, Name, 3 Subjects, and Total Marks with borders and a colored header row.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Marksheet</title>
+</head>
+<body>
+<h2>Student Marksheet</h2>
+<table border="1" cellpadding="6">
+<tr bgcolor="lightblue">
+<th>Roll No</th>
+<th>Name</th>
+<th>HTML</th>
+<th>CSS</th>
+<th>JavaScript</th>
+<th>Total</th>
+</tr>
+<tr>
+<td>101</td>
+<td>Amit</td>
+<td>85</td>
+<td>80</td>
+<td>90</td>
+<td>255</td>
+</tr>
+<tr>
+<td>102</td>
+<td>Priya</td>
+<td>92</td>
+<td>88</td>
+<td>85</td>
+<td>265</td>
+</tr>
+<tr>
+<td>103</td>
+<td>Rohan</td>
+<td>78</td>
+<td>82</td>
+<td>80</td>
+<td>240</td>
+</tr>
+</table>
+</body>
+</html>
+
+================================================================================
+[5/9] Result_Rowspan_Colspan.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q33)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create an HTML table demonstrating rowspan and colspan (e.g., merging semester headers and subject groups in a BCA result table).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rowspan and Colspan</title>
+</head>
+<body>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th colspan="3">BCA Result</th>
+    </tr>
+    <tr>
+      <th>Semester</th>
+      <th>Subject</th>
+      <th>Marks</th>
+    </tr>
+    <tr>
+      <td rowspan="2">SEM III</td>
+      <td>AWD</td>
+      <td>88</td>
+    </tr>
+    <tr>
+      <td>DBMS</td>
+      <td>84</td>
+    </tr>
+    <tr>
+      <td colspan="3" align="center">Thank You</td>
+    </tr>
+  </table>
+</body>
+</html>
+
+================================================================================
+[6/9] Fee_Rowspan_Colspan.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #10
+Category: HTML Tables & Forms
+
+Question:
+Create an HTML table demonstrating the use of rowspan and colspan attributes (such as a weekly schedule or course fee table).
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rowspan and Colspan</title>
+</head>
+<body>
+<h2>Course Fee Table</h2>
+<table border="1" cellpadding="8">
+<tr>
+<th colspan="3">BCA Course Details</th>
+</tr>
+<tr>
+<th>Course</th>
+<th>Semester</th>
+<th>Fees</th>
+</tr>
+<tr>
+<td rowspan="2">BCA</td>
+<td>Semester 1</td>
+<td>25000</td>
+</tr>
+<tr>
+<td>Semester 2</td>
+<td>25000</td>
+</tr>
+</table>
+</body>
+</html>
+
+================================================================================
+[7/9] Price_Table_Caption.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q34)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a Product Price List table using <caption>, cellpadding, cellspacing, and alternating row colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Price List</title>
+</head>
+<body>
+  <table border="1" cellpadding="10" cellspacing="4">
+    <caption><b>Electronics Price List</b></caption>
+    <tr bgcolor="lightgray">
+      <th>Product</th>
+      <th>Price (Rs.)</th>
+    </tr>
+    <tr bgcolor="white">
+      <td>Keyboard</td>
+      <td>800</td>
+    </tr>
+    <tr bgcolor="lightcyan">
+      <td>Mouse</td>
+      <td>500</td>
+    </tr>
+    <tr bgcolor="white">
+      <td>Headphones</td>
+      <td>1500</td>
+    </tr>
+    <tr bgcolor="lightcyan">
+      <td>USB Drive</td>
+      <td>600</td>
+    </tr>
+  </table>
+</body>
+</html>
+
+================================================================================
+[8/9] Price_List_Alt_Rows.txt
+================================================================================
+Source: Advanced Web Designing (AWD) Practical Exam — Additional Question #14
+Category: HTML Tables & Forms
+
+Question:
+Design a Product Price List webpage using an HTML table with Product ID, Name, Category, and Price, applying cell padding and alternating row colors.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Price List</title>
+</head>
+<body>
+<h2>Product Price List</h2>
+<table border="1" cellpadding="8">
+<tr bgcolor="lightgray">
+<th>Product ID</th>
+<th>Name</th>
+<th>Category</th>
+<th>Price</th>
+</tr>
+<tr bgcolor="white">
+<td>P01</td>
+<td>Keyboard</td>
+<td>Accessories</td>
+<td>800</td>
+</tr>
+<tr bgcolor="lightyellow">
+<td>P02</td>
+<td>Mouse</td>
+<td>Accessories</td>
+<td>500</td>
+</tr>
+<tr bgcolor="white">
+<td>P03</td>
+<td>Monitor</td>
+<td>Display</td>
+<td>9000</td>
+</tr>
+<tr bgcolor="lightyellow">
+<td>P04</td>
+<td>Headphones</td>
+<td>Audio</td>
+<td>1500</td>
+</tr>
+</table>
+</body>
+</html>
+
+================================================================================
+[9/9] Nested_Table_Demo.txt
+================================================================================
+Source: TMV AWD 100 Practical Questions (Q35)
+Section: Section 3: HTML Tables & Forms (Q31–Q45)
+
+Question:
+Create a nested HTML table by placing a secondary table inside a cell of an outer table.
+
+Answer:
+--------------------------------------------------------------------------------
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nested Table</title>
+</head>
+<body>
+  <table border="1" cellpadding="10">
+    <tr>
+      <th>Department</th>
+      <th>Courses</th>
+    </tr>
+    <tr>
+      <td>Computer Science</td>
+      <td>
+        <table border="1" cellpadding="5">
+          <tr><td>BCA</td><td>3 Years</td></tr>
+          <tr><td>MCA</td><td>2 Years</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
